@@ -1,0 +1,1801 @@
+user_id,category,month,spend
+U01,Airtime & Data,2024-01-01,217.7
+U01,Airtime & Data,2024-02-01,160.27
+U01,Airtime & Data,2024-03-01,188.28
+U01,Airtime & Data,2024-04-01,209.2
+U01,Airtime & Data,2024-05-01,191.64
+U01,Airtime & Data,2024-06-01,227.95
+U01,Airtime & Data,2024-07-01,221.81
+U01,Airtime & Data,2024-08-01,166.67
+U01,Airtime & Data,2024-09-01,177.33
+U01,Airtime & Data,2024-10-01,186.52
+U01,Airtime & Data,2024-11-01,215.88
+U01,Airtime & Data,2024-12-01,212.32
+U01,Airtime & Data,2025-01-01,215.16
+U01,Airtime & Data,2025-02-01,186.75
+U01,Airtime & Data,2025-03-01,199.42
+U01,Airtime & Data,2025-04-01,209.98
+U01,Airtime & Data,2025-05-01,222.07
+U01,Airtime & Data,2025-06-01,235.51
+U01,Airtime & Data,2025-07-01,215.76
+U01,Airtime & Data,2025-08-01,190.7
+U01,Airtime & Data,2025-09-01,228.73
+U01,Airtime & Data,2025-10-01,157.1
+U01,Airtime & Data,2025-11-01,230.84
+U01,Airtime & Data,2025-12-01,191.62
+U01,Airtime & Data,2026-01-01,245.99
+U01,Airtime & Data,2026-02-01,225.86
+U01,Airtime & Data,2026-03-01,263.99
+U01,Airtime & Data,2026-04-01,226.67
+U01,Airtime & Data,2026-05-01,248.97
+U01,Airtime & Data,2026-06-01,243.41
+U01,Education,2024-01-01,602.64
+U01,Education,2024-02-01,199.99
+U01,Education,2024-03-01,249.41
+U01,Education,2024-04-01,233.09
+U01,Education,2024-05-01,656.62
+U01,Education,2024-06-01,251.1
+U01,Education,2024-07-01,254.03
+U01,Education,2024-08-01,228.62
+U01,Education,2024-09-01,467.54
+U01,Education,2024-10-01,208.23
+U01,Education,2024-11-01,242.51
+U01,Education,2024-12-01,231.59
+U01,Education,2025-01-01,702.01
+U01,Education,2025-02-01,225.77
+U01,Education,2025-03-01,253.35
+U01,Education,2025-04-01,216.02
+U01,Education,2025-05-01,650.75
+U01,Education,2025-06-01,297.07
+U01,Education,2025-07-01,268.05
+U01,Education,2025-08-01,252.32
+U01,Education,2025-09-01,594.56
+U01,Education,2025-10-01,240.91
+U01,Education,2025-11-01,276.96
+U01,Education,2025-12-01,269.04
+U01,Education,2026-01-01,788.04
+U01,Education,2026-02-01,278.86
+U01,Education,2026-03-01,222.5
+U01,Education,2026-04-01,241.32
+U01,Education,2026-05-01,645.87
+U01,Education,2026-06-01,258.75
+U01,Entertainment & Eating Out,2024-01-01,159.85
+U01,Entertainment & Eating Out,2024-02-01,288.0
+U01,Entertainment & Eating Out,2024-03-01,329.73
+U01,Entertainment & Eating Out,2024-04-01,300.37
+U01,Entertainment & Eating Out,2024-05-01,274.86
+U01,Entertainment & Eating Out,2024-06-01,286.04
+U01,Entertainment & Eating Out,2024-07-01,272.94
+U01,Entertainment & Eating Out,2024-08-01,240.3
+U01,Entertainment & Eating Out,2024-09-01,313.5
+U01,Entertainment & Eating Out,2024-10-01,186.67
+U01,Entertainment & Eating Out,2024-11-01,249.94
+U01,Entertainment & Eating Out,2024-12-01,530.53
+U01,Entertainment & Eating Out,2025-01-01,209.01
+U01,Entertainment & Eating Out,2025-02-01,245.51
+U01,Entertainment & Eating Out,2025-03-01,329.75
+U01,Entertainment & Eating Out,2025-04-01,316.2
+U01,Entertainment & Eating Out,2025-05-01,334.03
+U01,Entertainment & Eating Out,2025-06-01,329.95
+U01,Entertainment & Eating Out,2025-07-01,287.26
+U01,Entertainment & Eating Out,2025-08-01,317.99
+U01,Entertainment & Eating Out,2025-09-01,293.09
+U01,Entertainment & Eating Out,2025-10-01,301.17
+U01,Entertainment & Eating Out,2025-11-01,302.78
+U01,Entertainment & Eating Out,2025-12-01,445.04
+U01,Entertainment & Eating Out,2026-01-01,248.38
+U01,Entertainment & Eating Out,2026-02-01,301.52
+U01,Entertainment & Eating Out,2026-03-01,223.86
+U01,Entertainment & Eating Out,2026-04-01,306.68
+U01,Entertainment & Eating Out,2026-05-01,341.17
+U01,Entertainment & Eating Out,2026-06-01,332.18
+U01,Groceries,2024-01-01,656.29
+U01,Groceries,2024-02-01,725.49
+U01,Groceries,2024-03-01,790.91
+U01,Groceries,2024-04-01,816.36
+U01,Groceries,2024-05-01,710.19
+U01,Groceries,2024-06-01,654.2
+U01,Groceries,2024-07-01,711.13
+U01,Groceries,2024-08-01,684.12
+U01,Groceries,2024-09-01,731.91
+U01,Groceries,2024-10-01,778.64
+U01,Groceries,2024-11-01,699.03
+U01,Groceries,2024-12-01,892.45
+U01,Groceries,2025-01-01,752.76
+U01,Groceries,2025-02-01,689.05
+U01,Groceries,2025-03-01,715.53
+U01,Groceries,2025-04-01,645.56
+U01,Groceries,2025-05-01,817.42
+U01,Groceries,2025-06-01,808.68
+U01,Groceries,2025-07-01,779.42
+U01,Groceries,2025-08-01,818.17
+U01,Groceries,2025-09-01,652.41
+U01,Groceries,2025-10-01,775.94
+U01,Groceries,2025-11-01,789.02
+U01,Groceries,2025-12-01,1180.79
+U01,Groceries,2026-01-01,849.89
+U01,Groceries,2026-02-01,1367.54
+U01,Groceries,2026-03-01,727.08
+U01,Groceries,2026-04-01,804.12
+U01,Groceries,2026-05-01,798.19
+U01,Groceries,2026-06-01,898.96
+U01,Health,2024-01-01,64.99
+U01,Health,2024-02-01,0.0
+U01,Health,2024-03-01,66.86
+U01,Health,2024-04-01,0.0
+U01,Health,2024-05-01,67.61
+U01,Health,2024-06-01,52.72
+U01,Health,2024-07-01,73.73
+U01,Health,2024-08-01,44.13
+U01,Health,2024-09-01,62.74
+U01,Health,2024-10-01,71.69
+U01,Health,2024-11-01,72.65
+U01,Health,2024-12-01,80.72
+U01,Health,2025-01-01,74.8
+U01,Health,2025-02-01,72.73
+U01,Health,2025-03-01,72.36
+U01,Health,2025-04-01,55.23
+U01,Health,2025-05-01,53.68
+U01,Health,2025-06-01,66.09
+U01,Health,2025-07-01,0.0
+U01,Health,2025-08-01,54.23
+U01,Health,2025-09-01,83.11
+U01,Health,2025-10-01,76.93
+U01,Health,2025-11-01,79.58
+U01,Health,2025-12-01,71.06
+U01,Health,2026-01-01,0.0
+U01,Health,2026-02-01,66.61
+U01,Health,2026-03-01,62.64
+U01,Health,2026-04-01,75.37
+U01,Health,2026-05-01,72.8
+U01,Health,2026-06-01,87.63
+U01,Personal & Other,2024-01-01,110.42
+U01,Personal & Other,2024-02-01,104.76
+U01,Personal & Other,2024-03-01,125.14
+U01,Personal & Other,2024-04-01,138.61
+U01,Personal & Other,2024-05-01,94.85
+U01,Personal & Other,2024-06-01,119.11
+U01,Personal & Other,2024-07-01,430.14
+U01,Personal & Other,2024-08-01,107.77
+U01,Personal & Other,2024-09-01,118.24
+U01,Personal & Other,2024-10-01,107.19
+U01,Personal & Other,2024-11-01,230.86
+U01,Personal & Other,2024-12-01,119.04
+U01,Personal & Other,2025-01-01,132.45
+U01,Personal & Other,2025-02-01,116.78
+U01,Personal & Other,2025-03-01,120.56
+U01,Personal & Other,2025-04-01,143.86
+U01,Personal & Other,2025-05-01,110.6
+U01,Personal & Other,2025-06-01,137.72
+U01,Personal & Other,2025-07-01,44.48
+U01,Personal & Other,2025-08-01,107.73
+U01,Personal & Other,2025-09-01,120.7
+U01,Personal & Other,2025-10-01,124.8
+U01,Personal & Other,2025-11-01,116.6
+U01,Personal & Other,2025-12-01,129.52
+U01,Personal & Other,2026-01-01,114.68
+U01,Personal & Other,2026-02-01,151.04
+U01,Personal & Other,2026-03-01,127.59
+U01,Personal & Other,2026-04-01,113.74
+U01,Personal & Other,2026-05-01,110.23
+U01,Personal & Other,2026-06-01,125.95
+U01,Rent & Housing,2024-01-01,856.02
+U01,Rent & Housing,2024-02-01,923.23
+U01,Rent & Housing,2024-03-01,1004.3
+U01,Rent & Housing,2024-04-01,4998.98
+U01,Rent & Housing,2024-05-01,788.21
+U01,Rent & Housing,2024-06-01,1093.05
+U01,Rent & Housing,2024-07-01,959.24
+U01,Rent & Housing,2024-08-01,1160.4
+U01,Rent & Housing,2024-09-01,989.4
+U01,Rent & Housing,2024-10-01,1034.08
+U01,Rent & Housing,2024-11-01,911.73
+U01,Rent & Housing,2024-12-01,1006.94
+U01,Rent & Housing,2025-01-01,1034.89
+U01,Rent & Housing,2025-02-01,914.1
+U01,Rent & Housing,2025-03-01,1072.16
+U01,Rent & Housing,2025-04-01,1120.64
+U01,Rent & Housing,2025-05-01,1022.65
+U01,Rent & Housing,2025-06-01,969.55
+U01,Rent & Housing,2025-07-01,1028.37
+U01,Rent & Housing,2025-08-01,1162.37
+U01,Rent & Housing,2025-09-01,1012.1
+U01,Rent & Housing,2025-10-01,1101.72
+U01,Rent & Housing,2025-11-01,964.22
+U01,Rent & Housing,2025-12-01,1050.1
+U01,Rent & Housing,2026-01-01,940.12
+U01,Rent & Housing,2026-02-01,998.94
+U01,Rent & Housing,2026-03-01,967.79
+U01,Rent & Housing,2026-04-01,1048.2
+U01,Rent & Housing,2026-05-01,1027.55
+U01,Rent & Housing,2026-06-01,1116.77
+U01,Savings & Family Support,2024-01-01,146.52
+U01,Savings & Family Support,2024-02-01,166.14
+U01,Savings & Family Support,2024-03-01,163.65
+U01,Savings & Family Support,2024-04-01,165.76
+U01,Savings & Family Support,2024-05-01,144.84
+U01,Savings & Family Support,2024-06-01,198.87
+U01,Savings & Family Support,2024-07-01,161.81
+U01,Savings & Family Support,2024-08-01,170.04
+U01,Savings & Family Support,2024-09-01,159.09
+U01,Savings & Family Support,2024-10-01,180.95
+U01,Savings & Family Support,2024-11-01,178.84
+U01,Savings & Family Support,2024-12-01,222.3
+U01,Savings & Family Support,2025-01-01,152.51
+U01,Savings & Family Support,2025-02-01,169.41
+U01,Savings & Family Support,2025-03-01,155.84
+U01,Savings & Family Support,2025-04-01,156.44
+U01,Savings & Family Support,2025-05-01,161.23
+U01,Savings & Family Support,2025-06-01,149.48
+U01,Savings & Family Support,2025-07-01,152.24
+U01,Savings & Family Support,2025-08-01,175.96
+U01,Savings & Family Support,2025-09-01,150.6
+U01,Savings & Family Support,2025-10-01,180.92
+U01,Savings & Family Support,2025-11-01,153.18
+U01,Savings & Family Support,2025-12-01,243.87
+U01,Savings & Family Support,2026-01-01,154.89
+U01,Savings & Family Support,2026-02-01,147.7
+U01,Savings & Family Support,2026-03-01,188.61
+U01,Savings & Family Support,2026-04-01,147.61
+U01,Savings & Family Support,2026-05-01,213.33
+U01,Savings & Family Support,2026-06-01,191.76
+U01,Transport,2024-01-01,323.96
+U01,Transport,2024-02-01,291.55
+U01,Transport,2024-03-01,316.95
+U01,Transport,2024-04-01,295.31
+U01,Transport,2024-05-01,284.65
+U01,Transport,2024-06-01,390.07
+U01,Transport,2024-07-01,261.64
+U01,Transport,2024-08-01,313.77
+U01,Transport,2024-09-01,724.41
+U01,Transport,2024-10-01,364.67
+U01,Transport,2024-11-01,238.81
+U01,Transport,2024-12-01,446.24
+U01,Transport,2025-01-01,527.82
+U01,Transport,2025-02-01,341.95
+U01,Transport,2025-03-01,364.02
+U01,Transport,2025-04-01,344.55
+U01,Transport,2025-05-01,341.51
+U01,Transport,2025-06-01,319.13
+U01,Transport,2025-07-01,333.2
+U01,Transport,2025-08-01,443.35
+U01,Transport,2025-09-01,311.94
+U01,Transport,2025-10-01,376.69
+U01,Transport,2025-11-01,341.11
+U01,Transport,2025-12-01,484.92
+U01,Transport,2026-01-01,327.38
+U01,Transport,2026-02-01,362.5
+U01,Transport,2026-03-01,345.37
+U01,Transport,2026-04-01,318.56
+U01,Transport,2026-05-01,330.79
+U01,Transport,2026-06-01,366.82
+U01,Utilities,2024-01-01,108.1
+U01,Utilities,2024-02-01,122.07
+U01,Utilities,2024-03-01,138.84
+U01,Utilities,2024-04-01,123.62
+U01,Utilities,2024-05-01,114.53
+U01,Utilities,2024-06-01,155.11
+U01,Utilities,2024-07-01,160.99
+U01,Utilities,2024-08-01,177.4
+U01,Utilities,2024-09-01,111.87
+U01,Utilities,2024-10-01,111.88
+U01,Utilities,2024-11-01,138.93
+U01,Utilities,2024-12-01,112.68
+U01,Utilities,2025-01-01,126.39
+U01,Utilities,2025-02-01,125.06
+U01,Utilities,2025-03-01,139.17
+U01,Utilities,2025-04-01,122.97
+U01,Utilities,2025-05-01,104.28
+U01,Utilities,2025-06-01,185.36
+U01,Utilities,2025-07-01,154.0
+U01,Utilities,2025-08-01,172.01
+U01,Utilities,2025-09-01,126.86
+U01,Utilities,2025-10-01,144.63
+U01,Utilities,2025-11-01,170.15
+U01,Utilities,2025-12-01,124.49
+U01,Utilities,2026-01-01,134.67
+U01,Utilities,2026-02-01,152.56
+U01,Utilities,2026-03-01,151.28
+U01,Utilities,2026-04-01,129.26
+U01,Utilities,2026-05-01,111.31
+U01,Utilities,2026-06-01,161.75
+U02,Airtime & Data,2024-01-01,304.93
+U02,Airtime & Data,2024-02-01,309.54
+U02,Airtime & Data,2024-03-01,307.37
+U02,Airtime & Data,2024-04-01,293.84
+U02,Airtime & Data,2024-05-01,341.66
+U02,Airtime & Data,2024-06-01,329.32
+U02,Airtime & Data,2024-07-01,355.22
+U02,Airtime & Data,2024-08-01,342.69
+U02,Airtime & Data,2024-09-01,267.84
+U02,Airtime & Data,2024-10-01,356.78
+U02,Airtime & Data,2024-11-01,272.48
+U02,Airtime & Data,2024-12-01,326.55
+U02,Airtime & Data,2025-01-01,340.22
+U02,Airtime & Data,2025-02-01,295.96
+U02,Airtime & Data,2025-03-01,276.26
+U02,Airtime & Data,2025-04-01,345.59
+U02,Airtime & Data,2025-05-01,297.87
+U02,Airtime & Data,2025-06-01,387.13
+U02,Airtime & Data,2025-07-01,344.76
+U02,Airtime & Data,2025-08-01,385.47
+U02,Airtime & Data,2025-09-01,397.07
+U02,Airtime & Data,2025-10-01,396.58
+U02,Airtime & Data,2025-11-01,403.93
+U02,Airtime & Data,2025-12-01,325.43
+U02,Airtime & Data,2026-01-01,287.21
+U02,Airtime & Data,2026-02-01,364.14
+U02,Airtime & Data,2026-03-01,360.16
+U02,Airtime & Data,2026-04-01,374.66
+U02,Airtime & Data,2026-05-01,307.34
+U02,Airtime & Data,2026-06-01,336.41
+U02,Education,2024-01-01,475.62
+U02,Education,2024-02-01,168.12
+U02,Education,2024-03-01,179.02
+U02,Education,2024-04-01,159.97
+U02,Education,2024-05-01,413.61
+U02,Education,2024-06-01,167.37
+U02,Education,2024-07-01,164.29
+U02,Education,2024-08-01,150.65
+U02,Education,2024-09-01,471.88
+U02,Education,2024-10-01,156.31
+U02,Education,2024-11-01,169.1
+U02,Education,2024-12-01,172.11
+U02,Education,2025-01-01,443.41
+U02,Education,2025-02-01,191.22
+U02,Education,2025-03-01,148.82
+U02,Education,2025-04-01,167.31
+U02,Education,2025-05-01,550.55
+U02,Education,2025-06-01,156.75
+U02,Education,2025-07-01,192.16
+U02,Education,2025-08-01,191.11
+U02,Education,2025-09-01,476.92
+U02,Education,2025-10-01,183.7
+U02,Education,2025-11-01,199.16
+U02,Education,2025-12-01,188.28
+U02,Education,2026-01-01,414.51
+U02,Education,2026-02-01,183.74
+U02,Education,2026-03-01,233.21
+U02,Education,2026-04-01,172.96
+U02,Education,2026-05-01,468.32
+U02,Education,2026-06-01,207.97
+U02,Entertainment & Eating Out,2024-01-01,537.9
+U02,Entertainment & Eating Out,2024-02-01,776.73
+U02,Entertainment & Eating Out,2024-03-01,745.61
+U02,Entertainment & Eating Out,2024-04-01,788.21
+U02,Entertainment & Eating Out,2024-05-01,728.84
+U02,Entertainment & Eating Out,2024-06-01,651.88
+U02,Entertainment & Eating Out,2024-07-01,737.5
+U02,Entertainment & Eating Out,2024-08-01,921.97
+U02,Entertainment & Eating Out,2024-09-01,741.17
+U02,Entertainment & Eating Out,2024-10-01,733.63
+U02,Entertainment & Eating Out,2024-11-01,698.64
+U02,Entertainment & Eating Out,2024-12-01,1463.77
+U02,Entertainment & Eating Out,2025-01-01,543.82
+U02,Entertainment & Eating Out,2025-02-01,692.15
+U02,Entertainment & Eating Out,2025-03-01,823.78
+U02,Entertainment & Eating Out,2025-04-01,742.07
+U02,Entertainment & Eating Out,2025-05-01,835.35
+U02,Entertainment & Eating Out,2025-06-01,835.97
+U02,Entertainment & Eating Out,2025-07-01,812.04
+U02,Entertainment & Eating Out,2025-08-01,875.37
+U02,Entertainment & Eating Out,2025-09-01,755.0
+U02,Entertainment & Eating Out,2025-10-01,731.21
+U02,Entertainment & Eating Out,2025-11-01,968.27
+U02,Entertainment & Eating Out,2025-12-01,895.03
+U02,Entertainment & Eating Out,2026-01-01,590.77
+U02,Entertainment & Eating Out,2026-02-01,866.39
+U02,Entertainment & Eating Out,2026-03-01,775.22
+U02,Entertainment & Eating Out,2026-04-01,717.13
+U02,Entertainment & Eating Out,2026-05-01,792.06
+U02,Entertainment & Eating Out,2026-06-01,849.41
+U02,Groceries,2024-01-01,1429.67
+U02,Groceries,2024-02-01,1713.68
+U02,Groceries,2024-03-01,1531.25
+U02,Groceries,2024-04-01,1559.61
+U02,Groceries,2024-05-01,1482.39
+U02,Groceries,2024-06-01,2629.92
+U02,Groceries,2024-07-01,1493.99
+U02,Groceries,2024-08-01,1386.37
+U02,Groceries,2024-09-01,1581.13
+U02,Groceries,2024-10-01,1527.2
+U02,Groceries,2024-11-01,1590.0
+U02,Groceries,2024-12-01,1968.11
+U02,Groceries,2025-01-01,1377.17
+U02,Groceries,2025-02-01,2404.79
+U02,Groceries,2025-03-01,1781.96
+U02,Groceries,2025-04-01,1645.49
+U02,Groceries,2025-05-01,1563.41
+U02,Groceries,2025-06-01,1847.68
+U02,Groceries,2025-07-01,1384.56
+U02,Groceries,2025-08-01,1427.95
+U02,Groceries,2025-09-01,1595.7
+U02,Groceries,2025-10-01,1586.58
+U02,Groceries,2025-11-01,1723.64
+U02,Groceries,2025-12-01,2497.96
+U02,Groceries,2026-01-01,1618.26
+U02,Groceries,2026-02-01,1394.46
+U02,Groceries,2026-03-01,1497.37
+U02,Groceries,2026-04-01,2171.58
+U02,Groceries,2026-05-01,1772.1
+U02,Groceries,2026-06-01,2143.8
+U02,Health,2024-01-01,184.22
+U02,Health,2024-02-01,0.0
+U02,Health,2024-03-01,205.66
+U02,Health,2024-04-01,203.14
+U02,Health,2024-05-01,209.16
+U02,Health,2024-06-01,201.96
+U02,Health,2024-07-01,190.1
+U02,Health,2024-08-01,163.8
+U02,Health,2024-09-01,255.96
+U02,Health,2024-10-01,208.81
+U02,Health,2024-11-01,234.05
+U02,Health,2024-12-01,1472.33
+U02,Health,2025-01-01,244.35
+U02,Health,2025-02-01,0.0
+U02,Health,2025-03-01,222.34
+U02,Health,2025-04-01,240.08
+U02,Health,2025-05-01,245.91
+U02,Health,2025-06-01,278.91
+U02,Health,2025-07-01,265.93
+U02,Health,2025-08-01,236.12
+U02,Health,2025-09-01,270.19
+U02,Health,2025-10-01,0.0
+U02,Health,2025-11-01,246.0
+U02,Health,2025-12-01,236.76
+U02,Health,2026-01-01,0.0
+U02,Health,2026-02-01,0.0
+U02,Health,2026-03-01,226.17
+U02,Health,2026-04-01,0.0
+U02,Health,2026-05-01,0.0
+U02,Health,2026-06-01,251.24
+U02,Personal & Other,2024-01-01,377.76
+U02,Personal & Other,2024-02-01,346.12
+U02,Personal & Other,2024-03-01,360.59
+U02,Personal & Other,2024-04-01,314.74
+U02,Personal & Other,2024-05-01,321.08
+U02,Personal & Other,2024-06-01,126.39
+U02,Personal & Other,2024-07-01,341.95
+U02,Personal & Other,2024-08-01,352.26
+U02,Personal & Other,2024-09-01,358.79
+U02,Personal & Other,2024-10-01,371.36
+U02,Personal & Other,2024-11-01,363.82
+U02,Personal & Other,2024-12-01,318.84
+U02,Personal & Other,2025-01-01,306.49
+U02,Personal & Other,2025-02-01,366.88
+U02,Personal & Other,2025-03-01,396.71
+U02,Personal & Other,2025-04-01,315.3
+U02,Personal & Other,2025-05-01,384.51
+U02,Personal & Other,2025-06-01,354.83
+U02,Personal & Other,2025-07-01,450.46
+U02,Personal & Other,2025-08-01,330.11
+U02,Personal & Other,2025-09-01,314.65
+U02,Personal & Other,2025-10-01,380.5
+U02,Personal & Other,2025-11-01,411.35
+U02,Personal & Other,2025-12-01,390.04
+U02,Personal & Other,2026-01-01,311.19
+U02,Personal & Other,2026-02-01,337.17
+U02,Personal & Other,2026-03-01,463.54
+U02,Personal & Other,2026-04-01,344.03
+U02,Personal & Other,2026-05-01,387.43
+U02,Personal & Other,2026-06-01,367.96
+U02,Rent & Housing,2024-01-01,2753.48
+U02,Rent & Housing,2024-02-01,2603.73
+U02,Rent & Housing,2024-03-01,2398.5
+U02,Rent & Housing,2024-04-01,2649.32
+U02,Rent & Housing,2024-05-01,2729.06
+U02,Rent & Housing,2024-06-01,2588.53
+U02,Rent & Housing,2024-07-01,2556.78
+U02,Rent & Housing,2024-08-01,2916.37
+U02,Rent & Housing,2024-09-01,3440.04
+U02,Rent & Housing,2024-10-01,2638.69
+U02,Rent & Housing,2024-11-01,3037.09
+U02,Rent & Housing,2024-12-01,2496.17
+U02,Rent & Housing,2025-01-01,2786.48
+U02,Rent & Housing,2025-02-01,0.0
+U02,Rent & Housing,2025-03-01,2805.25
+U02,Rent & Housing,2025-04-01,2680.42
+U02,Rent & Housing,2025-05-01,2550.71
+U02,Rent & Housing,2025-06-01,3078.31
+U02,Rent & Housing,2025-07-01,2414.51
+U02,Rent & Housing,2025-08-01,3404.71
+U02,Rent & Housing,2025-09-01,3129.19
+U02,Rent & Housing,2025-10-01,3146.26
+U02,Rent & Housing,2025-11-01,2555.43
+U02,Rent & Housing,2025-12-01,2780.83
+U02,Rent & Housing,2026-01-01,2494.93
+U02,Rent & Housing,2026-02-01,2988.5
+U02,Rent & Housing,2026-03-01,2380.67
+U02,Rent & Housing,2026-04-01,2600.68
+U02,Rent & Housing,2026-05-01,2983.02
+U02,Rent & Housing,2026-06-01,3416.89
+U02,Savings & Family Support,2024-01-01,917.43
+U02,Savings & Family Support,2024-02-01,802.25
+U02,Savings & Family Support,2024-03-01,830.87
+U02,Savings & Family Support,2024-04-01,700.54
+U02,Savings & Family Support,2024-05-01,808.26
+U02,Savings & Family Support,2024-06-01,858.3
+U02,Savings & Family Support,2024-07-01,797.92
+U02,Savings & Family Support,2024-08-01,834.89
+U02,Savings & Family Support,2024-09-01,842.96
+U02,Savings & Family Support,2024-10-01,825.99
+U02,Savings & Family Support,2024-11-01,791.49
+U02,Savings & Family Support,2024-12-01,1127.31
+U02,Savings & Family Support,2025-01-01,850.06
+U02,Savings & Family Support,2025-02-01,925.76
+U02,Savings & Family Support,2025-03-01,926.92
+U02,Savings & Family Support,2025-04-01,880.39
+U02,Savings & Family Support,2025-05-01,1077.91
+U02,Savings & Family Support,2025-06-01,957.59
+U02,Savings & Family Support,2025-07-01,897.61
+U02,Savings & Family Support,2025-08-01,971.24
+U02,Savings & Family Support,2025-09-01,888.22
+U02,Savings & Family Support,2025-10-01,1009.9
+U02,Savings & Family Support,2025-11-01,809.71
+U02,Savings & Family Support,2025-12-01,1498.57
+U02,Savings & Family Support,2026-01-01,857.96
+U02,Savings & Family Support,2026-02-01,906.36
+U02,Savings & Family Support,2026-03-01,794.82
+U02,Savings & Family Support,2026-04-01,810.12
+U02,Savings & Family Support,2026-05-01,1108.55
+U02,Savings & Family Support,2026-06-01,973.2
+U02,Transport,2024-01-01,1058.85
+U02,Transport,2024-02-01,836.69
+U02,Transport,2024-03-01,1022.02
+U02,Transport,2024-04-01,842.37
+U02,Transport,2024-05-01,963.5
+U02,Transport,2024-06-01,1198.66
+U02,Transport,2024-07-01,1034.19
+U02,Transport,2024-08-01,860.55
+U02,Transport,2024-09-01,1016.81
+U02,Transport,2024-10-01,961.51
+U02,Transport,2024-11-01,1027.62
+U02,Transport,2024-12-01,1092.16
+U02,Transport,2025-01-01,942.39
+U02,Transport,2025-02-01,844.1
+U02,Transport,2025-03-01,973.01
+U02,Transport,2025-04-01,1012.56
+U02,Transport,2025-05-01,1183.66
+U02,Transport,2025-06-01,1036.27
+U02,Transport,2025-07-01,975.07
+U02,Transport,2025-08-01,927.87
+U02,Transport,2025-09-01,922.52
+U02,Transport,2025-10-01,1147.08
+U02,Transport,2025-11-01,1123.34
+U02,Transport,2025-12-01,1161.86
+U02,Transport,2026-01-01,1086.11
+U02,Transport,2026-02-01,1091.42
+U02,Transport,2026-03-01,1250.87
+U02,Transport,2026-04-01,995.16
+U02,Transport,2026-05-01,1198.5
+U02,Transport,2026-06-01,1035.33
+U02,Utilities,2024-01-01,399.67
+U02,Utilities,2024-02-01,343.45
+U02,Utilities,2024-03-01,337.23
+U02,Utilities,2024-04-01,358.27
+U02,Utilities,2024-05-01,391.23
+U02,Utilities,2024-06-01,451.51
+U02,Utilities,2024-07-01,328.02
+U02,Utilities,2024-08-01,491.79
+U02,Utilities,2024-09-01,420.5
+U02,Utilities,2024-10-01,452.4
+U02,Utilities,2024-11-01,435.44
+U02,Utilities,2024-12-01,364.34
+U02,Utilities,2025-01-01,418.56
+U02,Utilities,2025-02-01,337.68
+U02,Utilities,2025-03-01,414.29
+U02,Utilities,2025-04-01,416.54
+U02,Utilities,2025-05-01,385.63
+U02,Utilities,2025-06-01,609.3
+U02,Utilities,2025-07-01,563.55
+U02,Utilities,2025-08-01,608.69
+U02,Utilities,2025-09-01,461.22
+U02,Utilities,2025-10-01,507.9
+U02,Utilities,2025-11-01,470.1
+U02,Utilities,2025-12-01,437.09
+U02,Utilities,2026-01-01,422.29
+U02,Utilities,2026-02-01,494.51
+U02,Utilities,2026-03-01,509.62
+U02,Utilities,2026-04-01,414.36
+U02,Utilities,2026-05-01,427.01
+U02,Utilities,2026-06-01,436.94
+U03,Airtime & Data,2024-01-01,490.56
+U03,Airtime & Data,2024-02-01,316.47
+U03,Airtime & Data,2024-03-01,415.4
+U03,Airtime & Data,2024-04-01,403.56
+U03,Airtime & Data,2024-05-01,412.29
+U03,Airtime & Data,2024-06-01,414.7
+U03,Airtime & Data,2024-07-01,472.81
+U03,Airtime & Data,2024-08-01,495.45
+U03,Airtime & Data,2024-09-01,458.94
+U03,Airtime & Data,2024-10-01,485.71
+U03,Airtime & Data,2024-11-01,470.33
+U03,Airtime & Data,2024-12-01,454.11
+U03,Airtime & Data,2025-01-01,456.4
+U03,Airtime & Data,2025-02-01,357.82
+U03,Airtime & Data,2025-03-01,465.35
+U03,Airtime & Data,2025-04-01,431.17
+U03,Airtime & Data,2025-05-01,522.73
+U03,Airtime & Data,2025-06-01,511.05
+U03,Airtime & Data,2025-07-01,411.25
+U03,Airtime & Data,2025-08-01,457.94
+U03,Airtime & Data,2025-09-01,433.54
+U03,Airtime & Data,2025-10-01,399.14
+U03,Airtime & Data,2025-11-01,399.72
+U03,Airtime & Data,2025-12-01,476.42
+U03,Airtime & Data,2026-01-01,1100.35
+U03,Airtime & Data,2026-02-01,399.18
+U03,Airtime & Data,2026-03-01,483.8
+U03,Airtime & Data,2026-04-01,418.09
+U03,Airtime & Data,2026-05-01,405.47
+U03,Airtime & Data,2026-06-01,501.87
+U03,Education,2024-01-01,2970.15
+U03,Education,2024-02-01,1097.54
+U03,Education,2024-03-01,1123.13
+U03,Education,2024-04-01,1151.8
+U03,Education,2024-05-01,3063.81
+U03,Education,2024-06-01,1198.7
+U03,Education,2024-07-01,1020.1
+U03,Education,2024-08-01,1065.62
+U03,Education,2024-09-01,3070.86
+U03,Education,2024-10-01,1196.27
+U03,Education,2024-11-01,1023.39
+U03,Education,2024-12-01,1211.88
+U03,Education,2025-01-01,2990.99
+U03,Education,2025-02-01,1267.91
+U03,Education,2025-03-01,1277.23
+U03,Education,2025-04-01,1114.65
+U03,Education,2025-05-01,3301.62
+U03,Education,2025-06-01,1501.27
+U03,Education,2025-07-01,1081.25
+U03,Education,2025-08-01,1231.01
+U03,Education,2025-09-01,2821.37
+U03,Education,2025-10-01,1319.55
+U03,Education,2025-11-01,1187.24
+U03,Education,2025-12-01,1127.1
+U03,Education,2026-01-01,3591.94
+U03,Education,2026-02-01,1343.02
+U03,Education,2026-03-01,1345.84
+U03,Education,2026-04-01,7080.48
+U03,Education,2026-05-01,3549.42
+U03,Education,2026-06-01,1314.47
+U03,Entertainment & Eating Out,2024-01-01,400.86
+U03,Entertainment & Eating Out,2024-02-01,588.36
+U03,Entertainment & Eating Out,2024-03-01,517.02
+U03,Entertainment & Eating Out,2024-04-01,529.92
+U03,Entertainment & Eating Out,2024-05-01,492.25
+U03,Entertainment & Eating Out,2024-06-01,616.13
+U03,Entertainment & Eating Out,2024-07-01,598.14
+U03,Entertainment & Eating Out,2024-08-01,462.08
+U03,Entertainment & Eating Out,2024-09-01,648.76
+U03,Entertainment & Eating Out,2024-10-01,994.97
+U03,Entertainment & Eating Out,2024-11-01,562.5
+U03,Entertainment & Eating Out,2024-12-01,833.13
+U03,Entertainment & Eating Out,2025-01-01,427.39
+U03,Entertainment & Eating Out,2025-02-01,561.19
+U03,Entertainment & Eating Out,2025-03-01,573.95
+U03,Entertainment & Eating Out,2025-04-01,523.03
+U03,Entertainment & Eating Out,2025-05-01,519.67
+U03,Entertainment & Eating Out,2025-06-01,446.6
+U03,Entertainment & Eating Out,2025-07-01,492.24
+U03,Entertainment & Eating Out,2025-08-01,528.65
+U03,Entertainment & Eating Out,2025-09-01,425.6
+U03,Entertainment & Eating Out,2025-10-01,506.06
+U03,Entertainment & Eating Out,2025-11-01,451.81
+U03,Entertainment & Eating Out,2025-12-01,912.63
+U03,Entertainment & Eating Out,2026-01-01,376.27
+U03,Entertainment & Eating Out,2026-02-01,552.43
+U03,Entertainment & Eating Out,2026-03-01,624.01
+U03,Entertainment & Eating Out,2026-04-01,684.48
+U03,Entertainment & Eating Out,2026-05-01,601.06
+U03,Entertainment & Eating Out,2026-06-01,631.91
+U03,Groceries,2024-01-01,2322.7
+U03,Groceries,2024-02-01,2403.27
+U03,Groceries,2024-03-01,3168.7
+U03,Groceries,2024-04-01,2065.0
+U03,Groceries,2024-05-01,2239.56
+U03,Groceries,2024-06-01,2148.26
+U03,Groceries,2024-07-01,2532.97
+U03,Groceries,2024-08-01,2221.75
+U03,Groceries,2024-09-01,2488.79
+U03,Groceries,2024-10-01,2567.69
+U03,Groceries,2024-11-01,2665.68
+U03,Groceries,2024-12-01,3414.75
+U03,Groceries,2025-01-01,4050.45
+U03,Groceries,2025-02-01,2432.28
+U03,Groceries,2025-03-01,2298.78
+U03,Groceries,2025-04-01,2500.92
+U03,Groceries,2025-05-01,3965.53
+U03,Groceries,2025-06-01,2031.14
+U03,Groceries,2025-07-01,2711.67
+U03,Groceries,2025-08-01,2340.69
+U03,Groceries,2025-09-01,2403.98
+U03,Groceries,2025-10-01,2161.79
+U03,Groceries,2025-11-01,2439.54
+U03,Groceries,2025-12-01,3082.06
+U03,Groceries,2026-01-01,6004.88
+U03,Groceries,2026-02-01,2104.83
+U03,Groceries,2026-03-01,2574.97
+U03,Groceries,2026-04-01,2586.85
+U03,Groceries,2026-05-01,2589.12
+U03,Groceries,2026-06-01,2853.83
+U03,Health,2024-01-01,448.87
+U03,Health,2024-02-01,434.83
+U03,Health,2024-03-01,459.05
+U03,Health,2024-04-01,464.4
+U03,Health,2024-05-01,429.89
+U03,Health,2024-06-01,468.48
+U03,Health,2024-07-01,0.0
+U03,Health,2024-08-01,0.0
+U03,Health,2024-09-01,533.76
+U03,Health,2024-10-01,461.82
+U03,Health,2024-11-01,502.1
+U03,Health,2024-12-01,445.56
+U03,Health,2025-01-01,429.53
+U03,Health,2025-02-01,477.55
+U03,Health,2025-03-01,539.72
+U03,Health,2025-04-01,517.06
+U03,Health,2025-05-01,464.03
+U03,Health,2025-06-01,452.84
+U03,Health,2025-07-01,0.0
+U03,Health,2025-08-01,703.34
+U03,Health,2025-09-01,0.0
+U03,Health,2025-10-01,0.0
+U03,Health,2025-11-01,438.36
+U03,Health,2025-12-01,0.0
+U03,Health,2026-01-01,560.57
+U03,Health,2026-02-01,509.93
+U03,Health,2026-03-01,0.0
+U03,Health,2026-04-01,0.0
+U03,Health,2026-05-01,591.21
+U03,Health,2026-06-01,0.0
+U03,Personal & Other,2024-01-01,353.63
+U03,Personal & Other,2024-02-01,21.52
+U03,Personal & Other,2024-03-01,422.1
+U03,Personal & Other,2024-04-01,345.2
+U03,Personal & Other,2024-05-01,413.34
+U03,Personal & Other,2024-06-01,449.29
+U03,Personal & Other,2024-07-01,389.79
+U03,Personal & Other,2024-08-01,399.09
+U03,Personal & Other,2024-09-01,407.1
+U03,Personal & Other,2024-10-01,374.33
+U03,Personal & Other,2024-11-01,407.12
+U03,Personal & Other,2024-12-01,417.27
+U03,Personal & Other,2025-01-01,374.01
+U03,Personal & Other,2025-02-01,386.42
+U03,Personal & Other,2025-03-01,435.21
+U03,Personal & Other,2025-04-01,375.33
+U03,Personal & Other,2025-05-01,441.44
+U03,Personal & Other,2025-06-01,344.69
+U03,Personal & Other,2025-07-01,491.44
+U03,Personal & Other,2025-08-01,388.85
+U03,Personal & Other,2025-09-01,324.75
+U03,Personal & Other,2025-10-01,397.59
+U03,Personal & Other,2025-11-01,363.4
+U03,Personal & Other,2025-12-01,363.67
+U03,Personal & Other,2026-01-01,344.03
+U03,Personal & Other,2026-02-01,400.55
+U03,Personal & Other,2026-03-01,459.05
+U03,Personal & Other,2026-04-01,489.09
+U03,Personal & Other,2026-05-01,440.38
+U03,Personal & Other,2026-06-01,431.08
+U03,Rent & Housing,2024-01-01,3456.02
+U03,Rent & Housing,2024-02-01,3023.78
+U03,Rent & Housing,2024-03-01,2845.67
+U03,Rent & Housing,2024-04-01,2819.25
+U03,Rent & Housing,2024-05-01,22060.33
+U03,Rent & Housing,2024-06-01,3012.89
+U03,Rent & Housing,2024-07-01,3441.93
+U03,Rent & Housing,2024-08-01,3335.53
+U03,Rent & Housing,2024-09-01,3573.83
+U03,Rent & Housing,2024-10-01,3438.58
+U03,Rent & Housing,2024-11-01,3415.45
+U03,Rent & Housing,2024-12-01,3512.41
+U03,Rent & Housing,2025-01-01,3575.76
+U03,Rent & Housing,2025-02-01,3722.75
+U03,Rent & Housing,2025-03-01,4066.31
+U03,Rent & Housing,2025-04-01,3392.92
+U03,Rent & Housing,2025-05-01,3541.59
+U03,Rent & Housing,2025-06-01,4037.16
+U03,Rent & Housing,2025-07-01,2771.56
+U03,Rent & Housing,2025-08-01,3338.18
+U03,Rent & Housing,2025-09-01,3490.88
+U03,Rent & Housing,2025-10-01,3729.16
+U03,Rent & Housing,2025-11-01,3961.21
+U03,Rent & Housing,2025-12-01,3083.1
+U03,Rent & Housing,2026-01-01,4407.31
+U03,Rent & Housing,2026-02-01,3758.61
+U03,Rent & Housing,2026-03-01,3183.64
+U03,Rent & Housing,2026-04-01,3458.57
+U03,Rent & Housing,2026-05-01,3705.77
+U03,Rent & Housing,2026-06-01,3194.91
+U03,Savings & Family Support,2024-01-01,1130.3
+U03,Savings & Family Support,2024-02-01,1379.95
+U03,Savings & Family Support,2024-03-01,1242.51
+U03,Savings & Family Support,2024-04-01,963.22
+U03,Savings & Family Support,2024-05-01,1073.75
+U03,Savings & Family Support,2024-06-01,1106.42
+U03,Savings & Family Support,2024-07-01,1235.08
+U03,Savings & Family Support,2024-08-01,1177.03
+U03,Savings & Family Support,2024-09-01,1201.43
+U03,Savings & Family Support,2024-10-01,1073.07
+U03,Savings & Family Support,2024-11-01,1110.6
+U03,Savings & Family Support,2024-12-01,1566.86
+U03,Savings & Family Support,2025-01-01,1215.01
+U03,Savings & Family Support,2025-02-01,1305.41
+U03,Savings & Family Support,2025-03-01,1137.46
+U03,Savings & Family Support,2025-04-01,1228.88
+U03,Savings & Family Support,2025-05-01,1255.22
+U03,Savings & Family Support,2025-06-01,1516.31
+U03,Savings & Family Support,2025-07-01,1194.1
+U03,Savings & Family Support,2025-08-01,1113.56
+U03,Savings & Family Support,2025-09-01,1061.22
+U03,Savings & Family Support,2025-10-01,1063.22
+U03,Savings & Family Support,2025-11-01,972.51
+U03,Savings & Family Support,2025-12-01,1559.44
+U03,Savings & Family Support,2026-01-01,1013.71
+U03,Savings & Family Support,2026-02-01,1352.65
+U03,Savings & Family Support,2026-03-01,1177.42
+U03,Savings & Family Support,2026-04-01,1276.23
+U03,Savings & Family Support,2026-05-01,1135.42
+U03,Savings & Family Support,2026-06-01,1355.2
+U03,Transport,2024-01-01,1152.27
+U03,Transport,2024-02-01,1109.03
+U03,Transport,2024-03-01,1322.01
+U03,Transport,2024-04-01,963.2
+U03,Transport,2024-05-01,1368.4
+U03,Transport,2024-06-01,1438.42
+U03,Transport,2024-07-01,1333.34
+U03,Transport,2024-08-01,1237.99
+U03,Transport,2024-09-01,1545.22
+U03,Transport,2024-10-01,1484.0
+U03,Transport,2024-11-01,1027.37
+U03,Transport,2024-12-01,1496.52
+U03,Transport,2025-01-01,1412.98
+U03,Transport,2025-02-01,1645.54
+U03,Transport,2025-03-01,1499.23
+U03,Transport,2025-04-01,1699.71
+U03,Transport,2025-05-01,1535.35
+U03,Transport,2025-06-01,1451.35
+U03,Transport,2025-07-01,1503.73
+U03,Transport,2025-08-01,1687.97
+U03,Transport,2025-09-01,1757.2
+U03,Transport,2025-10-01,1482.96
+U03,Transport,2025-11-01,1842.62
+U03,Transport,2025-12-01,2045.43
+U03,Transport,2026-01-01,1451.57
+U03,Transport,2026-02-01,1196.95
+U03,Transport,2026-03-01,1534.95
+U03,Transport,2026-04-01,1633.23
+U03,Transport,2026-05-01,1327.37
+U03,Transport,2026-06-01,2159.02
+U03,Utilities,2024-01-01,737.99
+U03,Utilities,2024-02-01,602.1
+U03,Utilities,2024-03-01,665.1
+U03,Utilities,2024-04-01,618.06
+U03,Utilities,2024-05-01,727.79
+U03,Utilities,2024-06-01,878.76
+U03,Utilities,2024-07-01,948.62
+U03,Utilities,2024-08-01,1104.74
+U03,Utilities,2024-09-01,647.81
+U03,Utilities,2024-10-01,954.74
+U03,Utilities,2024-11-01,766.75
+U03,Utilities,2024-12-01,605.84
+U03,Utilities,2025-01-01,719.41
+U03,Utilities,2025-02-01,680.85
+U03,Utilities,2025-03-01,651.74
+U03,Utilities,2025-04-01,743.96
+U03,Utilities,2025-05-01,690.92
+U03,Utilities,2025-06-01,889.02
+U03,Utilities,2025-07-01,837.21
+U03,Utilities,2025-08-01,993.53
+U03,Utilities,2025-09-01,773.75
+U03,Utilities,2025-10-01,820.93
+U03,Utilities,2025-11-01,812.5
+U03,Utilities,2025-12-01,665.87
+U03,Utilities,2026-01-01,853.66
+U03,Utilities,2026-02-01,733.47
+U03,Utilities,2026-03-01,747.87
+U03,Utilities,2026-04-01,820.04
+U03,Utilities,2026-05-01,775.31
+U03,Utilities,2026-06-01,1086.65
+U04,Airtime & Data,2024-01-01,368.01
+U04,Airtime & Data,2024-02-01,308.98
+U04,Airtime & Data,2024-03-01,276.81
+U04,Airtime & Data,2024-04-01,305.25
+U04,Airtime & Data,2024-05-01,335.88
+U04,Airtime & Data,2024-06-01,421.85
+U04,Airtime & Data,2024-07-01,299.72
+U04,Airtime & Data,2024-08-01,331.88
+U04,Airtime & Data,2024-09-01,427.72
+U04,Airtime & Data,2024-10-01,349.01
+U04,Airtime & Data,2024-11-01,276.81
+U04,Airtime & Data,2024-12-01,382.61
+U04,Airtime & Data,2025-01-01,349.0
+U04,Airtime & Data,2025-02-01,363.45
+U04,Airtime & Data,2025-03-01,340.61
+U04,Airtime & Data,2025-04-01,311.8
+U04,Airtime & Data,2025-05-01,379.76
+U04,Airtime & Data,2025-06-01,395.15
+U04,Airtime & Data,2025-07-01,337.13
+U04,Airtime & Data,2025-08-01,348.67
+U04,Airtime & Data,2025-09-01,342.82
+U04,Airtime & Data,2025-10-01,295.5
+U04,Airtime & Data,2025-11-01,343.41
+U04,Airtime & Data,2025-12-01,314.75
+U04,Airtime & Data,2026-01-01,329.47
+U04,Airtime & Data,2026-02-01,320.41
+U04,Airtime & Data,2026-03-01,314.73
+U04,Airtime & Data,2026-04-01,378.28
+U04,Airtime & Data,2026-05-01,347.06
+U04,Airtime & Data,2026-06-01,340.23
+U04,Education,2024-01-01,695.14
+U04,Education,2024-02-01,260.39
+U04,Education,2024-03-01,264.7
+U04,Education,2024-04-01,316.69
+U04,Education,2024-05-01,704.02
+U04,Education,2024-06-01,246.74
+U04,Education,2024-07-01,293.66
+U04,Education,2024-08-01,0.0
+U04,Education,2024-09-01,760.73
+U04,Education,2024-10-01,262.85
+U04,Education,2024-11-01,224.52
+U04,Education,2024-12-01,288.98
+U04,Education,2025-01-01,681.69
+U04,Education,2025-02-01,217.73
+U04,Education,2025-03-01,264.91
+U04,Education,2025-04-01,291.96
+U04,Education,2025-05-01,611.49
+U04,Education,2025-06-01,274.02
+U04,Education,2025-07-01,342.21
+U04,Education,2025-08-01,157.26
+U04,Education,2025-09-01,787.92
+U04,Education,2025-10-01,281.16
+U04,Education,2025-11-01,289.97
+U04,Education,2025-12-01,252.87
+U04,Education,2026-01-01,534.44
+U04,Education,2026-02-01,226.49
+U04,Education,2026-03-01,177.92
+U04,Education,2026-04-01,271.92
+U04,Education,2026-05-01,798.48
+U04,Education,2026-06-01,289.01
+U04,Entertainment & Eating Out,2024-01-01,283.68
+U04,Entertainment & Eating Out,2024-02-01,430.21
+U04,Entertainment & Eating Out,2024-03-01,383.02
+U04,Entertainment & Eating Out,2024-04-01,445.26
+U04,Entertainment & Eating Out,2024-05-01,421.22
+U04,Entertainment & Eating Out,2024-06-01,395.7
+U04,Entertainment & Eating Out,2024-07-01,405.81
+U04,Entertainment & Eating Out,2024-08-01,432.05
+U04,Entertainment & Eating Out,2024-09-01,407.46
+U04,Entertainment & Eating Out,2024-10-01,372.41
+U04,Entertainment & Eating Out,2024-11-01,458.38
+U04,Entertainment & Eating Out,2024-12-01,641.54
+U04,Entertainment & Eating Out,2025-01-01,275.9
+U04,Entertainment & Eating Out,2025-02-01,440.72
+U04,Entertainment & Eating Out,2025-03-01,406.72
+U04,Entertainment & Eating Out,2025-04-01,431.06
+U04,Entertainment & Eating Out,2025-05-01,429.18
+U04,Entertainment & Eating Out,2025-06-01,374.88
+U04,Entertainment & Eating Out,2025-07-01,468.51
+U04,Entertainment & Eating Out,2025-08-01,445.24
+U04,Entertainment & Eating Out,2025-09-01,395.07
+U04,Entertainment & Eating Out,2025-10-01,449.56
+U04,Entertainment & Eating Out,2025-11-01,415.4
+U04,Entertainment & Eating Out,2025-12-01,663.0
+U04,Entertainment & Eating Out,2026-01-01,392.67
+U04,Entertainment & Eating Out,2026-02-01,387.68
+U04,Entertainment & Eating Out,2026-03-01,477.34
+U04,Entertainment & Eating Out,2026-04-01,392.26
+U04,Entertainment & Eating Out,2026-05-01,445.63
+U04,Entertainment & Eating Out,2026-06-01,314.0
+U04,Groceries,2024-01-01,1634.54
+U04,Groceries,2024-02-01,1222.46
+U04,Groceries,2024-03-01,1439.11
+U04,Groceries,2024-04-01,1132.39
+U04,Groceries,2024-05-01,1333.86
+U04,Groceries,2024-06-01,1405.45
+U04,Groceries,2024-07-01,1436.83
+U04,Groceries,2024-08-01,2635.16
+U04,Groceries,2024-09-01,1364.53
+U04,Groceries,2024-10-01,1519.98
+U04,Groceries,2024-11-01,1641.68
+U04,Groceries,2024-12-01,1805.38
+U04,Groceries,2025-01-01,1486.75
+U04,Groceries,2025-02-01,1301.72
+U04,Groceries,2025-03-01,1576.31
+U04,Groceries,2025-04-01,1522.02
+U04,Groceries,2025-05-01,1369.35
+U04,Groceries,2025-06-01,1561.03
+U04,Groceries,2025-07-01,1781.37
+U04,Groceries,2025-08-01,1367.01
+U04,Groceries,2025-09-01,1332.03
+U04,Groceries,2025-10-01,1469.2
+U04,Groceries,2025-11-01,1337.46
+U04,Groceries,2025-12-01,1944.69
+U04,Groceries,2026-01-01,1178.25
+U04,Groceries,2026-02-01,1315.33
+U04,Groceries,2026-03-01,1204.64
+U04,Groceries,2026-04-01,1455.59
+U04,Groceries,2026-05-01,1278.27
+U04,Groceries,2026-06-01,1472.72
+U04,Health,2024-01-01,190.29
+U04,Health,2024-02-01,196.72
+U04,Health,2024-03-01,0.0
+U04,Health,2024-04-01,186.66
+U04,Health,2024-05-01,169.58
+U04,Health,2024-06-01,206.69
+U04,Health,2024-07-01,192.6
+U04,Health,2024-08-01,225.53
+U04,Health,2024-09-01,169.48
+U04,Health,2024-10-01,244.84
+U04,Health,2024-11-01,0.0
+U04,Health,2024-12-01,192.65
+U04,Health,2025-01-01,236.98
+U04,Health,2025-02-01,202.27
+U04,Health,2025-03-01,158.95
+U04,Health,2025-04-01,167.45
+U04,Health,2025-05-01,189.97
+U04,Health,2025-06-01,222.43
+U04,Health,2025-07-01,0.0
+U04,Health,2025-08-01,245.64
+U04,Health,2025-09-01,201.18
+U04,Health,2025-10-01,0.0
+U04,Health,2025-11-01,190.94
+U04,Health,2025-12-01,205.04
+U04,Health,2026-01-01,0.0
+U04,Health,2026-02-01,219.59
+U04,Health,2026-03-01,0.0
+U04,Health,2026-04-01,156.31
+U04,Health,2026-05-01,194.68
+U04,Health,2026-06-01,208.6
+U04,Personal & Other,2024-01-01,216.77
+U04,Personal & Other,2024-02-01,219.27
+U04,Personal & Other,2024-03-01,248.87
+U04,Personal & Other,2024-04-01,227.97
+U04,Personal & Other,2024-05-01,256.03
+U04,Personal & Other,2024-06-01,266.6
+U04,Personal & Other,2024-07-01,202.4
+U04,Personal & Other,2024-08-01,223.1
+U04,Personal & Other,2024-09-01,252.7
+U04,Personal & Other,2024-10-01,228.48
+U04,Personal & Other,2024-11-01,243.37
+U04,Personal & Other,2024-12-01,230.84
+U04,Personal & Other,2025-01-01,278.85
+U04,Personal & Other,2025-02-01,236.85
+U04,Personal & Other,2025-03-01,276.74
+U04,Personal & Other,2025-04-01,248.48
+U04,Personal & Other,2025-05-01,236.72
+U04,Personal & Other,2025-06-01,233.13
+U04,Personal & Other,2025-07-01,244.38
+U04,Personal & Other,2025-08-01,239.65
+U04,Personal & Other,2025-09-01,226.95
+U04,Personal & Other,2025-10-01,246.72
+U04,Personal & Other,2025-11-01,254.87
+U04,Personal & Other,2025-12-01,250.78
+U04,Personal & Other,2026-01-01,221.05
+U04,Personal & Other,2026-02-01,221.08
+U04,Personal & Other,2026-03-01,183.03
+U04,Personal & Other,2026-04-01,254.01
+U04,Personal & Other,2026-05-01,217.08
+U04,Personal & Other,2026-06-01,245.32
+U04,Rent & Housing,2024-01-01,1886.52
+U04,Rent & Housing,2024-02-01,1919.95
+U04,Rent & Housing,2024-03-01,1465.18
+U04,Rent & Housing,2024-04-01,2000.29
+U04,Rent & Housing,2024-05-01,1585.33
+U04,Rent & Housing,2024-06-01,1877.63
+U04,Rent & Housing,2024-07-01,1912.93
+U04,Rent & Housing,2024-08-01,2009.9
+U04,Rent & Housing,2024-09-01,1749.68
+U04,Rent & Housing,2024-10-01,2014.81
+U04,Rent & Housing,2024-11-01,1921.59
+U04,Rent & Housing,2024-12-01,2159.18
+U04,Rent & Housing,2025-01-01,2082.56
+U04,Rent & Housing,2025-02-01,2379.85
+U04,Rent & Housing,2025-03-01,1736.48
+U04,Rent & Housing,2025-04-01,1822.63
+U04,Rent & Housing,2025-05-01,1799.64
+U04,Rent & Housing,2025-06-01,2226.16
+U04,Rent & Housing,2025-07-01,1889.04
+U04,Rent & Housing,2025-08-01,1854.77
+U04,Rent & Housing,2025-09-01,1852.78
+U04,Rent & Housing,2025-10-01,1914.49
+U04,Rent & Housing,2025-11-01,1795.44
+U04,Rent & Housing,2025-12-01,1676.75
+U04,Rent & Housing,2026-01-01,2256.13
+U04,Rent & Housing,2026-02-01,1989.64
+U04,Rent & Housing,2026-03-01,1978.19
+U04,Rent & Housing,2026-04-01,1938.19
+U04,Rent & Housing,2026-05-01,1792.97
+U04,Rent & Housing,2026-06-01,2159.16
+U04,Savings & Family Support,2024-01-01,603.32
+U04,Savings & Family Support,2024-02-01,520.57
+U04,Savings & Family Support,2024-03-01,468.97
+U04,Savings & Family Support,2024-04-01,552.29
+U04,Savings & Family Support,2024-05-01,536.87
+U04,Savings & Family Support,2024-06-01,441.92
+U04,Savings & Family Support,2024-07-01,575.94
+U04,Savings & Family Support,2024-08-01,339.76
+U04,Savings & Family Support,2024-09-01,561.03
+U04,Savings & Family Support,2024-10-01,483.56
+U04,Savings & Family Support,2024-11-01,536.34
+U04,Savings & Family Support,2024-12-01,796.92
+U04,Savings & Family Support,2025-01-01,548.03
+U04,Savings & Family Support,2025-02-01,515.96
+U04,Savings & Family Support,2025-03-01,551.34
+U04,Savings & Family Support,2025-04-01,523.35
+U04,Savings & Family Support,2025-05-01,495.74
+U04,Savings & Family Support,2025-06-01,448.13
+U04,Savings & Family Support,2025-07-01,561.43
+U04,Savings & Family Support,2025-08-01,504.56
+U04,Savings & Family Support,2025-09-01,532.13
+U04,Savings & Family Support,2025-10-01,581.72
+U04,Savings & Family Support,2025-11-01,486.85
+U04,Savings & Family Support,2025-12-01,850.33
+U04,Savings & Family Support,2026-01-01,539.76
+U04,Savings & Family Support,2026-02-01,512.29
+U04,Savings & Family Support,2026-03-01,592.77
+U04,Savings & Family Support,2026-04-01,483.88
+U04,Savings & Family Support,2026-05-01,528.23
+U04,Savings & Family Support,2026-06-01,534.74
+U04,Transport,2024-01-01,966.96
+U04,Transport,2024-02-01,1153.24
+U04,Transport,2024-03-01,1106.11
+U04,Transport,2024-04-01,1254.83
+U04,Transport,2024-05-01,1052.58
+U04,Transport,2024-06-01,1024.06
+U04,Transport,2024-07-01,906.1
+U04,Transport,2024-08-01,1013.81
+U04,Transport,2024-09-01,1181.69
+U04,Transport,2024-10-01,940.62
+U04,Transport,2024-11-01,1215.56
+U04,Transport,2024-12-01,1379.5
+U04,Transport,2025-01-01,963.46
+U04,Transport,2025-02-01,1055.31
+U04,Transport,2025-03-01,1018.59
+U04,Transport,2025-04-01,989.0
+U04,Transport,2025-05-01,1076.61
+U04,Transport,2025-06-01,1102.86
+U04,Transport,2025-07-01,901.78
+U04,Transport,2025-08-01,1893.51
+U04,Transport,2025-09-01,1003.51
+U04,Transport,2025-10-01,1071.79
+U04,Transport,2025-11-01,1120.01
+U04,Transport,2025-12-01,1232.76
+U04,Transport,2026-01-01,898.97
+U04,Transport,2026-02-01,971.64
+U04,Transport,2026-03-01,984.19
+U04,Transport,2026-04-01,1074.58
+U04,Transport,2026-05-01,978.39
+U04,Transport,2026-06-01,1591.1
+U04,Utilities,2024-01-01,426.75
+U04,Utilities,2024-02-01,466.28
+U04,Utilities,2024-03-01,358.86
+U04,Utilities,2024-04-01,431.77
+U04,Utilities,2024-05-01,360.26
+U04,Utilities,2024-06-01,501.53
+U04,Utilities,2024-07-01,444.1
+U04,Utilities,2024-08-01,583.71
+U04,Utilities,2024-09-01,405.46
+U04,Utilities,2024-10-01,463.4
+U04,Utilities,2024-11-01,468.23
+U04,Utilities,2024-12-01,476.77
+U04,Utilities,2025-01-01,390.12
+U04,Utilities,2025-02-01,449.2
+U04,Utilities,2025-03-01,431.52
+U04,Utilities,2025-04-01,444.48
+U04,Utilities,2025-05-01,376.71
+U04,Utilities,2025-06-01,510.68
+U04,Utilities,2025-07-01,498.67
+U04,Utilities,2025-08-01,447.44
+U04,Utilities,2025-09-01,458.8
+U04,Utilities,2025-10-01,2531.94
+U04,Utilities,2025-11-01,430.92
+U04,Utilities,2025-12-01,385.33
+U04,Utilities,2026-01-01,320.64
+U04,Utilities,2026-02-01,405.74
+U04,Utilities,2026-03-01,435.75
+U04,Utilities,2026-04-01,367.02
+U04,Utilities,2026-05-01,398.43
+U04,Utilities,2026-06-01,552.26
+U05,Airtime & Data,2024-01-01,412.7
+U05,Airtime & Data,2024-02-01,381.41
+U05,Airtime & Data,2024-03-01,426.9
+U05,Airtime & Data,2024-04-01,407.66
+U05,Airtime & Data,2024-05-01,413.32
+U05,Airtime & Data,2024-06-01,409.93
+U05,Airtime & Data,2024-07-01,391.59
+U05,Airtime & Data,2024-08-01,396.2
+U05,Airtime & Data,2024-09-01,409.93
+U05,Airtime & Data,2024-10-01,372.22
+U05,Airtime & Data,2024-11-01,368.29
+U05,Airtime & Data,2024-12-01,364.29
+U05,Airtime & Data,2025-01-01,364.39
+U05,Airtime & Data,2025-02-01,406.73
+U05,Airtime & Data,2025-03-01,430.91
+U05,Airtime & Data,2025-04-01,391.94
+U05,Airtime & Data,2025-05-01,389.67
+U05,Airtime & Data,2025-06-01,375.1
+U05,Airtime & Data,2025-07-01,413.06
+U05,Airtime & Data,2025-08-01,439.12
+U05,Airtime & Data,2025-09-01,479.39
+U05,Airtime & Data,2025-10-01,411.36
+U05,Airtime & Data,2025-11-01,414.53
+U05,Airtime & Data,2025-12-01,389.08
+U05,Airtime & Data,2026-01-01,453.13
+U05,Airtime & Data,2026-02-01,1396.21
+U05,Airtime & Data,2026-03-01,419.29
+U05,Airtime & Data,2026-04-01,410.96
+U05,Airtime & Data,2026-05-01,437.42
+U05,Airtime & Data,2026-06-01,451.69
+U05,Education,2024-01-01,280.52
+U05,Education,2024-02-01,140.82
+U05,Education,2024-03-01,117.05
+U05,Education,2024-04-01,123.71
+U05,Education,2024-05-01,287.83
+U05,Education,2024-06-01,118.54
+U05,Education,2024-07-01,157.31
+U05,Education,2024-08-01,133.46
+U05,Education,2024-09-01,372.26
+U05,Education,2024-10-01,128.5
+U05,Education,2024-11-01,150.72
+U05,Education,2024-12-01,144.91
+U05,Education,2025-01-01,381.12
+U05,Education,2025-02-01,147.89
+U05,Education,2025-03-01,143.2
+U05,Education,2025-04-01,140.02
+U05,Education,2025-05-01,324.68
+U05,Education,2025-06-01,137.2
+U05,Education,2025-07-01,153.14
+U05,Education,2025-08-01,140.91
+U05,Education,2025-09-01,348.96
+U05,Education,2025-10-01,149.9
+U05,Education,2025-11-01,156.38
+U05,Education,2025-12-01,161.87
+U05,Education,2026-01-01,393.83
+U05,Education,2026-02-01,164.69
+U05,Education,2026-03-01,149.5
+U05,Education,2026-04-01,138.3
+U05,Education,2026-05-01,322.68
+U05,Education,2026-06-01,146.12
+U05,Entertainment & Eating Out,2024-01-01,1357.72
+U05,Entertainment & Eating Out,2024-02-01,2250.92
+U05,Entertainment & Eating Out,2024-03-01,1871.33
+U05,Entertainment & Eating Out,2024-04-01,2119.27
+U05,Entertainment & Eating Out,2024-05-01,2866.81
+U05,Entertainment & Eating Out,2024-06-01,1764.74
+U05,Entertainment & Eating Out,2024-07-01,1996.83
+U05,Entertainment & Eating Out,2024-08-01,1579.12
+U05,Entertainment & Eating Out,2024-09-01,2102.93
+U05,Entertainment & Eating Out,2024-10-01,2093.7
+U05,Entertainment & Eating Out,2024-11-01,2063.78
+U05,Entertainment & Eating Out,2024-12-01,2977.1
+U05,Entertainment & Eating Out,2025-01-01,1461.62
+U05,Entertainment & Eating Out,2025-02-01,2156.3
+U05,Entertainment & Eating Out,2025-03-01,1969.57
+U05,Entertainment & Eating Out,2025-04-01,1676.73
+U05,Entertainment & Eating Out,2025-05-01,2092.37
+U05,Entertainment & Eating Out,2025-06-01,2412.67
+U05,Entertainment & Eating Out,2025-07-01,1859.0
+U05,Entertainment & Eating Out,2025-08-01,1654.99
+U05,Entertainment & Eating Out,2025-09-01,2548.03
+U05,Entertainment & Eating Out,2025-10-01,3379.93
+U05,Entertainment & Eating Out,2025-11-01,2177.56
+U05,Entertainment & Eating Out,2025-12-01,3411.09
+U05,Entertainment & Eating Out,2026-01-01,1335.19
+U05,Entertainment & Eating Out,2026-02-01,2167.38
+U05,Entertainment & Eating Out,2026-03-01,2076.47
+U05,Entertainment & Eating Out,2026-04-01,2643.0
+U05,Entertainment & Eating Out,2026-05-01,2377.41
+U05,Entertainment & Eating Out,2026-06-01,2525.59
+U05,Groceries,2024-01-01,898.08
+U05,Groceries,2024-02-01,1344.1
+U05,Groceries,2024-03-01,1299.43
+U05,Groceries,2024-04-01,1485.82
+U05,Groceries,2024-05-01,1430.84
+U05,Groceries,2024-06-01,1503.77
+U05,Groceries,2024-07-01,1448.2
+U05,Groceries,2024-08-01,1234.42
+U05,Groceries,2024-09-01,1415.49
+U05,Groceries,2024-10-01,868.74
+U05,Groceries,2024-11-01,1368.02
+U05,Groceries,2024-12-01,1702.48
+U05,Groceries,2025-01-01,1357.07
+U05,Groceries,2025-02-01,1169.32
+U05,Groceries,2025-03-01,1280.52
+U05,Groceries,2025-04-01,1427.54
+U05,Groceries,2025-05-01,1271.75
+U05,Groceries,2025-06-01,1522.09
+U05,Groceries,2025-07-01,1360.76
+U05,Groceries,2025-08-01,1437.75
+U05,Groceries,2025-09-01,1529.51
+U05,Groceries,2025-10-01,1297.03
+U05,Groceries,2025-11-01,1682.86
+U05,Groceries,2025-12-01,1851.86
+U05,Groceries,2026-01-01,1465.13
+U05,Groceries,2026-02-01,1540.54
+U05,Groceries,2026-03-01,1400.08
+U05,Groceries,2026-04-01,1366.74
+U05,Groceries,2026-05-01,1609.59
+U05,Groceries,2026-06-01,1427.31
+U05,Health,2024-01-01,0.0
+U05,Health,2024-02-01,193.13
+U05,Health,2024-03-01,158.7
+U05,Health,2024-04-01,180.5
+U05,Health,2024-05-01,181.83
+U05,Health,2024-06-01,188.59
+U05,Health,2024-07-01,170.91
+U05,Health,2024-08-01,113.87
+U05,Health,2024-09-01,0.0
+U05,Health,2024-10-01,189.52
+U05,Health,2024-11-01,0.0
+U05,Health,2024-12-01,173.64
+U05,Health,2025-01-01,0.0
+U05,Health,2025-02-01,0.0
+U05,Health,2025-03-01,170.03
+U05,Health,2025-04-01,0.0
+U05,Health,2025-05-01,185.24
+U05,Health,2025-06-01,165.88
+U05,Health,2025-07-01,0.0
+U05,Health,2025-08-01,153.71
+U05,Health,2025-09-01,166.85
+U05,Health,2025-10-01,196.48
+U05,Health,2025-11-01,188.11
+U05,Health,2025-12-01,150.23
+U05,Health,2026-01-01,0.0
+U05,Health,2026-02-01,183.34
+U05,Health,2026-03-01,0.0
+U05,Health,2026-04-01,177.25
+U05,Health,2026-05-01,411.87
+U05,Health,2026-06-01,177.06
+U05,Personal & Other,2024-01-01,755.49
+U05,Personal & Other,2024-02-01,702.39
+U05,Personal & Other,2024-03-01,743.59
+U05,Personal & Other,2024-04-01,701.83
+U05,Personal & Other,2024-05-01,810.74
+U05,Personal & Other,2024-06-01,627.78
+U05,Personal & Other,2024-07-01,887.99
+U05,Personal & Other,2024-08-01,748.06
+U05,Personal & Other,2024-09-01,710.27
+U05,Personal & Other,2024-10-01,783.81
+U05,Personal & Other,2024-11-01,1006.34
+U05,Personal & Other,2024-12-01,880.68
+U05,Personal & Other,2025-01-01,773.33
+U05,Personal & Other,2025-02-01,1077.2
+U05,Personal & Other,2025-03-01,891.71
+U05,Personal & Other,2025-04-01,745.8
+U05,Personal & Other,2025-05-01,798.75
+U05,Personal & Other,2025-06-01,149.16
+U05,Personal & Other,2025-07-01,822.02
+U05,Personal & Other,2025-08-01,811.89
+U05,Personal & Other,2025-09-01,2363.27
+U05,Personal & Other,2025-10-01,978.04
+U05,Personal & Other,2025-11-01,667.82
+U05,Personal & Other,2025-12-01,707.86
+U05,Personal & Other,2026-01-01,778.47
+U05,Personal & Other,2026-02-01,944.19
+U05,Personal & Other,2026-03-01,930.94
+U05,Personal & Other,2026-04-01,816.45
+U05,Personal & Other,2026-05-01,909.89
+U05,Personal & Other,2026-06-01,811.25
+U05,Rent & Housing,2024-01-01,2790.72
+U05,Rent & Housing,2024-02-01,3451.01
+U05,Rent & Housing,2024-03-01,3161.14
+U05,Rent & Housing,2024-04-01,3586.52
+U05,Rent & Housing,2024-05-01,3798.56
+U05,Rent & Housing,2024-06-01,3634.72
+U05,Rent & Housing,2024-07-01,3269.79
+U05,Rent & Housing,2024-08-01,3464.36
+U05,Rent & Housing,2024-09-01,3228.07
+U05,Rent & Housing,2024-10-01,3353.08
+U05,Rent & Housing,2024-11-01,2975.56
+U05,Rent & Housing,2024-12-01,3451.62
+U05,Rent & Housing,2025-01-01,3695.4
+U05,Rent & Housing,2025-02-01,2957.12
+U05,Rent & Housing,2025-03-01,2808.07
+U05,Rent & Housing,2025-04-01,3632.4
+U05,Rent & Housing,2025-05-01,3285.58
+U05,Rent & Housing,2025-06-01,2640.97
+U05,Rent & Housing,2025-07-01,3675.68
+U05,Rent & Housing,2025-08-01,3633.77
+U05,Rent & Housing,2025-09-01,3451.21
+U05,Rent & Housing,2025-10-01,3322.43
+U05,Rent & Housing,2025-11-01,3467.22
+U05,Rent & Housing,2025-12-01,3524.58
+U05,Rent & Housing,2026-01-01,3399.57
+U05,Rent & Housing,2026-02-01,3810.87
+U05,Rent & Housing,2026-03-01,2856.19
+U05,Rent & Housing,2026-04-01,3934.65
+U05,Rent & Housing,2026-05-01,3842.81
+U05,Rent & Housing,2026-06-01,3359.14
+U05,Savings & Family Support,2024-01-01,439.48
+U05,Savings & Family Support,2024-02-01,1057.58
+U05,Savings & Family Support,2024-03-01,434.41
+U05,Savings & Family Support,2024-04-01,417.32
+U05,Savings & Family Support,2024-05-01,507.56
+U05,Savings & Family Support,2024-06-01,364.11
+U05,Savings & Family Support,2024-07-01,418.05
+U05,Savings & Family Support,2024-08-01,426.65
+U05,Savings & Family Support,2024-09-01,489.41
+U05,Savings & Family Support,2024-10-01,468.37
+U05,Savings & Family Support,2024-11-01,1194.41
+U05,Savings & Family Support,2024-12-01,620.7
+U05,Savings & Family Support,2025-01-01,442.23
+U05,Savings & Family Support,2025-02-01,418.41
+U05,Savings & Family Support,2025-03-01,462.75
+U05,Savings & Family Support,2025-04-01,442.93
+U05,Savings & Family Support,2025-05-01,370.22
+U05,Savings & Family Support,2025-06-01,463.42
+U05,Savings & Family Support,2025-07-01,447.89
+U05,Savings & Family Support,2025-08-01,440.36
+U05,Savings & Family Support,2025-09-01,407.41
+U05,Savings & Family Support,2025-10-01,483.78
+U05,Savings & Family Support,2025-11-01,424.18
+U05,Savings & Family Support,2025-12-01,637.27
+U05,Savings & Family Support,2026-01-01,406.89
+U05,Savings & Family Support,2026-02-01,536.72
+U05,Savings & Family Support,2026-03-01,471.58
+U05,Savings & Family Support,2026-04-01,500.26
+U05,Savings & Family Support,2026-05-01,370.72
+U05,Savings & Family Support,2026-06-01,508.71
+U05,Transport,2024-01-01,1342.06
+U05,Transport,2024-02-01,1271.72
+U05,Transport,2024-03-01,1225.59
+U05,Transport,2024-04-01,1296.63
+U05,Transport,2024-05-01,1309.52
+U05,Transport,2024-06-01,1330.01
+U05,Transport,2024-07-01,1160.24
+U05,Transport,2024-08-01,977.72
+U05,Transport,2024-09-01,996.57
+U05,Transport,2024-10-01,1284.4
+U05,Transport,2024-11-01,973.95
+U05,Transport,2024-12-01,1493.25
+U05,Transport,2025-01-01,860.9
+U05,Transport,2025-02-01,1242.59
+U05,Transport,2025-03-01,1200.28
+U05,Transport,2025-04-01,1321.7
+U05,Transport,2025-05-01,1323.53
+U05,Transport,2025-06-01,1579.13
+U05,Transport,2025-07-01,1494.19
+U05,Transport,2025-08-01,1312.58
+U05,Transport,2025-09-01,1015.72
+U05,Transport,2025-10-01,1215.35
+U05,Transport,2025-11-01,1280.06
+U05,Transport,2025-12-01,1407.36
+U05,Transport,2026-01-01,1460.57
+U05,Transport,2026-02-01,1304.14
+U05,Transport,2026-03-01,1451.48
+U05,Transport,2026-04-01,1089.51
+U05,Transport,2026-05-01,1285.31
+U05,Transport,2026-06-01,1258.13
+U05,Utilities,2024-01-01,333.1
+U05,Utilities,2024-02-01,356.99
+U05,Utilities,2024-03-01,349.73
+U05,Utilities,2024-04-01,346.84
+U05,Utilities,2024-05-01,296.32
+U05,Utilities,2024-06-01,483.13
+U05,Utilities,2024-07-01,413.54
+U05,Utilities,2024-08-01,415.05
+U05,Utilities,2024-09-01,338.26
+U05,Utilities,2024-10-01,426.81
+U05,Utilities,2024-11-01,417.16
+U05,Utilities,2024-12-01,306.32
+U05,Utilities,2025-01-01,345.41
+U05,Utilities,2025-02-01,357.32
+U05,Utilities,2025-03-01,323.36
+U05,Utilities,2025-04-01,359.08
+U05,Utilities,2025-05-01,328.46
+U05,Utilities,2025-06-01,514.9
+U05,Utilities,2025-07-01,487.64
+U05,Utilities,2025-08-01,469.3
+U05,Utilities,2025-09-01,440.75
+U05,Utilities,2025-10-01,521.86
+U05,Utilities,2025-11-01,450.4
+U05,Utilities,2025-12-01,356.33
+U05,Utilities,2026-01-01,434.79
+U05,Utilities,2026-02-01,353.45
+U05,Utilities,2026-03-01,370.97
+U05,Utilities,2026-04-01,343.78
+U05,Utilities,2026-05-01,353.42
+U05,Utilities,2026-06-01,503.31
+U06,Airtime & Data,2024-01-01,184.61
+U06,Airtime & Data,2024-02-01,149.86
+U06,Airtime & Data,2024-03-01,153.09
+U06,Airtime & Data,2024-04-01,175.66
+U06,Airtime & Data,2024-05-01,204.02
+U06,Airtime & Data,2024-06-01,180.62
+U06,Airtime & Data,2024-07-01,180.97
+U06,Airtime & Data,2024-08-01,188.46
+U06,Airtime & Data,2024-09-01,171.94
+U06,Airtime & Data,2024-10-01,164.7
+U06,Airtime & Data,2024-11-01,182.22
+U06,Airtime & Data,2024-12-01,172.36
+U06,Airtime & Data,2025-01-01,183.73
+U06,Airtime & Data,2025-02-01,183.07
+U06,Airtime & Data,2025-03-01,172.63
+U06,Airtime & Data,2025-04-01,188.62
+U06,Airtime & Data,2025-05-01,183.04
+U06,Airtime & Data,2025-06-01,152.82
+U06,Airtime & Data,2025-07-01,162.04
+U06,Airtime & Data,2025-08-01,175.38
+U06,Airtime & Data,2025-09-01,236.19
+U06,Airtime & Data,2025-10-01,201.15
+U06,Airtime & Data,2025-11-01,233.31
+U06,Airtime & Data,2025-12-01,181.42
+U06,Airtime & Data,2026-01-01,300.17
+U06,Airtime & Data,2026-02-01,177.52
+U06,Airtime & Data,2026-03-01,186.51
+U06,Airtime & Data,2026-04-01,171.17
+U06,Airtime & Data,2026-05-01,197.04
+U06,Airtime & Data,2026-06-01,213.33
+U06,Education,2024-01-01,509.31
+U06,Education,2024-02-01,186.79
+U06,Education,2024-03-01,206.69
+U06,Education,2024-04-01,156.95
+U06,Education,2024-05-01,529.6
+U06,Education,2024-06-01,158.32
+U06,Education,2024-07-01,171.69
+U06,Education,2024-08-01,197.25
+U06,Education,2024-09-01,491.66
+U06,Education,2024-10-01,160.93
+U06,Education,2024-11-01,151.85
+U06,Education,2024-12-01,200.66
+U06,Education,2025-01-01,476.89
+U06,Education,2025-02-01,176.76
+U06,Education,2025-03-01,191.81
+U06,Education,2025-04-01,188.35
+U06,Education,2025-05-01,419.22
+U06,Education,2025-06-01,210.78
+U06,Education,2025-07-01,201.37
+U06,Education,2025-08-01,180.65
+U06,Education,2025-09-01,504.16
+U06,Education,2025-10-01,191.03
+U06,Education,2025-11-01,184.04
+U06,Education,2025-12-01,185.35
+U06,Education,2026-01-01,478.33
+U06,Education,2026-02-01,180.39
+U06,Education,2026-03-01,188.98
+U06,Education,2026-04-01,162.53
+U06,Education,2026-05-01,488.95
+U06,Education,2026-06-01,191.5
+U06,Entertainment & Eating Out,2024-01-01,135.34
+U06,Entertainment & Eating Out,2024-02-01,193.37
+U06,Entertainment & Eating Out,2024-03-01,226.36
+U06,Entertainment & Eating Out,2024-04-01,160.73
+U06,Entertainment & Eating Out,2024-05-01,193.96
+U06,Entertainment & Eating Out,2024-06-01,198.28
+U06,Entertainment & Eating Out,2024-07-01,152.86
+U06,Entertainment & Eating Out,2024-08-01,210.9
+U06,Entertainment & Eating Out,2024-09-01,161.06
+U06,Entertainment & Eating Out,2024-10-01,125.87
+U06,Entertainment & Eating Out,2024-11-01,195.21
+U06,Entertainment & Eating Out,2024-12-01,301.28
+U06,Entertainment & Eating Out,2025-01-01,131.82
+U06,Entertainment & Eating Out,2025-02-01,188.48
+U06,Entertainment & Eating Out,2025-03-01,159.21
+U06,Entertainment & Eating Out,2025-04-01,197.34
+U06,Entertainment & Eating Out,2025-05-01,173.13
+U06,Entertainment & Eating Out,2025-06-01,182.34
+U06,Entertainment & Eating Out,2025-07-01,171.14
+U06,Entertainment & Eating Out,2025-08-01,172.07
+U06,Entertainment & Eating Out,2025-09-01,183.03
+U06,Entertainment & Eating Out,2025-10-01,180.11
+U06,Entertainment & Eating Out,2025-11-01,202.49
+U06,Entertainment & Eating Out,2025-12-01,257.38
+U06,Entertainment & Eating Out,2026-01-01,126.86
+U06,Entertainment & Eating Out,2026-02-01,195.17
+U06,Entertainment & Eating Out,2026-03-01,204.81
+U06,Entertainment & Eating Out,2026-04-01,170.06
+U06,Entertainment & Eating Out,2026-05-01,172.43
+U06,Entertainment & Eating Out,2026-06-01,167.06
+U06,Groceries,2024-01-01,994.84
+U06,Groceries,2024-02-01,1012.96
+U06,Groceries,2024-03-01,2195.01
+U06,Groceries,2024-04-01,914.06
+U06,Groceries,2024-05-01,1638.48
+U06,Groceries,2024-06-01,943.26
+U06,Groceries,2024-07-01,760.03
+U06,Groceries,2024-08-01,984.53
+U06,Groceries,2024-09-01,964.37
+U06,Groceries,2024-10-01,865.27
+U06,Groceries,2024-11-01,1272.32
+U06,Groceries,2024-12-01,1203.16
+U06,Groceries,2025-01-01,996.32
+U06,Groceries,2025-02-01,1117.81
+U06,Groceries,2025-03-01,871.82
+U06,Groceries,2025-04-01,795.44
+U06,Groceries,2025-05-01,907.08
+U06,Groceries,2025-06-01,928.58
+U06,Groceries,2025-07-01,930.04
+U06,Groceries,2025-08-01,1004.47
+U06,Groceries,2025-09-01,914.66
+U06,Groceries,2025-10-01,916.69
+U06,Groceries,2025-11-01,773.76
+U06,Groceries,2025-12-01,3170.0
+U06,Groceries,2026-01-01,947.53
+U06,Groceries,2026-02-01,831.8
+U06,Groceries,2026-03-01,862.63
+U06,Groceries,2026-04-01,875.84
+U06,Groceries,2026-05-01,1047.47
+U06,Groceries,2026-06-01,832.32
+U06,Health,2024-01-01,119.55
+U06,Health,2024-02-01,105.46
+U06,Health,2024-03-01,91.6
+U06,Health,2024-04-01,106.47
+U06,Health,2024-05-01,0.0
+U06,Health,2024-06-01,93.6
+U06,Health,2024-07-01,93.72
+U06,Health,2024-08-01,119.34
+U06,Health,2024-09-01,0.0
+U06,Health,2024-10-01,102.03
+U06,Health,2024-11-01,111.32
+U06,Health,2024-12-01,114.45
+U06,Health,2025-01-01,118.07
+U06,Health,2025-02-01,0.0
+U06,Health,2025-03-01,121.7
+U06,Health,2025-04-01,0.0
+U06,Health,2025-05-01,0.0
+U06,Health,2025-06-01,133.68
+U06,Health,2025-07-01,121.24
+U06,Health,2025-08-01,116.95
+U06,Health,2025-09-01,120.58
+U06,Health,2025-10-01,106.24
+U06,Health,2025-11-01,0.0
+U06,Health,2025-12-01,99.57
+U06,Health,2026-01-01,117.02
+U06,Health,2026-02-01,117.15
+U06,Health,2026-03-01,0.0
+U06,Health,2026-04-01,122.49
+U06,Health,2026-05-01,0.0
+U06,Health,2026-06-01,122.5
+U06,Personal & Other,2024-01-01,108.88
+U06,Personal & Other,2024-02-01,99.66
+U06,Personal & Other,2024-03-01,103.09
+U06,Personal & Other,2024-04-01,109.71
+U06,Personal & Other,2024-05-01,102.64
+U06,Personal & Other,2024-06-01,117.95
+U06,Personal & Other,2024-07-01,111.27
+U06,Personal & Other,2024-08-01,105.61
+U06,Personal & Other,2024-09-01,117.88
+U06,Personal & Other,2024-10-01,90.32
+U06,Personal & Other,2024-11-01,118.32
+U06,Personal & Other,2024-12-01,99.1
+U06,Personal & Other,2025-01-01,108.51
+U06,Personal & Other,2025-02-01,120.05
+U06,Personal & Other,2025-03-01,107.06
+U06,Personal & Other,2025-04-01,110.66
+U06,Personal & Other,2025-05-01,113.88
+U06,Personal & Other,2025-06-01,114.86
+U06,Personal & Other,2025-07-01,106.79
+U06,Personal & Other,2025-08-01,106.79
+U06,Personal & Other,2025-09-01,108.88
+U06,Personal & Other,2025-10-01,117.15
+U06,Personal & Other,2025-11-01,111.22
+U06,Personal & Other,2025-12-01,118.08
+U06,Personal & Other,2026-01-01,128.0
+U06,Personal & Other,2026-02-01,107.85
+U06,Personal & Other,2026-03-01,122.03
+U06,Personal & Other,2026-04-01,134.04
+U06,Personal & Other,2026-05-01,97.83
+U06,Personal & Other,2026-06-01,110.1
+U06,Rent & Housing,2024-01-01,1960.43
+U06,Rent & Housing,2024-02-01,1471.1
+U06,Rent & Housing,2024-03-01,1151.9
+U06,Rent & Housing,2024-04-01,1731.7
+U06,Rent & Housing,2024-05-01,1595.64
+U06,Rent & Housing,2024-06-01,1671.61
+U06,Rent & Housing,2024-07-01,1800.04
+U06,Rent & Housing,2024-08-01,1602.04
+U06,Rent & Housing,2024-09-01,1821.93
+U06,Rent & Housing,2024-10-01,1740.9
+U06,Rent & Housing,2024-11-01,1584.09
+U06,Rent & Housing,2024-12-01,1626.81
+U06,Rent & Housing,2025-01-01,1434.82
+U06,Rent & Housing,2025-02-01,1250.25
+U06,Rent & Housing,2025-03-01,1613.97
+U06,Rent & Housing,2025-04-01,1308.25
+U06,Rent & Housing,2025-05-01,1364.89
+U06,Rent & Housing,2025-06-01,1719.73
+U06,Rent & Housing,2025-07-01,1621.32
+U06,Rent & Housing,2025-08-01,1457.8
+U06,Rent & Housing,2025-09-01,1477.63
+U06,Rent & Housing,2025-10-01,1741.71
+U06,Rent & Housing,2025-11-01,1659.73
+U06,Rent & Housing,2025-12-01,1732.19
+U06,Rent & Housing,2026-01-01,1915.15
+U06,Rent & Housing,2026-02-01,1608.09
+U06,Rent & Housing,2026-03-01,1521.25
+U06,Rent & Housing,2026-04-01,1604.37
+U06,Rent & Housing,2026-05-01,13442.55
+U06,Rent & Housing,2026-06-01,1753.51
+U06,Savings & Family Support,2024-01-01,978.41
+U06,Savings & Family Support,2024-02-01,922.13
+U06,Savings & Family Support,2024-03-01,1040.19
+U06,Savings & Family Support,2024-04-01,917.74
+U06,Savings & Family Support,2024-05-01,988.91
+U06,Savings & Family Support,2024-06-01,995.69
+U06,Savings & Family Support,2024-07-01,1113.24
+U06,Savings & Family Support,2024-08-01,1490.72
+U06,Savings & Family Support,2024-09-01,870.07
+U06,Savings & Family Support,2024-10-01,1052.44
+U06,Savings & Family Support,2024-11-01,1143.8
+U06,Savings & Family Support,2024-12-01,1302.46
+U06,Savings & Family Support,2025-01-01,930.92
+U06,Savings & Family Support,2025-02-01,1103.15
+U06,Savings & Family Support,2025-03-01,1098.28
+U06,Savings & Family Support,2025-04-01,990.35
+U06,Savings & Family Support,2025-05-01,1000.53
+U06,Savings & Family Support,2025-06-01,1016.35
+U06,Savings & Family Support,2025-07-01,964.93
+U06,Savings & Family Support,2025-08-01,990.94
+U06,Savings & Family Support,2025-09-01,945.84
+U06,Savings & Family Support,2025-10-01,885.27
+U06,Savings & Family Support,2025-11-01,856.58
+U06,Savings & Family Support,2025-12-01,1583.82
+U06,Savings & Family Support,2026-01-01,921.99
+U06,Savings & Family Support,2026-02-01,1075.81
+U06,Savings & Family Support,2026-03-01,1145.25
+U06,Savings & Family Support,2026-04-01,1073.86
+U06,Savings & Family Support,2026-05-01,905.57
+U06,Savings & Family Support,2026-06-01,1217.65
+U06,Transport,2024-01-01,323.08
+U06,Transport,2024-02-01,306.43
+U06,Transport,2024-03-01,333.07
+U06,Transport,2024-04-01,348.76
+U06,Transport,2024-05-01,385.66
+U06,Transport,2024-06-01,294.42
+U06,Transport,2024-07-01,350.84
+U06,Transport,2024-08-01,424.69
+U06,Transport,2024-09-01,419.31
+U06,Transport,2024-10-01,319.8
+U06,Transport,2024-11-01,375.65
+U06,Transport,2024-12-01,425.15
+U06,Transport,2025-01-01,290.18
+U06,Transport,2025-02-01,395.51
+U06,Transport,2025-03-01,336.01
+U06,Transport,2025-04-01,416.89
+U06,Transport,2025-05-01,375.37
+U06,Transport,2025-06-01,417.54
+U06,Transport,2025-07-01,301.41
+U06,Transport,2025-08-01,434.05
+U06,Transport,2025-09-01,379.11
+U06,Transport,2025-10-01,398.47
+U06,Transport,2025-11-01,344.09
+U06,Transport,2025-12-01,493.94
+U06,Transport,2026-01-01,383.17
+U06,Transport,2026-02-01,320.3
+U06,Transport,2026-03-01,418.46
+U06,Transport,2026-04-01,302.58
+U06,Transport,2026-05-01,349.07
+U06,Transport,2026-06-01,409.97
+U06,Utilities,2024-01-01,239.05
+U06,Utilities,2024-02-01,257.76
+U06,Utilities,2024-03-01,247.1
+U06,Utilities,2024-04-01,238.1
+U06,Utilities,2024-05-01,276.21
+U06,Utilities,2024-06-01,320.12
+U06,Utilities,2024-07-01,307.37
+U06,Utilities,2024-08-01,291.97
+U06,Utilities,2024-09-01,236.5
+U06,Utilities,2024-10-01,632.92
+U06,Utilities,2024-11-01,276.7
+U06,Utilities,2024-12-01,258.73
+U06,Utilities,2025-01-01,240.49
+U06,Utilities,2025-02-01,227.95
+U06,Utilities,2025-03-01,292.13
+U06,Utilities,2025-04-01,207.1
+U06,Utilities,2025-05-01,288.9
+U06,Utilities,2025-06-01,317.99
+U06,Utilities,2025-07-01,319.22
+U06,Utilities,2025-08-01,346.2
+U06,Utilities,2025-09-01,215.01
+U06,Utilities,2025-10-01,295.56
+U06,Utilities,2025-11-01,275.89
+U06,Utilities,2025-12-01,277.56
+U06,Utilities,2026-01-01,237.53
+U06,Utilities,2026-02-01,305.71
+U06,Utilities,2026-03-01,230.07
+U06,Utilities,2026-04-01,278.47
+U06,Utilities,2026-05-01,254.67
+U06,Utilities,2026-06-01,829.49

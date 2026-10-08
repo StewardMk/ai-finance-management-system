@@ -1,0 +1,6 @@
+Model,MAE (ZMW),RMSE (ZMW),WAPE (%),"MAPE, nonzero months (%)"
+Seasonal naive (last year),184.6,768.38,20.9,14.9
+"ARIMA(1,1,1)",197.2,754.52,22.3,18.2
+Random Forest,221.66,774.17,25.1,23.4
+Linear Regression,288.01,778.6,32.6,45.0
+Naive (last month),304.06,1049.01,34.4,32.0
