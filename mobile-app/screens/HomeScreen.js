@@ -1,47 +1,86 @@
 import React from 'react';
-import { View, Text, ScrollView, StyleSheet } from 'react-native';
-import { Colors, styleFor } from '../theme';
 import {
-  userName,
-  recentTxns,
-  monthlyTotals,
-  overBudgetCategories,
-  totalForecastNextMonth,
-  totalBudget,
-} from '../mockData';
+  View,
+  Text,
+  ScrollView,
+  RefreshControl,
+  TouchableOpacity,
+  Alert,
+  StyleSheet,
+} from 'react-native';
+import { Colors, styleFor } from '../theme';
+import { api, useApi, monthLabel } from '../api';
 import SectionHeader from '../components/SectionHeader';
+import { Loading, ErrorBox } from '../components/Status';
 
-export default function HomeScreen() {
-  const overPct = ((totalForecastNextMonth - totalBudget) / totalBudget) * 100;
+// Live data: GET /api/spend/monthly-total, /api/forecast, /api/transactions/recent.
+export default function HomeScreen({ user, refreshKey, onSignOut }) {
+  const totals = useApi(() => api.monthlyTotals(6), [refreshKey]);
+  const fc = useApi(() => api.forecast(), [refreshKey]);
+  const recent = useApi(() => api.recent(4), [refreshKey]);
+
+  const loading = totals.loading || fc.loading || recent.loading;
+  const hasAny = totals.data || fc.data || recent.data;
+  const error = totals.error || fc.error || recent.error;
+
+  const reloadAll = () => {
+    totals.reload();
+    fc.reload();
+    recent.reload();
+  };
+
+  if (!hasAny && loading) return <Loading label="Loading your overview…" />;
+  if (!hasAny && error) return <ErrorBox message={error} onRetry={reloadAll} />;
+
+  const months = totals.data || [];
+  const lastMonth = months.length ? months[months.length - 1] : null;
+  const maxVal = months.length ? Math.max(...months.map((m) => m.value), 1) : 1;
+
+  const items = (fc.data && fc.data.items) || [];
+  const totalForecast = fc.data ? fc.data.totalForecast : 0;
+  const totalBudget = fc.data ? fc.data.totalBudget : 0;
+  const hasForecast = items.length > 0 && totalBudget > 0;
+  const overPct = hasForecast ? ((totalForecast - totalBudget) / totalBudget) * 100 : 0;
   const isOver = overPct > 0;
-  const lastMonth = monthlyTotals[monthlyTotals.length - 1];
-  const maxVal = Math.max(...monthlyTotals.map((m) => m.value));
+  const overItems = items.filter((f) => f.isOverBudget).slice(0, 3);
+  const txns = recent.data || [];
+
+  const confirmSignOut = () =>
+    Alert.alert('Sign out', 'Do you want to sign out?', [
+      { text: 'Cancel', style: 'cancel' },
+      { text: 'Sign out', style: 'destructive', onPress: onSignOut },
+    ]);
 
   return (
-    <ScrollView contentContainerStyle={styles.content}>
+    <ScrollView
+      contentContainerStyle={styles.content}
+      refreshControl={<RefreshControl refreshing={loading} onRefresh={reloadAll} />}
+    >
       <View style={styles.headerRow}>
-        <View>
+        <View style={{ flex: 1 }}>
           <Text style={styles.welcome}>Welcome back</Text>
-          <Text style={styles.userName}>{userName}</Text>
+          <Text style={styles.userName}>{user.full_name || user.email}</Text>
+          {user.profile ? <Text style={styles.profile}>{user.profile}</Text> : null}
         </View>
-        <View style={styles.avatar}>
+        <TouchableOpacity style={styles.avatar} onPress={confirmSignOut}>
           <Text style={{ fontSize: 18 }}>🙂</Text>
-        </View>
+        </TouchableOpacity>
       </View>
 
-      {/* This month total + mini bar-chart sparkline */}
+      {error ? (
+        <Text style={styles.inlineError}>Some data could not be loaded: {error}</Text>
+      ) : null}
+
+      {/* Latest month total + mini bar-chart sparkline */}
       <View style={styles.summaryCard}>
-        <Text style={styles.summaryLabel}>Spent this month</Text>
-        <Text style={styles.summaryValue}>K {lastMonth.value.toFixed(2)}</Text>
+        <Text style={styles.summaryLabel}>
+          {lastMonth ? `Spent in ${monthLabel(lastMonth.month)}` : 'Spent this month'}
+        </Text>
+        <Text style={styles.summaryValue}>K {(lastMonth ? lastMonth.value : 0).toFixed(2)}</Text>
         <View style={styles.sparkRow}>
-          {monthlyTotals.map((m) => (
-            <View key={m.label} style={styles.sparkCol}>
-              <View
-                style={[
-                  styles.sparkBar,
-                  { height: 8 + (m.value / maxVal) * 34 },
-                ]}
-              />
+          {months.map((m) => (
+            <View key={m.month} style={styles.sparkCol}>
+              <View style={[styles.sparkBar, { height: 8 + (m.value / maxVal) * 34 }]} />
               <Text style={styles.sparkLabel}>{m.label}</Text>
             </View>
           ))}
@@ -49,43 +88,55 @@ export default function HomeScreen() {
       </View>
 
       <View style={styles.sectionGap}>
-        <SectionHeader title="Next month at a glance" />
+        <SectionHeader
+          title={fc.data && fc.data.month ? `${monthLabel(fc.data.month)} at a glance` : 'Next month at a glance'}
+        />
       </View>
       <View style={styles.statRow}>
         <View style={[styles.statTile, { marginRight: 12 }]}>
           <Text style={styles.statIcon}>📈</Text>
           <Text style={[styles.statValue, { color: Colors.blue }]}>
-            K {totalForecastNextMonth.toFixed(0)}
+            {hasForecast ? `K ${totalForecast.toFixed(0)}` : '—'}
           </Text>
           <Text style={styles.statLabel}>Forecast total</Text>
         </View>
         <View style={styles.statTile}>
-          <Text style={styles.statIcon}>{isOver ? '⚠️' : '✅'}</Text>
+          <Text style={styles.statIcon}>{!hasForecast ? '➖' : isOver ? '⚠️' : '✅'}</Text>
           <Text
             style={[
               styles.statValue,
-              { color: isOver ? Colors.over : Colors.good },
+              { color: !hasForecast ? Colors.muted : isOver ? Colors.over : Colors.good },
             ]}
           >
-            {Math.abs(overPct).toFixed(1)}%
+            {hasForecast ? `${Math.abs(overPct).toFixed(1)}%` : '—'}
           </Text>
-          <Text style={styles.statLabel}>{isOver ? 'Over budget' : 'Under budget'}</Text>
+          <Text style={styles.statLabel}>
+            {!hasForecast ? 'Budget check' : isOver ? 'Over budget' : 'Under budget'}
+          </Text>
         </View>
       </View>
 
       <View style={styles.sectionGap}>
         <SectionHeader title="Categories likely to run over" />
       </View>
-      {overBudgetCategories.slice(0, 3).map((f) => (
-        <OverBudgetRow key={f.category} f={f} />
-      ))}
+      {overItems.length === 0 ? (
+        <Text style={styles.emptyNote}>
+          {hasForecast
+            ? 'No category is forecast to run over budget. 🎉'
+            : 'Add a few months of expenses to see forecasts.'}
+        </Text>
+      ) : (
+        overItems.map((f) => <OverBudgetRow key={f.category} f={f} />)
+      )}
 
       <View style={styles.sectionGap}>
         <SectionHeader title="Recent transactions" />
       </View>
-      {recentTxns.slice(0, 4).map((t, i) => (
-        <TxnRow key={`${t.date}-${i}`} t={t} />
-      ))}
+      {txns.length === 0 ? (
+        <Text style={styles.emptyNote}>No transactions yet. Tap + to add your first.</Text>
+      ) : (
+        txns.map((t) => <TxnRow key={t.id} t={t} />)
+      )}
     </ScrollView>
   );
 }
@@ -109,17 +160,23 @@ function OverBudgetRow({ f }) {
 }
 
 function TxnRow({ t }) {
-  const style = styleFor(t.category);
+  const isIncome = t.type === 'income';
+  const label = isIncome ? 'Income' : t.category;
+  const style = styleFor(isIncome ? null : t.category);
   return (
     <View style={styles.txnRow}>
       <View style={[styles.iconCircle, { backgroundColor: `${style.color}22` }]}>
-        <Text style={styles.iconEmoji}>{style.emoji}</Text>
+        <Text style={styles.iconEmoji}>{isIncome ? '💵' : style.emoji}</Text>
       </View>
       <View style={{ flex: 1, marginLeft: 12 }}>
-        <Text style={styles.rowTitle}>{t.merchant}</Text>
-        <Text style={styles.rowSub}>{t.category} • {t.date}</Text>
+        <Text style={styles.rowTitle}>{t.merchant || t.description || label}</Text>
+        <Text style={styles.rowSub}>
+          {label} • {t.date}
+        </Text>
       </View>
-      <Text style={styles.txnAmount}>- K {t.amount.toFixed(2)}</Text>
+      <Text style={[styles.txnAmount, isIncome && { color: Colors.good }]}>
+        {isIncome ? '+' : '-'} K {t.amount.toFixed(2)}
+      </Text>
     </View>
   );
 }
@@ -133,6 +190,7 @@ const styles = StyleSheet.create({
   },
   welcome: { color: Colors.muted, fontSize: 13 },
   userName: { fontSize: 18, fontWeight: '700', color: Colors.ink },
+  profile: { fontSize: 12, color: Colors.muted, marginTop: 1 },
   avatar: {
     width: 40,
     height: 40,
@@ -141,6 +199,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
+  inlineError: { color: Colors.over, fontSize: 12, marginTop: 12 },
   summaryCard: {
     marginTop: 20,
     backgroundColor: Colors.navy,
@@ -179,6 +238,7 @@ const styles = StyleSheet.create({
   statIcon: { fontSize: 18, marginBottom: 8 },
   statValue: { fontSize: 18, fontWeight: '800' },
   statLabel: { fontSize: 12, color: Colors.muted, marginTop: 2 },
+  emptyNote: { fontSize: 12.5, color: Colors.muted, lineHeight: 18 },
   overRow: {
     flexDirection: 'row',
     alignItems: 'center',

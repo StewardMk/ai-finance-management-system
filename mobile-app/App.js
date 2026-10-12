@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import {
   View,
   Text,
@@ -6,17 +6,20 @@ import {
   TouchableOpacity,
   Modal,
   SafeAreaView,
+  Alert,
 } from 'react-native';
 import { Colors } from './theme';
+import { setToken, setUnauthorizedHandler } from './api';
+import LoginScreen from './screens/LoginScreen';
 import HomeScreen from './screens/HomeScreen';
 import HistoryScreen from './screens/HistoryScreen';
 import ForecastScreen from './screens/ForecastScreen';
 import BudgetAdviceScreen from './screens/BudgetAdviceScreen';
 import AddExpenseScreen from './screens/AddExpenseScreen';
 
-// Manual state-based tab shell — mirrors Flutter's AppShell/IndexedStack.
-// No @react-navigation package: a plain useState tab index plus a Modal
-// for Add Expense keeps this project dependency-free for Expo Snack.
+// Manual state-based tab shell. No @react-navigation package: a plain
+// useState tab index plus a Modal for Add Expense keeps this project
+// dependency-free for Expo Snack.
 const TABS = [
   { key: 'home', label: 'Home', icon: '🏠' },
   { key: 'history', label: 'History', icon: '🧾' },
@@ -25,21 +28,49 @@ const TABS = [
 ];
 
 export default function App() {
+  const [user, setUser] = useState(null); // null = signed out
   const [tab, setTab] = useState('home');
   const [addOpen, setAddOpen] = useState(false);
+  // Bumped whenever data changes (new expense, budget edit, delete) so every
+  // screen reloads from the server.
+  const [refreshKey, setRefreshKey] = useState(0);
+  const bump = useCallback(() => setRefreshKey((k) => k + 1), []);
+
+  const signOut = useCallback(() => {
+    setToken(null);
+    setUser(null);
+    setTab('home');
+    setAddOpen(false);
+  }, []);
+
+  // If the server says the login has expired, drop back to the sign-in screen.
+  useEffect(() => {
+    setUnauthorizedHandler(() => {
+      signOut();
+      Alert.alert('Signed out', 'Your session expired. Please sign in again.');
+    });
+  }, [signOut]);
+
+  if (!user) {
+    return <LoginScreen onSignedIn={setUser} />;
+  }
 
   let ScreenComponent;
-  if (tab === 'home') ScreenComponent = <HomeScreen />;
-  else if (tab === 'history') ScreenComponent = <HistoryScreen />;
-  else if (tab === 'forecast') ScreenComponent = <ForecastScreen />;
-  else ScreenComponent = <BudgetAdviceScreen />;
+  if (tab === 'home') {
+    ScreenComponent = <HomeScreen user={user} refreshKey={refreshKey} onSignOut={signOut} />;
+  } else if (tab === 'history') {
+    ScreenComponent = <HistoryScreen refreshKey={refreshKey} onChanged={bump} />;
+  } else if (tab === 'forecast') {
+    ScreenComponent = <ForecastScreen refreshKey={refreshKey} />;
+  } else {
+    ScreenComponent = <BudgetAdviceScreen refreshKey={refreshKey} onChanged={bump} />;
+  }
 
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.body}>{ScreenComponent}</View>
 
-      {/* Floating Add Expense button, centered above the tab bar,
-          matching the Flutter FAB (centerDocked). */}
+      {/* Floating Add Expense button, centred above the tab bar. */}
       <TouchableOpacity style={styles.fab} onPress={() => setAddOpen(true)}>
         <Text style={styles.fabIcon}>+</Text>
       </TouchableOpacity>
@@ -62,7 +93,7 @@ export default function App() {
       >
         <View style={styles.modalOverlay}>
           <View style={styles.modalSheet}>
-            <AddExpenseScreen onDone={() => setAddOpen(false)} />
+            <AddExpenseScreen onDone={() => setAddOpen(false)} onSaved={bump} />
           </View>
         </View>
       </Modal>
