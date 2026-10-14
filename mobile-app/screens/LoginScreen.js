@@ -140,18 +140,6 @@ export default function LoginScreen({ onSignedIn }) {
           </TouchableOpacity>
         </View>
 
-        <TouchableOpacity
-          style={styles.demo}
-          onPress={() => {
-            setMode('login');
-            setEmail('u03@demo.local');
-            setPassword('demo1234');
-            submit('u03@demo.local', 'demo1234');
-          }}
-          disabled={busy}
-        >
-          <Text style={styles.demoText}>Try the demo account (family breadwinner)</Text>
-        </TouchableOpacity>
       </ScrollView>
     </KeyboardAvoidingView>
   );
@@ -187,6 +175,4 @@ const styles = StyleSheet.create({
   primaryText: { color: Colors.navy, fontWeight: '700', fontSize: 15 },
   slow: { color: Colors.muted, fontSize: 11.5, textAlign: 'center', marginTop: 10, lineHeight: 16 },
   link: { color: Colors.blue, fontWeight: '600', textAlign: 'center', marginTop: 16 },
-  demo: { marginTop: 18, padding: 12 },
-  demoText: { color: Colors.gold, textAlign: 'center', fontWeight: '600', fontSize: 13 },
 });

@@ -55,20 +55,24 @@ export default function App() {
     return <LoginScreen onSignedIn={setUser} />;
   }
 
-  let ScreenComponent;
-  if (tab === 'home') {
-    ScreenComponent = <HomeScreen user={user} refreshKey={refreshKey} onSignOut={signOut} />;
-  } else if (tab === 'history') {
-    ScreenComponent = <HistoryScreen refreshKey={refreshKey} onChanged={bump} />;
-  } else if (tab === 'forecast') {
-    ScreenComponent = <ForecastScreen refreshKey={refreshKey} />;
-  } else {
-    ScreenComponent = <BudgetAdviceScreen refreshKey={refreshKey} onChanged={bump} />;
-  }
-
   return (
     <SafeAreaView style={styles.container}>
-      <View style={styles.body}>{ScreenComponent}</View>
+      {/* All four screens stay mounted and are only hidden when inactive, so
+          switching tabs is instant and doesn't refetch from the server. */}
+      <View style={styles.body}>
+        <View style={tab === 'home' ? styles.shown : styles.hidden}>
+          <HomeScreen user={user} refreshKey={refreshKey} onSignOut={signOut} />
+        </View>
+        <View style={tab === 'history' ? styles.shown : styles.hidden}>
+          <HistoryScreen refreshKey={refreshKey} onChanged={bump} />
+        </View>
+        <View style={tab === 'forecast' ? styles.shown : styles.hidden}>
+          <ForecastScreen refreshKey={refreshKey} />
+        </View>
+        <View style={tab === 'budget' ? styles.shown : styles.hidden}>
+          <BudgetAdviceScreen refreshKey={refreshKey} onChanged={bump} />
+        </View>
+      </View>
 
       {/* Floating Add Expense button, centred above the tab bar. */}
       <TouchableOpacity style={styles.fab} onPress={() => setAddOpen(true)}>
@@ -118,6 +122,8 @@ const styles = StyleSheet.create({
   body: {
     flex: 1,
   },
+  shown: { flex: 1 },
+  hidden: { display: 'none' },
   fab: {
     position: 'absolute',
     bottom: 54,
