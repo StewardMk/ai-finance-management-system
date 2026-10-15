@@ -12,3 +12,7 @@ services:
         value: 3.11.9
       - key: SECRET_KEY
         generateValue: true
+      - key: DATABASE_URL
+        sync: false   # paste the Supabase connection string in the Render dashboard
+      - key: DB_SCHEMA
+        value: finance

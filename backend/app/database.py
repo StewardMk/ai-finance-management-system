@@ -15,7 +15,14 @@ def make_engine(url: str = config.DATABASE_URL):
         if ":memory:" in url:
             from sqlalchemy.pool import StaticPool
             kwargs["poolclass"] = StaticPool
-    return create_engine(url, **kwargs)
+    else:
+        kwargs["pool_pre_ping"] = True   # recover from connections the host dropped
+        kwargs["pool_recycle"] = 300
+    engine = create_engine(url, **kwargs)
+    if not url.startswith("sqlite") and config.DB_SCHEMA:
+        # Send every table to the app's own schema (no schema names in the models).
+        engine = engine.execution_options(schema_translate_map={None: config.DB_SCHEMA})
+    return engine
 
 
 engine = make_engine()

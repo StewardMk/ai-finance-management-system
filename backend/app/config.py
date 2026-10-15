@@ -6,6 +6,15 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 DATABASE_URL = os.environ.get("DATABASE_URL", f"sqlite:///{BASE_DIR / 'finance.db'}")
+# Hosted Postgres (Supabase) hands out "postgresql://" or "postgres://" URLs; pin the
+# psycopg2 driver (the one in requirements.txt) so every machine behaves the same.
+for _prefix in ("postgres://", "postgresql://"):
+    if DATABASE_URL.startswith(_prefix):
+        DATABASE_URL = "postgresql+psycopg2://" + DATABASE_URL[len(_prefix):]
+        break
+# On Postgres the app's tables live in their own schema so they never mix with
+# anything else in the same database. Ignored for SQLite.
+DB_SCHEMA = os.environ.get("DB_SCHEMA", "finance")
 
 # Auth. The default key is for local development only; set SECRET_KEY in any
 # real deployment.

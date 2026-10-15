@@ -39,3 +39,8 @@ The categoriser trains itself on first start (~3 s) if `artifacts/categoriser.jo
 - Settings (thresholds, trims, SECRET_KEY, DATABASE_URL, CORS_ORIGINS) live in `app/config.py` / environment.
 - Known limits: SQLite (fine for the prototype; set DATABASE_URL for PostgreSQL), no rate limiting, no refresh tokens,
   HTTPS must be provided by the host.
+
+## Database
+By default the app uses a local SQLite file. Set `DATABASE_URL` to a Postgres connection string
+(for example Supabase's session pooler) and it uses that instead, keeping its tables in the schema
+named by `DB_SCHEMA` (default `finance`). Seeding the demo accounts is safe to repeat.
