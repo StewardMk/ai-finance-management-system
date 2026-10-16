@@ -2,7 +2,7 @@ import pytest
 from fastapi.testclient import TestClient
 from sqlalchemy.orm import sessionmaker
 
-from app import seed as seed_module
+from app import ratelimit, seed as seed_module
 from app.database import Base, get_db, make_engine
 from app.main import app
 from app.ml import categoriser
@@ -13,8 +13,7 @@ def trained_model():
     categoriser.get_model()          # train once for the whole test run if needed
 
 
-@pytest.fixture()
-def client():
+def _make_client(raise_exceptions: bool):
     """Fresh in-memory database per test, with demo users U01 and U03 loaded."""
     engine = make_engine("sqlite:///:memory:")
     Base.metadata.create_all(bind=engine)
@@ -29,10 +28,24 @@ def client():
         finally:
             db.close()
 
+    ratelimit.reset()
     app.dependency_overrides[get_db] = override
-    with TestClient(app) as c:
+    with TestClient(app, raise_server_exceptions=raise_exceptions) as c:
+        c.session_factory = Session
         yield c
     app.dependency_overrides.clear()
+
+
+@pytest.fixture()
+def client():
+    yield from _make_client(True)
+
+
+@pytest.fixture()
+def safe_client():
+    """Same, but server crashes come back as HTTP 500 responses instead of raising,
+    so security tests can assert 'never a 500'."""
+    yield from _make_client(False)
 
 
 def login(client, email, password="demo1234"):

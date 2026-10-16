@@ -17,6 +17,9 @@ def verify_password(password: str, password_hash: str) -> bool:
         return False
 
 
+DUMMY_HASH = hash_password("not-a-real-account-password")
+
+
 def create_access_token(user_id: int) -> str:
     now = dt.datetime.now(dt.timezone.utc)
     payload = {"sub": str(user_id), "iat": now,

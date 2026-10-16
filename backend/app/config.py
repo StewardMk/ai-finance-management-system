@@ -18,10 +18,24 @@ DB_SCHEMA = os.environ.get("DB_SCHEMA", "finance")
 
 # Auth. The default key is for local development only; set SECRET_KEY in any
 # real deployment.
-SECRET_KEY = os.environ.get("SECRET_KEY", "dev-only-change-me-please-0123456789")
+_DEV_SECRET = "dev-only-change-me-please-0123456789"
+SECRET_KEY = os.environ.get("SECRET_KEY", _DEV_SECRET)
+# Render sets RENDER=true automatically; APP_ENV=production works anywhere else.
+IS_PRODUCTION = os.environ.get("APP_ENV", "").lower() == "production" or bool(os.environ.get("RENDER"))
+if IS_PRODUCTION and (SECRET_KEY == _DEV_SECRET or len(SECRET_KEY) < 32):
+    raise RuntimeError("SECRET_KEY must be set to a random value of at least 32 characters in production.")
 JWT_ALGORITHM = "HS256"
 ACCESS_TOKEN_MINUTES = int(os.environ.get("ACCESS_TOKEN_MINUTES", "60"))
 MIN_PASSWORD_LENGTH = 8
+MAX_PASSWORD_BYTES = 72            # bcrypt cannot use more than 72 bytes
+# Login throttling: after this many failed attempts for one account, lock it for a while.
+LOGIN_MAX_FAILURES = 8
+LOGIN_WINDOW_SECONDS = 15 * 60
+LOGIN_LOCKOUT_SECONDS = 15 * 60
+# Sanity limits on money and dates.
+MAX_AMOUNT = 1_000_000_000.0
+MIN_AMOUNT = 0.01
+EARLIEST_DATE_YEAR = 2000
 
 # CORS: comma-separated origins, "*" for development.
 CORS_ORIGINS = os.environ.get("CORS_ORIGINS", "*").split(",")
