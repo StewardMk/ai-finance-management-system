@@ -8,7 +8,7 @@ from .. import config
 from ..database import get_db
 from ..deps import get_current_user
 from ..ml import anomaly, categoriser
-from ..models import Transaction, User
+from ..models import Account, Transaction, User
 from ..schemas import TransactionIn, TransactionOut, TransactionPatch
 
 router = APIRouter(prefix="/api/transactions", tags=["transactions"])
@@ -18,7 +18,8 @@ def to_out(t: Transaction) -> TransactionOut:
     return TransactionOut(
         id=t.id, date=t.date, merchant=t.merchant, description=t.description, type=t.type,
         amount=t.amount, category=t.category, categorySource=t.category_source,
-        categoryConfidence=t.category_confidence, flagged=t.flagged_anomaly)
+        categoryConfidence=t.category_confidence, flagged=t.flagged_anomaly,
+        accountId=t.account_id)
 
 
 def past_amounts(db: Session, user_id: int, category: str, exclude_id: int | None = None) -> list[float]:
@@ -45,6 +46,15 @@ def apply_category_and_flag(db: Session, t: Transaction, requested: str | None) 
         t.amount, past_amounts(db, t.user_id, t.category, exclude_id=t.id))
 
 
+def check_account(db: Session, user: User, account_id: int | None) -> None:
+    """An account id must belong to the signed-in user (same 404 as a missing one)."""
+    if account_id is None:
+        return
+    a = db.get(Account, account_id)
+    if a is None or a.user_id != user.id:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Account not found")
+
+
 def get_owned(db: Session, user: User, txn_id: int) -> Transaction:
     t = db.get(Transaction, txn_id)
     if t is None or t.user_id != user.id:      # same answer either way: no existence leak
@@ -67,6 +77,7 @@ def list_transactions(
     date_from: dt.date | None = None,
     date_to: dt.date | None = None,
     flagged: bool | None = None,
+    account_id: int | None = Query(None, ge=1),
     limit: int = Query(50, ge=1, le=500),
     offset: int = Query(0, ge=0),
     db: Session = Depends(get_db),
@@ -83,14 +94,18 @@ def list_transactions(
         q = q.where(Transaction.date <= date_to)
     if flagged is not None:
         q = q.where(Transaction.flagged_anomaly == flagged)
+    if account_id is not None:
+        q = q.where(Transaction.account_id == account_id)
     q = q.order_by(Transaction.date.desc(), Transaction.id.desc()).limit(limit).offset(offset)
     return [to_out(t) for t in db.scalars(q)]
 
 
 @router.post("", response_model=TransactionOut, status_code=status.HTTP_201_CREATED)
 def create(body: TransactionIn, db: Session = Depends(get_db), user: User = Depends(get_current_user)):
+    check_account(db, user, body.account_id)
     t = Transaction(user_id=user.id, date=body.date, amount=body.amount, type=body.type,
-                    merchant=body.merchant, description=body.description)
+                    merchant=body.merchant, description=body.description,
+                    account_id=body.account_id)
     apply_category_and_flag(db, t, body.category)
     db.add(t)
     db.commit()
@@ -108,6 +123,9 @@ def update(txn_id: int, body: TransactionPatch, db: Session = Depends(get_db),
            user: User = Depends(get_current_user)):
     t = get_owned(db, user, txn_id)
     changes = body.model_dump(exclude_unset=True)
+    if "account_id" in changes:
+        check_account(db, user, changes["account_id"])
+        t.account_id = changes["account_id"]          # null clears it
     for field in ("date", "amount", "merchant", "description"):
         if field in changes and changes[field] is not None:
             setattr(t, field, changes[field])

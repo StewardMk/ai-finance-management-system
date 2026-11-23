@@ -86,6 +86,7 @@ class TransactionIn(BaseModel):
     description: str = Field(default="", max_length=255)
     category: Category | None = Field(
         default=None, description="Leave empty to have the categoriser choose")
+    account_id: int | None = Field(default=None, ge=1, description="Which account the money moved in")
 
     @field_validator("merchant", "description", mode="before")
     @classmethod
@@ -105,6 +106,7 @@ class TransactionPatch(BaseModel):
     merchant: str | None = Field(default=None, max_length=160)
     description: str | None = Field(default=None, max_length=255)
     category: Category | None = None
+    account_id: int | None = Field(default=None, ge=1)
 
     @field_validator("merchant", "description", mode="before")
     @classmethod
@@ -128,6 +130,7 @@ class TransactionOut(BaseModel):
     categorySource: str
     categoryConfidence: float | None
     flagged: bool
+    accountId: int | None = None
 
 
 # ---- budgets ----
@@ -138,3 +141,78 @@ class BudgetIn(BaseModel):
 class BudgetOut(BaseModel):
     category: str
     amount: float
+
+
+# ---- accounts and transfers ----
+AccountKind = Literal["mobile_money", "bank", "cash", "other"]
+
+
+class AccountIn(BaseModel):
+    name: str = Field(min_length=1, max_length=60)
+    kind: AccountKind = "other"
+    opening_balance: float = Field(default=0.0, ge=0, le=config.MAX_AMOUNT, allow_inf_nan=False)
+
+    @field_validator("name", mode="before")
+    @classmethod
+    def clean_name(cls, v):
+        return _strip_nul(v).strip() if isinstance(v, str) else v
+
+
+class AccountPatch(BaseModel):
+    name: str | None = Field(default=None, min_length=1, max_length=60)
+    kind: AccountKind | None = None
+    opening_balance: float | None = Field(default=None, ge=0, le=config.MAX_AMOUNT, allow_inf_nan=False)
+
+    @field_validator("name", mode="before")
+    @classmethod
+    def clean_name(cls, v):
+        return _strip_nul(v).strip() if isinstance(v, str) else v
+
+
+class AccountOut(BaseModel):
+    id: int
+    name: str
+    kind: str
+    openingBalance: float
+    balance: float
+
+
+class AccountsOut(BaseModel):
+    accounts: list[AccountOut]
+    totalBalance: float
+    unassignedCount: int          # transactions not yet linked to an account
+
+
+class TransferIn(BaseModel):
+    from_account_id: int = Field(ge=1)
+    to_account_id: int = Field(ge=1)
+    amount: float = Field(ge=config.MIN_AMOUNT, le=config.MAX_AMOUNT, allow_inf_nan=False)
+    fee: float = Field(default=0.0, ge=0, le=config.MAX_AMOUNT, allow_inf_nan=False)
+    date: dt.date
+    note: str = Field(default="", max_length=160)
+
+    @field_validator("note", mode="before")
+    @classmethod
+    def clean_note(cls, v):
+        return _strip_nul(v)
+
+    @field_validator("date")
+    @classmethod
+    def sane_date(cls, v):
+        return _check_date(v)
+
+    @model_validator(mode="after")
+    def different_accounts(self):
+        if self.from_account_id == self.to_account_id:
+            raise ValueError("A transfer needs two different accounts")
+        return self
+
+
+class TransferOut(BaseModel):
+    id: int
+    date: dt.date
+    fromAccountId: int
+    toAccountId: int
+    amount: float
+    fee: float
+    note: str
