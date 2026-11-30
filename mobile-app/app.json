@@ -22,6 +22,11 @@
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.stewardmk.aifinance"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b2c0f206-639e-4f23-b471-ecf31feb7632"
+      }
     }
   }
 }
