@@ -1,0 +1,25 @@
+# Temporary uptime monitor for the AI Finance backend.
+# Pings the health endpoint every 5 minutes so the Render free plan does not
+# fall asleep, and fails (GitHub emails the repo owner) if the server is down.
+# TO REMOVE after the final presentation: delete this file, or disable it under
+# the repo's Actions tab.
+name: Uptime monitor
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Ping backend health endpoint
+        run: |
+          curl --fail --silent --show-error \
+            --retry 3 --retry-delay 10 --retry-all-errors \
+            --max-time 90 \
+            https://ai-finance-management-system-0jyp.onrender.com/api/health
