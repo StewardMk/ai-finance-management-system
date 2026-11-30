@@ -81,8 +81,7 @@ export default function ForecastScreen({ refreshKey }) {
         <Text style={styles.infoIcon}>ℹ️</Text>
         <Text style={styles.infoText}>
           Forecast = your spend in the same month last year, or the average of your last 3 months when
-          there is no history for that month. The demo accounts use synthetic data, so real accuracy
-          will be evaluated once the app has real user history.
+          there is no history for that month.
         </Text>
       </View>
     </ScrollView>

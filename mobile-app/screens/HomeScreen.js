@@ -9,15 +9,17 @@ import {
   StyleSheet,
 } from 'react-native';
 import { Colors, styleFor } from '../theme';
-import { api, useApi, monthLabel } from '../api';
+import { api, useApi, monthLabel, money } from '../api';
 import SectionHeader from '../components/SectionHeader';
 import { Loading, ErrorBox } from '../components/Status';
 
 // Live data: GET /api/spend/monthly-total, /api/forecast, /api/transactions/recent.
-export default function HomeScreen({ user, refreshKey, onSignOut }) {
+export default function HomeScreen({ user, refreshKey, onSignOut, onOpenAccounts }) {
   const totals = useApi(() => api.monthlyTotals(6), [refreshKey]);
   const fc = useApi(() => api.forecast(), [refreshKey]);
   const recent = useApi(() => api.recent(4), [refreshKey]);
+  // Accounts are optional: a failure here never blocks the rest of the screen.
+  const accts = useApi(() => api.accounts(), [refreshKey]);
 
   const loading = totals.loading || fc.loading || recent.loading;
   const hasAny = totals.data || fc.data || recent.data;
@@ -27,6 +29,7 @@ export default function HomeScreen({ user, refreshKey, onSignOut }) {
     totals.reload();
     fc.reload();
     recent.reload();
+    accts.reload();
   };
 
   if (!hasAny && loading) return <Loading label="Loading your overview…" />;
@@ -69,6 +72,27 @@ export default function HomeScreen({ user, refreshKey, onSignOut }) {
 
       {error ? (
         <Text style={styles.inlineError}>Some data could not be loaded: {error}</Text>
+      ) : null}
+
+      {accts.data ? (
+        <TouchableOpacity style={styles.accountsCard} onPress={onOpenAccounts} activeOpacity={0.85}>
+          {accts.data.accounts.length === 0 ? (
+            <>
+              <Text style={styles.accountsTitle}>💼 Track all your money in one place</Text>
+              <Text style={styles.accountsSub}>
+                Add your Airtel Money, MoMo and bank accounts. Tap to set up.
+              </Text>
+            </>
+          ) : (
+            <>
+              <Text style={styles.accountsLabel}>Total balance</Text>
+              <Text style={styles.accountsTotal}>K {money(accts.data.totalBalance)}</Text>
+              <Text style={styles.accountsSub}>
+                {accts.data.accounts.length} account{accts.data.accounts.length === 1 ? '' : 's'} · tap to manage
+              </Text>
+            </>
+          )}
+        </TouchableOpacity>
       ) : null}
 
       {/* Latest month total + mini bar-chart sparkline */}
@@ -182,6 +206,11 @@ function TxnRow({ t }) {
 }
 
 const styles = StyleSheet.create({
+  accountsCard: { backgroundColor: Colors.panelBg, borderRadius: 16, padding: 16, marginBottom: 14 },
+  accountsLabel: { fontSize: 12, color: Colors.muted, fontWeight: '600' },
+  accountsTotal: { fontSize: 24, fontWeight: '800', color: Colors.navy, marginTop: 2 },
+  accountsTitle: { fontSize: 14.5, fontWeight: '700', color: Colors.ink },
+  accountsSub: { fontSize: 12, color: Colors.muted, marginTop: 4, lineHeight: 17 },
   content: { padding: 20, paddingBottom: 100 },
   headerRow: {
     flexDirection: 'row',

@@ -9,7 +9,7 @@ import {
   ScrollView,
 } from 'react-native';
 import { Colors, categoryStyles } from '../theme';
-import { api, todayISO } from '../api';
+import { api, useApi, todayISO } from '../api';
 
 // POST /api/transactions. Leave the category on "Auto (AI)" and the
 // categoriser picks one from the description; the result is shown after saving.
@@ -17,10 +17,13 @@ import { api, todayISO } from '../api';
 const CURRENCY = 'ZMW';
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 
-export default function AddExpenseScreen({ onDone, onSaved }) {
+export default function AddExpenseScreen({ onDone, onSaved, onPaste }) {
   const [kind, setKind] = useState('expense');
   const [amount, setAmount] = useState('');
   const [category, setCategory] = useState(null); // null = Auto (AI)
+  const [accountId, setAccountId] = useState(null); // null = not assigned
+  const accts = useApi(() => api.accounts(), []);
+  const accountList = (accts.data && accts.data.accounts) || [];
   const [description, setDescription] = useState('');
   const [date, setDate] = useState(todayISO());
   const [busy, setBusy] = useState(false);
@@ -53,6 +56,7 @@ export default function AddExpenseScreen({ onDone, onSaved }) {
         description: description.trim().slice(0, 255),
       };
       if (kind === 'expense' && category) body.category = category;
+      if (accountId) body.account_id = accountId;
       const saved = await api.createTransaction(body);
       if (onSaved) onSaved();
       setResult(saved);
@@ -113,6 +117,12 @@ export default function AddExpenseScreen({ onDone, onSaved }) {
       <View style={styles.handle} />
       <Text style={styles.title}>Add {kind === 'expense' ? 'Expense' : 'Income'}</Text>
 
+      {onPaste ? (
+        <TouchableOpacity style={styles.pasteLink} onPress={onPaste}>
+          <Text style={styles.pasteLinkText}>📩 Paste a payment message (MTN, Airtel, bank) instead</Text>
+        </TouchableOpacity>
+      ) : null}
+
       <View style={styles.toggleRow}>
         {['expense', 'income'].map((k) => (
           <TouchableOpacity
@@ -161,6 +171,36 @@ export default function AddExpenseScreen({ onDone, onSaved }) {
                 >
                   <Text style={styles.chipEmoji}>{style.emoji}</Text>
                   <Text style={[styles.chipLabel, selected && { color: '#FFFFFF', fontWeight: '700' }]}>{c}</Text>
+                </TouchableOpacity>
+              );
+            })}
+          </View>
+        </>
+      )}
+
+      {accountList.length > 0 && (
+        <>
+          <FieldLabel text={kind === 'expense' ? 'Paid from' : 'Received into'} />
+          <View style={styles.chipWrap}>
+            <TouchableOpacity
+              style={[styles.chip, !accountId && { backgroundColor: Colors.navy }]}
+              onPress={() => setAccountId(null)}
+            >
+              <Text style={[styles.chipLabel, !accountId && { color: '#FFFFFF', fontWeight: '700' }]}>
+                Not set
+              </Text>
+            </TouchableOpacity>
+            {accountList.map((a) => {
+              const selected = accountId === a.id;
+              return (
+                <TouchableOpacity
+                  key={a.id}
+                  style={[styles.chip, selected && { backgroundColor: Colors.blue }]}
+                  onPress={() => setAccountId(a.id)}
+                >
+                  <Text style={[styles.chipLabel, selected && { color: '#FFFFFF', fontWeight: '700' }]}>
+                    {a.name}
+                  </Text>
                 </TouchableOpacity>
               );
             })}
@@ -254,6 +294,8 @@ const styles = StyleSheet.create({
   saveButtonText: { color: Colors.navy, fontWeight: '700', fontSize: 15 },
   cancel: { alignItems: 'center', paddingVertical: 14 },
   cancelText: { color: Colors.muted, fontWeight: '600' },
+  pasteLink: { backgroundColor: Colors.panelBg, borderRadius: 12, paddingVertical: 11, paddingHorizontal: 14, marginBottom: 16 },
+  pasteLinkText: { color: Colors.blue, fontWeight: '700', fontSize: 13 },
   resultLine: { fontSize: 15, color: Colors.ink, marginBottom: 14 },
   panel: { backgroundColor: Colors.panelBg, borderRadius: 14, padding: 14, marginBottom: 12 },
   panelText: { fontSize: 13, color: Colors.ink, lineHeight: 19 },

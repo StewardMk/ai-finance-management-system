@@ -1,0 +1,1553 @@
+user_id,date,merchant_clean,description,category_final,amount,type,flagged_anomaly
+U01,2026-07-01,Airtel,POS PURCHASE,Airtime & Data,37.85,expense,False
+U01,2026-07-02,Minibus,Bus fare,Transport,7.5,expense,False
+U01,2026-07-03,Fuel,Engen,Transport,16.84,expense,False
+U01,2026-07-04,Pick n Pay,Pick n Pay Kitwe,Groceries,85.37,expense,False
+U01,2026-07-04,Zamtel,Zamtel data 59208,Airtime & Data,30.52,expense,False
+U01,2026-07-04,MTN,MTN BUNDLE 83723,Airtime & Data,17.6,expense,False
+U01,2026-07-04,Rent,House rent,Rent & Housing,906.6,expense,False
+U01,2026-07-04,Books & Stationery,stationery 44821,Education,158.09,expense,False
+U01,2026-07-05,Bolt,bolt trip 81609,Transport,27.56,expense,False
+U01,2026-07-06,Miscellaneous,misc,Personal & Other,21.72,expense,False
+U01,2026-07-07,Airtel,Airtel Data Bundle 3703,Airtime & Data,32.61,expense,False
+U01,2026-07-09,Minibus,cash payment,Transport,8.73,expense,False
+U01,2026-07-09,Bolt,BOLT RIDE 76528,Transport,8.51,expense,False
+U01,2026-07-09,Bolt,Bolt,Transport,19.38,expense,False
+U01,2026-07-09,Personal Care,Salon 60230,Personal & Other,52.5,expense,False
+U01,2026-07-10,Restaurants,Hungry Lion,Entertainment & Eating Out,36.83,expense,False
+U01,2026-07-11,Pick n Pay,PnP Cairo Rd,Groceries,141.85,expense,False
+U01,2026-07-11,Local Market,Soweto Market,Groceries,149.71,expense,False
+U01,2026-07-11,Fuel,Engen 1258,Transport,7.64,expense,False
+U01,2026-07-11,Books & Stationery,ATM WITHDRAWAL,Education,74.3,expense,False
+U01,2026-07-11,Books & Stationery,printing,Education,15.99,expense,False
+U01,2026-07-12,Leisure,MOBILE MONEY PAYMENT,Entertainment & Eating Out,59.24,expense,False
+U01,2026-07-12,Leisure,DStv,Entertainment & Eating Out,31.49,expense,False
+U01,2026-07-12,Savings,SAVINGS,Savings & Family Support,30.32,expense,False
+U01,2026-07-13,MTN,MTN airtime,Airtime & Data,6.77,expense,False
+U01,2026-07-13,Savings,chilimba 72303,Savings & Family Support,49.69,expense,False
+U01,2026-07-14,Shoprite,Shoprite Manda Hill 47115,Groceries,69.77,expense,False
+U01,2026-07-14,MTN,mtn zambia,Airtime & Data,48.42,expense,False
+U01,2026-07-16,Choppies,Choppies Supermarket,Groceries,101.42,expense,False
+U01,2026-07-16,Fuel,fuel stop,Transport,3.48,expense,False
+U01,2026-07-16,Water,LWSC Water,Utilities,54.13,expense,False
+U01,2026-07-18,Fuel,fuel stop,Transport,17.17,expense,False
+U01,2026-07-19,Minibus,PAYMENT,Transport,13.65,expense,False
+U01,2026-07-19,Pharmacy,Health Centre 50204,Health,64.69,expense,False
+U01,2026-07-20,Personal Care,hair 47886,Personal & Other,23.39,expense,False
+U01,2026-07-21,Minibus,minibus fare 45964,Transport,32.96,expense,False
+U01,2026-07-22,ZESCO,ZESCO Ltd,Utilities,57.09,expense,False
+U01,2026-07-22,Leisure,GOtv,Entertainment & Eating Out,13.31,expense,False
+U01,2026-07-22,Savings,SUSU GROUP,Savings & Family Support,90.54,expense,False
+U01,2026-07-23,Bolt,bolt trip,Transport,15.79,expense,False
+U01,2026-07-23,Zamtel,ZAMTEL,Airtime & Data,33.43,expense,False
+U01,2026-07-23,Restaurants,KFC Manda Hill,Entertainment & Eating Out,27.41,expense,False
+U01,2026-07-23,Leisure,CINEMA 79124,Entertainment & Eating Out,165.54,expense,False
+U01,2026-07-24,Fuel,Engen,Transport,7.99,expense,False
+U01,2026-07-24,ZESCO,Zesco units 32829,Utilities,34.27,expense,False
+U01,2026-07-25,Salary,SALARY CREDIT,Income,3780.62,income,False
+U01,2026-07-25,Restaurants,KFC Manda Hill,Entertainment & Eating Out,17.35,expense,False
+U01,2026-07-26,Leisure,DStv,Entertainment & Eating Out,16.91,expense,False
+U01,2026-07-26,Personal Care,Barber 94671,Personal & Other,35.69,expense,False
+U01,2026-07-28,Fuel,Engen,Transport,82.83,expense,False
+U01,2026-07-29,Fuel,MOBILE MONEY PAYMENT,Transport,5.65,expense,False
+U01,2026-07-30,Pick n Pay,PnP Cairo Rd,Groceries,72.41,expense,False
+U01,2026-07-30,Fuel,FUEL STOP 55083,Transport,12.06,expense,False
+U01,2026-07-30,MTN,MTN BUNDLE,Airtime & Data,29.64,expense,False
+U01,2026-07-31,Bolt,bolt trip,Transport,24.82,expense,False
+U01,2026-08-01,Rent,rent - mr banda,Rent & Housing,1050.75,expense,False
+U01,2026-08-01,Family Support,sent to mum,Savings & Family Support,105.17,expense,False
+U01,2026-08-02,Bolt,Airtel Money,Transport,15.79,expense,False
+U01,2026-08-02,Bolt,misc payment,Transport,6.05,expense,False
+U01,2026-08-03,Minibus,taxi,Transport,37.44,expense,False
+U01,2026-08-03,Restaurants,HUNGRY LION 62622,Entertainment & Eating Out,66.69,expense,False
+U01,2026-08-04,Leisure,Showmax,Entertainment & Eating Out,43.34,expense,False
+U01,2026-08-06,Minibus,taxi,Transport,15.58,expense,False
+U01,2026-08-06,Minibus,misc payment,Transport,5.15,expense,False
+U01,2026-08-07,Shoprite,SHOPRITE CHOMA 87752,Groceries,66.02,expense,False
+U01,2026-08-07,Bolt,Bolt,Transport,26.72,expense,False
+U01,2026-08-09,Bolt,BOLT RIDE 53618,Transport,37.58,expense,False
+U01,2026-08-09,Leisure,Cinema,Entertainment & Eating Out,24.34,expense,False
+U01,2026-08-10,Restaurants,takeaway,Entertainment & Eating Out,25.23,expense,False
+U01,2026-08-11,Minibus,taxi 30362,Transport,7.97,expense,False
+U01,2026-08-11,Miscellaneous,cash withdrawal,Personal & Other,20.91,expense,False
+U01,2026-08-13,Choppies,CHOPPIES,Groceries,51.09,expense,False
+U01,2026-08-13,Pick n Pay,PnP Cairo Rd 16414,Groceries,164.93,expense,False
+U01,2026-08-13,Pharmacy,Health Centre,Health,54.44,expense,False
+U01,2026-08-13,Miscellaneous,Other,Personal & Other,13.27,expense,False
+U01,2026-08-14,Bolt,BOLT RIDE,Transport,5.16,expense,False
+U01,2026-08-14,Personal Care,hair,Personal & Other,30.11,expense,False
+U01,2026-08-15,Minibus,minibus fare,Transport,37.3,expense,False
+U01,2026-08-15,MTN,mtn zambia,Airtime & Data,23.8,expense,False
+U01,2026-08-16,Minibus,Bus fare,Transport,16.13,expense,False
+U01,2026-08-16,Minibus,taxi,Transport,25.91,expense,False
+U01,2026-08-17,MTN,MTN BUNDLE,Airtime & Data,33.19,expense,False
+U01,2026-08-18,Minibus,Bus fare,Transport,29.54,expense,False
+U01,2026-08-18,MTN,MTN BUNDLE,Airtime & Data,27.1,expense,False
+U01,2026-08-18,Leisure,Cinema,Entertainment & Eating Out,30.48,expense,False
+U01,2026-08-18,Restaurants,Debonairs,Entertainment & Eating Out,43.9,expense,False
+U01,2026-08-19,Fuel,Puma Energy,Transport,21.68,expense,False
+U01,2026-08-19,Bolt,bolt trip,Transport,18.79,expense,False
+U01,2026-08-19,Bolt,Bolt 38542,Transport,5.03,expense,False
+U01,2026-08-20,Restaurants,TAKEAWAY,Entertainment & Eating Out,18.05,expense,False
+U01,2026-08-22,Family Support,sent to mum,Savings & Family Support,62.51,expense,False
+U01,2026-08-23,Pick n Pay,PICK N PAY,Groceries,23.88,expense,False
+U01,2026-08-23,Water,Lusaka Water,Utilities,101.3,expense,False
+U01,2026-08-24,Shoprite,Shoprite Manda Hill 4430,Groceries,135.64,expense,False
+U01,2026-08-24,Bolt,BOLT RIDE,Transport,23.44,expense,False
+U01,2026-08-24,MTN,mtn zambia 9067,Airtime & Data,75.89,expense,False
+U01,2026-08-24,Personal Care,BARBER 61924,Personal & Other,11.25,expense,False
+U01,2026-08-25,Salary,SALARY CREDIT,Income,3700.71,income,False
+U01,2026-08-25,Water,Lusaka Water 29133,Utilities,26.02,expense,False
+U01,2026-08-25,Personal Care,hair,Personal & Other,45.57,expense,False
+U01,2026-08-26,Restaurants,HUNGRY LION,Entertainment & Eating Out,1.94,expense,False
+U01,2026-08-27,Zamtel,ZAMTEL,Airtime & Data,9.49,expense,False
+U01,2026-08-27,Restaurants,takeaway,Entertainment & Eating Out,18.99,expense,False
+U01,2026-08-29,Local Market,Chisokone Market,Groceries,29.85,expense,False
+U01,2026-08-29,Local Market,Soweto Market,Groceries,111.84,expense,False
+U01,2026-08-29,Zamtel,ZAMTEL,Airtime & Data,42.16,expense,False
+U01,2026-08-29,Airtel,Airtel Data Bundle,Airtime & Data,16.98,expense,False
+U01,2026-08-29,School/College Fees,DMI Fees,Education,229.96,expense,False
+U01,2026-08-30,Leisure,GOtv,Entertainment & Eating Out,19.96,expense,False
+U01,2026-08-31,Local Market,Kamwala mkt 84145,Groceries,66.89,expense,False
+U01,2026-08-31,Pharmacy,ATM WITHDRAWAL,Health,14.29,expense,False
+U01,2026-09-01,Miscellaneous,Other,Personal & Other,73.86,expense,False
+U01,2026-09-02,Rent,landlord,Rent & Housing,887.66,expense,False
+U01,2026-09-02,Pharmacy,MEDPLUS 15051,Health,49.43,expense,False
+U01,2026-09-03,Shoprite,SHOPRITE CHOMA,Groceries,33.45,expense,False
+U01,2026-09-03,Fuel,fuel stop,Transport,38.85,expense,False
+U01,2026-09-05,Shoprite,Shoprite Manda Hill,Groceries,4.24,expense,False
+U01,2026-09-05,Minibus,MINIBUS FARE,Transport,24.44,expense,False
+U01,2026-09-05,Fuel,Puma Energy,Transport,2.28,expense,False
+U01,2026-09-05,Minibus,taxi 78592,Transport,31.15,expense,False
+U01,2026-09-05,Fuel,fuel stop,Transport,10.88,expense,False
+U01,2026-09-05,Water,LWSC Water,Utilities,16.39,expense,False
+U01,2026-09-05,Leisure,DStv,Entertainment & Eating Out,13.09,expense,False
+U01,2026-09-05,Restaurants,MOBILE MONEY PAYMENT,Entertainment & Eating Out,64.01,expense,False
+U01,2026-09-07,Fuel,Puma Energy,Transport,21.95,expense,False
+U01,2026-09-07,Fuel,Puma Energy,Transport,11.11,expense,False
+U01,2026-09-08,Choppies,Choppies Supermarket 67485,Groceries,70.92,expense,False
+U01,2026-09-09,Minibus,BUS FARE,Transport,15.05,expense,False
+U01,2026-09-09,Water,Lusaka Water 30380,Utilities,23.14,expense,False
+U01,2026-09-09,Leisure,GOTV 30641,Entertainment & Eating Out,24.45,expense,False
+U01,2026-09-09,Restaurants,Payment ref,Entertainment & Eating Out,16.35,expense,False
+U01,2026-09-10,Bolt,bolt trip,Transport,27.57,expense,False
+U01,2026-09-10,Pharmacy,HEALTH CENTRE,Health,13.21,expense,False
+U01,2026-09-13,Shoprite,shoprite 29268,Groceries,13.53,expense,False
+U01,2026-09-13,MTN,mtn zambia 73271,Airtime & Data,69.25,expense,False
+U01,2026-09-14,Local Market,Kamwala mkt,Groceries,20.3,expense,False
+U01,2026-09-14,Airtel,airtel,Airtime & Data,33.49,expense,False
+U01,2026-09-14,Books & Stationery,Bookshop,Education,263.24,expense,False
+U01,2026-09-14,Miscellaneous,Other,Personal & Other,22.21,expense,False
+U01,2026-09-16,Fuel,TOTAL Kabulonga 62013,Transport,38.13,expense,False
+U01,2026-09-16,Minibus,Bus fare,Transport,24.45,expense,False
+U01,2026-09-17,Minibus,POS PURCHASE,Transport,35.54,expense,False
+U01,2026-09-17,Bolt,bolt trip,Transport,9.79,expense,False
+U01,2026-09-17,Miscellaneous,Other,Personal & Other,32.83,expense,False
+U01,2026-09-18,Choppies,MOBILE MONEY PAYMENT,Groceries,186.59,expense,False
+U01,2026-09-18,Bolt,MTN MoMo payment,Transport,1.55,expense,False
+U01,2026-09-19,Local Market,Airtel Money,Groceries,93.89,expense,False
+U01,2026-09-19,Minibus,taxi 77934,Transport,2.07,expense,False
+U01,2026-09-19,Zamtel,ZAMTEL 24133,Airtime & Data,30.67,expense,False
+U01,2026-09-19,Leisure,Showmax,Entertainment & Eating Out,89.18,expense,False
+U01,2026-09-20,Bolt,MTN MoMo payment,Transport,22.44,expense,False
+U01,2026-09-20,Pharmacy,MTN MoMo payment,Health,12.64,expense,False
+U01,2026-09-21,Leisure,Showmax,Entertainment & Eating Out,43.88,expense,False
+U01,2026-09-22,Fuel,TOTAL Kabulonga,Transport,7.48,expense,False
+U01,2026-09-22,ZESCO,MOBILE MONEY PAYMENT,Utilities,91.56,expense,False
+U01,2026-09-22,Leisure,MOBILE MONEY PAYMENT,Entertainment & Eating Out,20.34,expense,False
+U01,2026-09-23,Minibus,taxi 56422,Transport,20.43,expense,False
+U01,2026-09-24,Zamtel,MTN MoMo payment,Airtime & Data,40.13,expense,False
+U01,2026-09-25,Salary,SALARY CREDIT,Income,3634.67,income,False
+U01,2026-09-26,Choppies,Choppies Supermarket 29291,Groceries,37.24,expense,False
+U01,2026-09-27,Choppies,Choppies Supermarket,Groceries,79.1,expense,False
+U01,2026-09-27,MTN,MTN airtime,Airtime & Data,40.57,expense,False
+U01,2026-09-27,Restaurants,takeaway 66776,Entertainment & Eating Out,11.88,expense,False
+U01,2026-09-27,Family Support,sent to mum,Savings & Family Support,208.33,expense,False
+U01,2026-09-28,Local Market,PAYMENT,Groceries,87.33,expense,False
+U01,2026-09-28,School/College Fees,misc payment,Education,448.56,expense,False
+U01,2026-09-29,Fuel,Puma Energy,Transport,10.28,expense,False
+U01,2026-09-29,Bolt,Bolt,Transport,26.53,expense,False
+U01,2026-09-30,Choppies,choppies lus,Groceries,81.61,expense,False
+U01,2026-10-01,Fuel,fuel stop 32708,Transport,32.9,expense,False
+U01,2026-10-01,Rent,cash payment,Rent & Housing,893.14,expense,False
+U01,2026-10-02,Fuel,Engen,Transport,41.61,expense,False
+U01,2026-10-02,Books & Stationery,POS PURCHASE,Education,60.11,expense,False
+U01,2026-10-02,Leisure,GOtv,Entertainment & Eating Out,46.35,expense,False
+U01,2026-10-03,Pick n Pay,PAYMENT,Groceries,96.76,expense,False
+U01,2026-10-03,Pick n Pay,PnP Cairo Rd,Groceries,48.13,expense,False
+U01,2026-10-03,Fuel,FUEL STOP,Transport,46.27,expense,False
+U01,2026-10-03,Airtel,airtel 92005,Airtime & Data,76.2,expense,False
+U01,2026-10-06,Local Market,Chisokone Market,Groceries,101.59,expense,False
+U01,2026-10-07,Minibus,taxi,Transport,34.05,expense,False
+U01,2026-10-07,Restaurants,Hungry Lion 7587,Entertainment & Eating Out,17.58,expense,False
+U01,2026-10-07,Restaurants,Nandos,Entertainment & Eating Out,54.26,expense,False
+U01,2026-10-07,Miscellaneous,Other,Personal & Other,13.83,expense,False
+U01,2026-10-08,Restaurants,Nandos,Entertainment & Eating Out,6.71,expense,False
+U01,2026-10-09,Minibus,Bus fare,Transport,46.16,expense,False
+U01,2026-10-09,Restaurants,MTN MoMo payment,Entertainment & Eating Out,52.07,expense,False
+U01,2026-10-10,Shoprite,SHOPRITE CHOMA,Groceries,36.6,expense,False
+U01,2026-10-10,Minibus,Bus fare,Transport,45.27,expense,False
+U01,2026-10-10,Pharmacy,Pharmacy,Health,23.28,expense,False
+U01,2026-10-11,Choppies,CHOPPIES,Groceries,43.43,expense,False
+U01,2026-10-12,Pick n Pay,Pick n Pay Kitwe 44353,Groceries,207.33,expense,False
+U01,2026-10-14,Personal Care,Airtel Money,Personal & Other,47.92,expense,False
+U01,2026-10-15,Leisure,TRANSFER OUT,Entertainment & Eating Out,16.23,expense,False
+U01,2026-10-16,ZESCO,ZESCO PREPAID,Utilities,137.73,expense,False
+U01,2026-10-16,Pharmacy,Health Centre,Health,7.11,expense,False
+U01,2026-10-17,Local Market,Kamwala mkt,Groceries,102.3,expense,False
+U01,2026-10-18,Leisure,Cinema,Entertainment & Eating Out,35.2,expense,False
+U01,2026-10-19,Airtel,AIRTEL AIRTIME,Airtime & Data,27.69,expense,False
+U01,2026-10-20,Choppies,CHOPPIES,Groceries,43.35,expense,False
+U01,2026-10-20,Miscellaneous,POS PURCHASE,Personal & Other,11.54,expense,False
+U01,2026-10-20,Miscellaneous,misc 66503,Personal & Other,21.74,expense,False
+U01,2026-10-21,Shoprite,shoprite,Groceries,113.53,expense,False
+U01,2026-10-21,Books & Stationery,Bookshop,Education,156.12,expense,False
+U01,2026-10-21,Leisure,DSTV,Entertainment & Eating Out,21.97,expense,False
+U01,2026-10-21,Personal Care,hair,Personal & Other,20.93,expense,False
+U01,2026-10-22,Restaurants,Hungry Lion,Entertainment & Eating Out,64.03,expense,False
+U01,2026-10-24,Pharmacy,MEDPLUS 80150,Health,20.63,expense,False
+U01,2026-10-25,Salary,SALARY CREDIT,Income,3881.2,income,False
+U01,2026-10-25,Bolt,bolt trip,Transport,54.78,expense,False
+U01,2026-10-26,Bolt,BOLT,Transport,33.41,expense,False
+U01,2026-10-26,Family Support,Mobile money transfer,Savings & Family Support,188.3,expense,False
+U01,2026-10-28,Fuel,Puma Energy 18928,Transport,19.68,expense,False
+U01,2026-10-28,Bolt,bolt trip,Transport,22.25,expense,False
+U01,2026-10-30,Zamtel,ZAMTEL,Airtime & Data,128.62,expense,False
+U01,2026-10-31,Personal Care,MTN MoMo payment,Personal & Other,21.5,expense,False
+U01,2026-11-01,Pick n Pay,PICK N PAY 62303,Groceries,217.09,expense,False
+U01,2026-11-01,Fuel,fuel stop 62297,Transport,5.8,expense,False
+U01,2026-11-01,Fuel,TOTAL Kabulonga,Transport,8.19,expense,False
+U01,2026-11-01,Zamtel,Zamtel data,Airtime & Data,60.6,expense,False
+U01,2026-11-01,Books & Stationery,stationery,Education,234.0,expense,False
+U01,2026-11-02,Personal Care,Salon,Personal & Other,39.56,expense,False
+U01,2026-11-04,Minibus,minibus fare,Transport,26.7,expense,False
+U01,2026-11-05,Fuel,Engen,Transport,37.45,expense,False
+U01,2026-11-05,Rent,rent - mr banda,Rent & Housing,1083.11,expense,False
+U01,2026-11-06,Leisure,Showmax,Entertainment & Eating Out,32.88,expense,False
+U01,2026-11-07,Fuel,Engen 3336,Transport,26.14,expense,False
+U01,2026-11-08,Local Market,ATM WITHDRAWAL,Groceries,117.85,expense,False
+U01,2026-11-08,Local Market,Kamwala mkt,Groceries,240.84,expense,False
+U01,2026-11-08,Airtel,AIRTEL AIRTIME,Airtime & Data,121.55,expense,False
+U01,2026-11-10,Airtel,AIRTEL DATA BUNDLE,Airtime & Data,6.85,expense,False
+U01,2026-11-11,Fuel,fuel stop,Transport,33.84,expense,False
+U01,2026-11-11,MTN,MTN airtime,Airtime & Data,14.54,expense,False
+U01,2026-11-11,Pharmacy,Medplus,Health,24.65,expense,False
+U01,2026-11-12,Fuel,TOTAL Kabulonga,Transport,9.57,expense,False
+U01,2026-11-12,Restaurants,takeaway,Entertainment & Eating Out,134.27,expense,False
+U01,2026-11-13,Minibus,minibus fare 91269,Transport,24.43,expense,False
+U01,2026-11-13,Minibus,minibus fare,Transport,17.42,expense,False
+U01,2026-11-13,Minibus,taxi,Transport,3.66,expense,False
+U01,2026-11-13,Bolt,BOLT RIDE,Transport,15.5,expense,False
+U01,2026-11-13,Minibus,taxi 64663,Transport,12.1,expense,False
+U01,2026-11-15,Personal Care,Barber,Personal & Other,24.39,expense,False
+U01,2026-11-16,Minibus,misc payment,Transport,14.47,expense,False
+U01,2026-11-18,Pick n Pay,Pick n Pay Kitwe,Groceries,121.74,expense,False
+U01,2026-11-18,Water,Lusaka Water,Utilities,172.45,expense,False
+U01,2026-11-21,Fuel,fuel stop 22126,Transport,10.64,expense,False
+U01,2026-11-21,Leisure,DStv,Entertainment & Eating Out,42.25,expense,False
+U01,2026-11-23,Choppies,TRANSFER OUT,Groceries,86.05,expense,False
+U01,2026-11-23,Choppies,choppies lus,Groceries,118.79,expense,False
+U01,2026-11-23,Bolt,bolt trip,Transport,2.68,expense,False
+U01,2026-11-23,Fuel,TOTAL Kabulonga,Transport,6.36,expense,False
+U01,2026-11-24,Minibus,BUS FARE,Transport,7.59,expense,False
+U01,2026-11-24,Fuel,TOTAL Kabulonga,Transport,23.09,expense,False
+U01,2026-11-24,Minibus,Bus fare,Transport,12.03,expense,False
+U01,2026-11-24,Minibus,Bus fare,Transport,17.89,expense,False
+U01,2026-11-24,Pharmacy,Health Centre 19151,Health,31.74,expense,False
+U01,2026-11-24,Restaurants,TRANSFER OUT,Entertainment & Eating Out,77.57,expense,False
+U01,2026-11-24,Personal Care,Salon,Personal & Other,82.25,expense,False
+U01,2026-11-25,Salary,SALARY CREDIT,Income,3907.43,income,False
+U01,2026-11-26,Fuel,Airtel Money,Transport,4.51,expense,False
+U02,2026-07-01,Leisure,GOtv,Entertainment & Eating Out,78.81,expense,False
+U02,2026-07-01,Leisure,GOtv,Entertainment & Eating Out,60.0,expense,False
+U02,2026-07-02,Fuel,Puma Energy,Transport,31.77,expense,False
+U02,2026-07-02,Personal Care,Barber 57303,Personal & Other,62.09,expense,False
+U02,2026-07-03,Rent,RENT PAYMENT,Rent & Housing,2618.37,expense,False
+U02,2026-07-03,Restaurants,DEBONAIRS,Entertainment & Eating Out,47.92,expense,False
+U02,2026-07-03,Savings,Savings,Savings & Family Support,344.77,expense,False
+U02,2026-07-04,Pick n Pay,Pick n Pay Kitwe,Groceries,608.58,expense,False
+U02,2026-07-04,Pharmacy,Health Centre,Health,125.34,expense,False
+U02,2026-07-04,Pharmacy,Health Centre,Health,52.45,expense,False
+U02,2026-07-05,Local Market,Chisokone Market,Groceries,73.58,expense,False
+U02,2026-07-08,Minibus,Bus fare,Transport,45.38,expense,False
+U02,2026-07-08,Bolt,Bolt 30778,Transport,31.64,expense,False
+U02,2026-07-09,Minibus,Bus fare,Transport,54.7,expense,False
+U02,2026-07-09,Restaurants,KFC Manda Hill 22201,Entertainment & Eating Out,22.56,expense,False
+U02,2026-07-10,Bolt,BOLT RIDE 17103,Transport,26.59,expense,False
+U02,2026-07-10,Pharmacy,Pharmacy,Health,23.88,expense,False
+U02,2026-07-11,Minibus,BUS FARE,Transport,79.8,expense,False
+U02,2026-07-11,Restaurants,KFC Manda Hill,Entertainment & Eating Out,13.81,expense,False
+U02,2026-07-12,Savings,chilimba,Savings & Family Support,69.01,expense,False
+U02,2026-07-13,Fuel,TOTAL Kabulonga,Transport,78.53,expense,False
+U02,2026-07-13,Fuel,Engen,Transport,30.17,expense,False
+U02,2026-07-13,Fuel,TOTAL Kabulonga,Transport,64.64,expense,False
+U02,2026-07-13,Minibus,misc payment,Transport,87.44,expense,False
+U02,2026-07-13,Zamtel,ZAMTEL,Airtime & Data,126.65,expense,False
+U02,2026-07-14,Minibus,taxi,Transport,32.02,expense,False
+U02,2026-07-14,Leisure,DStv,Entertainment & Eating Out,189.49,expense,False
+U02,2026-07-14,Restaurants,Nandos,Entertainment & Eating Out,107.56,expense,False
+U02,2026-07-15,Minibus,TAXI,Transport,57.91,expense,False
+U02,2026-07-15,Family Support,Family support,Savings & Family Support,330.61,expense,False
+U02,2026-07-16,Zamtel,ZAMTEL 17555,Airtime & Data,51.04,expense,False
+U02,2026-07-17,Bolt,bolt trip 55105,Transport,54.97,expense,False
+U02,2026-07-17,Bolt,bolt trip 46725,Transport,44.18,expense,False
+U02,2026-07-17,School/College Fees,SCHOOL FEES 8752,Education,137.7,expense,False
+U02,2026-07-18,Bolt,BOLT RIDE,Transport,36.47,expense,False
+U02,2026-07-19,Local Market,Soweto Market 76400,Groceries,25.28,expense,False
+U02,2026-07-20,Local Market,Kamwala mkt,Groceries,237.57,expense,False
+U02,2026-07-20,Minibus,minibus fare,Transport,66.76,expense,False
+U02,2026-07-20,Water,LWSC Water,Utilities,466.26,expense,False
+U02,2026-07-21,Shoprite,Shoprite Manda Hill,Groceries,280.65,expense,False
+U02,2026-07-21,Minibus,minibus fare,Transport,42.85,expense,False
+U02,2026-07-21,Leisure,GOtv,Entertainment & Eating Out,60.13,expense,False
+U02,2026-07-22,Pick n Pay,PICK N PAY 28417,Groceries,139.2,expense,False
+U02,2026-07-23,Shoprite,Shoprite Manda Hill,Groceries,140.35,expense,False
+U02,2026-07-23,Minibus,minibus fare 58198,Transport,4.14,expense,False
+U02,2026-07-23,Airtel,AIRTEL AIRTIME,Airtime & Data,90.16,expense,False
+U02,2026-07-23,Personal Care,Barber,Personal & Other,61.84,expense,False
+U02,2026-07-23,Personal Care,Salon,Personal & Other,47.53,expense,False
+U02,2026-07-24,Miscellaneous,Other 99952,Personal & Other,78.06,expense,False
+U02,2026-07-25,Minibus,misc payment,Transport,13.82,expense,False
+U02,2026-07-26,Leisure,POS PURCHASE,Entertainment & Eating Out,49.71,expense,False
+U02,2026-07-27,Personal Care,Salon 25237,Personal & Other,139.3,expense,False
+U02,2026-07-28,Salary,SALARY CREDIT,Income,10157.5,income,False
+U02,2026-07-28,Fuel,Engen 5934,Transport,5.4,expense,False
+U02,2026-07-28,Family Support,Mobile money transfer,Savings & Family Support,55.27,expense,False
+U02,2026-07-29,Airtel,MOBILE MONEY PAYMENT,Airtime & Data,89.49,expense,False
+U02,2026-07-29,Restaurants,Debonairs,Entertainment & Eating Out,206.36,expense,False
+U02,2026-07-30,Shoprite,SHOPRITE CHOMA,Groceries,93.36,expense,False
+U02,2026-07-30,Bolt,BOLT RIDE,Transport,62.59,expense,False
+U02,2026-07-31,Bolt,BOLT RIDE 75328,Transport,28.21,expense,False
+U02,2026-08-01,Fuel,TOTAL Kabulonga 79911,Transport,137.99,expense,False
+U02,2026-08-01,Personal Care,Barber,Personal & Other,237.19,expense,False
+U02,2026-08-01,Family Support,Family support 65159,Savings & Family Support,206.77,expense,False
+U02,2026-08-02,Bolt,bolt trip 49072,Transport,34.1,expense,False
+U02,2026-08-02,Minibus,taxi 21995,Transport,9.2,expense,False
+U02,2026-08-03,Shoprite,Shoprite Manda Hill 31970,Groceries,95.64,expense,False
+U02,2026-08-03,Fuel,fuel stop,Transport,34.21,expense,False
+U02,2026-08-03,Zamtel,Zamtel data,Airtime & Data,88.84,expense,False
+U02,2026-08-03,Rent,House rent 48959,Rent & Housing,2830.43,expense,False
+U02,2026-08-04,Local Market,Kamwala mkt,Groceries,39.2,expense,False
+U02,2026-08-04,Shoprite,PAYMENT,Groceries,39.47,expense,False
+U02,2026-08-04,Bolt,Bolt,Transport,14.42,expense,False
+U02,2026-08-06,Fuel,fuel stop,Transport,10.58,expense,False
+U02,2026-08-07,Bolt,BOLT RIDE,Transport,48.85,expense,False
+U02,2026-08-07,ZESCO,Zesco units,Utilities,569.87,expense,False
+U02,2026-08-08,Family Support,MOBILE MONEY TRANSFER,Savings & Family Support,41.79,expense,False
+U02,2026-08-09,Choppies,Choppies Supermarket,Groceries,143.66,expense,False
+U02,2026-08-09,Fuel,Engen,Transport,87.09,expense,False
+U02,2026-08-09,Fuel,Engen,Transport,71.14,expense,False
+U02,2026-08-10,Restaurants,Nandos,Entertainment & Eating Out,241.58,expense,False
+U02,2026-08-11,Restaurants,POS PURCHASE,Entertainment & Eating Out,146.37,expense,False
+U02,2026-08-13,Personal Care,hair,Personal & Other,22.78,expense,False
+U02,2026-08-14,Minibus,minibus fare,Transport,178.86,expense,False
+U02,2026-08-16,Local Market,Kamwala mkt 45428,Groceries,142.89,expense,False
+U02,2026-08-16,Bolt,Bolt,Transport,37.81,expense,False
+U02,2026-08-16,Miscellaneous,misc,Personal & Other,37.62,expense,False
+U02,2026-08-17,Shoprite,Shoprite Manda Hill 93009,Groceries,132.65,expense,False
+U02,2026-08-17,Bolt,Bolt,Transport,4.25,expense,False
+U02,2026-08-17,School/College Fees,exam fee 65709,Education,169.14,expense,False
+U02,2026-08-17,Restaurants,Debonairs,Entertainment & Eating Out,77.98,expense,False
+U02,2026-08-18,Minibus,Bus fare 20334,Transport,57.95,expense,False
+U02,2026-08-19,Bolt,BOLT RIDE,Transport,25.44,expense,False
+U02,2026-08-19,Zamtel,PAYMENT,Airtime & Data,11.52,expense,False
+U02,2026-08-20,MTN,MTN airtime,Airtime & Data,44.82,expense,False
+U02,2026-08-21,Choppies,choppies lus,Groceries,247.34,expense,False
+U02,2026-08-22,Restaurants,Nandos,Entertainment & Eating Out,253.76,expense,False
+U02,2026-08-23,Choppies,Choppies Supermarket,Groceries,1131.04,expense,True
+U02,2026-08-23,Local Market,Chisokone Market,Groceries,190.07,expense,False
+U02,2026-08-24,Local Market,PAYMENT,Groceries,229.02,expense,False
+U02,2026-08-24,Zamtel,Zamtel data,Airtime & Data,6.07,expense,False
+U02,2026-08-24,Miscellaneous,cash payment,Personal & Other,28.77,expense,False
+U02,2026-08-25,Restaurants,KFC Manda Hill 82201,Entertainment & Eating Out,130.93,expense,False
+U02,2026-08-26,Choppies,Choppies Supermarket,Groceries,10.28,expense,False
+U02,2026-08-26,Zamtel,POS PURCHASE,Airtime & Data,9.34,expense,False
+U02,2026-08-26,Family Support,Family support,Savings & Family Support,487.64,expense,False
+U02,2026-08-27,Airtel,Airtel Money,Airtime & Data,18.21,expense,False
+U02,2026-08-27,Savings,Savings,Savings & Family Support,78.11,expense,False
+U02,2026-08-28,Salary,SALARY CREDIT,Income,10746.45,income,False
+U02,2026-08-29,Minibus,Bus fare,Transport,106.61,expense,False
+U02,2026-08-29,Bolt,bolt trip,Transport,19.04,expense,False
+U02,2026-08-30,Local Market,Chisokone Market,Groceries,61.44,expense,False
+U02,2026-08-30,Minibus,minibus fare,Transport,6.62,expense,False
+U02,2026-08-30,Airtel,Airtel Data Bundle 53625,Airtime & Data,93.58,expense,False
+U02,2026-08-30,Zamtel,Zamtel data,Airtime & Data,57.62,expense,False
+U02,2026-09-01,Minibus,TRANSFER OUT,Transport,43.89,expense,False
+U02,2026-09-01,Leisure,GOtv,Entertainment & Eating Out,145.46,expense,False
+U02,2026-09-01,Personal Care,HAIR,Personal & Other,196.07,expense,False
+U02,2026-09-02,Pick n Pay,PnP Cairo Rd,Groceries,235.57,expense,False
+U02,2026-09-02,Rent,RENT PAYMENT,Rent & Housing,3016.78,expense,False
+U02,2026-09-02,Restaurants,Payment ref,Entertainment & Eating Out,53.92,expense,False
+U02,2026-09-03,MTN,MTN airtime,Airtime & Data,107.65,expense,False
+U02,2026-09-03,Books & Stationery,stationery,Education,309.03,expense,False
+U02,2026-09-04,Airtel,airtel,Airtime & Data,41.13,expense,False
+U02,2026-09-05,Choppies,CHOPPIES,Groceries,54.24,expense,False
+U02,2026-09-05,School/College Fees,School fees,Education,175.52,expense,False
+U02,2026-09-05,Leisure,Showmax,Entertainment & Eating Out,12.41,expense,False
+U02,2026-09-07,Bolt,bolt trip 34355,Transport,24.39,expense,False
+U02,2026-09-08,Family Support,Family support,Savings & Family Support,413.24,expense,False
+U02,2026-09-09,Pick n Pay,PICK N PAY,Groceries,275.95,expense,False
+U02,2026-09-09,Restaurants,Debonairs,Entertainment & Eating Out,96.66,expense,False
+U02,2026-09-10,Savings,chilimba 18347,Savings & Family Support,199.9,expense,False
+U02,2026-09-11,Fuel,Engen,Transport,4.9,expense,False
+U02,2026-09-12,Minibus,taxi,Transport,76.45,expense,False
+U02,2026-09-12,Restaurants,Hungry Lion,Entertainment & Eating Out,104.09,expense,False
+U02,2026-09-12,Leisure,GOTV,Entertainment & Eating Out,63.8,expense,False
+U02,2026-09-12,Personal Care,Salon,Personal & Other,19.72,expense,False
+U02,2026-09-14,Miscellaneous,ATM,Personal & Other,76.04,expense,False
+U02,2026-09-15,Restaurants,Debonairs,Entertainment & Eating Out,126.33,expense,False
+U02,2026-09-15,Restaurants,Debonairs,Entertainment & Eating Out,59.39,expense,False
+U02,2026-09-16,Miscellaneous,misc,Personal & Other,24.01,expense,False
+U02,2026-09-16,Family Support,Family support,Savings & Family Support,283.09,expense,False
+U02,2026-09-17,Miscellaneous,Other,Personal & Other,16.26,expense,False
+U02,2026-09-18,Pick n Pay,PICK N PAY,Groceries,93.99,expense,False
+U02,2026-09-18,Fuel,Payment ref,Transport,64.14,expense,False
+U02,2026-09-18,Zamtel,ZAMTEL 8326,Airtime & Data,30.94,expense,False
+U02,2026-09-19,Local Market,Soweto Market,Groceries,436.67,expense,False
+U02,2026-09-19,Restaurants,TRANSFER OUT,Entertainment & Eating Out,67.86,expense,False
+U02,2026-09-20,Bolt,BOLT RIDE,Transport,59.56,expense,False
+U02,2026-09-20,Airtel,POS PURCHASE,Airtime & Data,93.97,expense,False
+U02,2026-09-21,Fuel,TOTAL Kabulonga,Transport,98.58,expense,False
+U02,2026-09-21,MTN,Payment ref,Airtime & Data,11.67,expense,False
+U02,2026-09-22,Choppies,choppies lus,Groceries,648.22,expense,False
+U02,2026-09-22,Fuel,FUEL STOP,Transport,94.75,expense,False
+U02,2026-09-22,Bolt,Bolt,Transport,93.49,expense,False
+U02,2026-09-22,Pharmacy,HEALTH CENTRE,Health,142.89,expense,False
+U02,2026-09-25,ZESCO,Zesco units,Utilities,43.7,expense,False
+U02,2026-09-26,Bolt,BOLT RIDE 99873,Transport,107.97,expense,False
+U02,2026-09-26,Fuel,TOTAL Kabulonga,Transport,124.93,expense,False
+U02,2026-09-27,Water,Lusaka Water,Utilities,227.08,expense,False
+U02,2026-09-27,Leisure,Cinema,Entertainment & Eating Out,14.33,expense,False
+U02,2026-09-28,Salary,SALARY CREDIT,Income,10736.94,income,False
+U02,2026-09-28,Water,LWSC Water,Utilities,1152.02,expense,False
+U02,2026-09-28,Pharmacy,TRANSFER OUT,Health,79.69,expense,False
+U02,2026-09-29,Bolt,BOLT TRIP,Transport,63.56,expense,False
+U02,2026-09-29,Zamtel,Airtel Money,Airtime & Data,61.14,expense,False
+U02,2026-10-01,Shoprite,SHOPRITE,Groceries,68.51,expense,False
+U02,2026-10-01,Minibus,MINIBUS FARE 16548,Transport,48.96,expense,False
+U02,2026-10-02,Shoprite,SHOPRITE CHOMA,Groceries,62.74,expense,False
+U02,2026-10-02,Local Market,market veg,Groceries,359.59,expense,False
+U02,2026-10-02,Miscellaneous,cash withdrawal 38610,Personal & Other,49.4,expense,False
+U02,2026-10-03,Fuel,fuel stop,Transport,52.88,expense,False
+U02,2026-10-03,Rent,landlord,Rent & Housing,2636.28,expense,False
+U02,2026-10-03,Leisure,Showmax,Entertainment & Eating Out,180.35,expense,False
+U02,2026-10-04,Zamtel,ZAMTEL,Airtime & Data,113.17,expense,False
+U02,2026-10-05,Minibus,Bus fare,Transport,25.51,expense,False
+U02,2026-10-05,Zamtel,ZAMTEL,Airtime & Data,45.43,expense,False
+U02,2026-10-06,Airtel,cash payment,Airtime & Data,26.75,expense,False
+U02,2026-10-07,MTN,MTN airtime 72949,Airtime & Data,24.66,expense,False
+U02,2026-10-08,Fuel,fuel stop,Transport,7.01,expense,False
+U02,2026-10-08,ZESCO,ZESCO PREPAID,Utilities,339.34,expense,False
+U02,2026-10-08,Leisure,DStv,Entertainment & Eating Out,111.25,expense,False
+U02,2026-10-09,Pick n Pay,PnP Cairo Rd,Groceries,65.54,expense,False
+U02,2026-10-09,Pharmacy,CLINIC FEE,Health,141.21,expense,False
+U02,2026-10-10,Airtel,PAYMENT,Airtime & Data,32.76,expense,False
+U02,2026-10-12,Pick n Pay,PnP Cairo Rd 85219,Groceries,267.18,expense,False
+U02,2026-10-12,Restaurants,Nandos 32747,Entertainment & Eating Out,71.87,expense,False
+U02,2026-10-13,Miscellaneous,Other,Personal & Other,79.45,expense,False
+U02,2026-10-14,Leisure,GOtv 67481,Entertainment & Eating Out,55.62,expense,False
+U02,2026-10-14,Savings,CHILIMBA 70662,Savings & Family Support,937.57,expense,False
+U02,2026-10-16,Bolt,Bolt 7075,Transport,3.82,expense,False
+U02,2026-10-16,Fuel,Engen,Transport,68.54,expense,False
+U02,2026-10-16,Books & Stationery,printing,Education,60.48,expense,False
+U02,2026-10-17,Choppies,choppies lus,Groceries,87.99,expense,False
+U02,2026-10-17,Bolt,bolt trip,Transport,19.61,expense,False
+U02,2026-10-17,Fuel,Puma Energy,Transport,15.99,expense,False
+U02,2026-10-18,Bolt,Payment ref,Transport,14.35,expense,False
+U02,2026-10-18,Bolt,POS PURCHASE,Transport,37.58,expense,False
+U02,2026-10-18,School/College Fees,School fees,Education,58.87,expense,False
+U02,2026-10-19,Shoprite,SHOPRITE,Groceries,140.52,expense,False
+U02,2026-10-20,Leisure,GOtv,Entertainment & Eating Out,94.47,expense,False
+U02,2026-10-20,Restaurants,Hungry Lion,Entertainment & Eating Out,109.73,expense,False
+U02,2026-10-21,Choppies,Choppies Supermarket,Groceries,211.78,expense,False
+U02,2026-10-21,Shoprite,SHOPRITE 95130,Groceries,126.58,expense,False
+U02,2026-10-22,Local Market,Chisokone Market,Groceries,171.8,expense,False
+U02,2026-10-22,Fuel,PAYMENT,Transport,146.99,expense,False
+U02,2026-10-22,Bolt,TRANSFER OUT,Transport,34.96,expense,False
+U02,2026-10-22,Minibus,taxi,Transport,24.18,expense,False
+U02,2026-10-23,School/College Fees,DMI Fees,Education,46.8,expense,False
+U02,2026-10-23,Leisure,DStv 64539,Entertainment & Eating Out,74.25,expense,False
+U02,2026-10-23,Personal Care,misc payment,Personal & Other,72.94,expense,False
+U02,2026-10-24,Fuel,TOTAL Kabulonga,Transport,22.29,expense,False
+U02,2026-10-24,Minibus,Bus fare,Transport,40.93,expense,False
+U02,2026-10-25,Fuel,fuel stop,Transport,45.2,expense,False
+U02,2026-10-25,Bolt,Bolt,Transport,33.7,expense,False
+U02,2026-10-25,Miscellaneous,cash withdrawal,Personal & Other,100.57,expense,False
+U02,2026-10-26,Fuel,Payment ref,Transport,92.09,expense,False
+U02,2026-10-26,MTN,mtn zambia 53531,Airtime & Data,32.4,expense,False
+U02,2026-10-26,Pharmacy,TRANSFER OUT,Health,104.81,expense,False
+U02,2026-10-27,Fuel,PAYMENT,Transport,77.17,expense,False
+U02,2026-10-27,Minibus,TAXI,Transport,22.51,expense,False
+U02,2026-10-28,Salary,SALARY CREDIT,Income,10599.48,income,False
+U02,2026-10-28,Bolt,bolt trip,Transport,33.86,expense,False
+U02,2026-10-28,Bolt,BOLT RIDE,Transport,69.39,expense,False
+U02,2026-10-29,Shoprite,shoprite,Groceries,145.3,expense,False
+U02,2026-10-29,Leisure,DStv,Entertainment & Eating Out,159.98,expense,False
+U02,2026-10-30,Airtel,Airtel Data Bundle,Airtime & Data,100.29,expense,False
+U02,2026-10-31,Minibus,Bus fare,Transport,150.82,expense,False
+U02,2026-10-31,ZESCO,MOBILE MONEY PAYMENT,Utilities,116.11,expense,False
+U02,2026-11-01,Bolt,Bolt,Transport,64.27,expense,False
+U02,2026-11-01,Bolt,Bolt,Transport,10.77,expense,False
+U02,2026-11-01,Bolt,bolt trip,Transport,125.42,expense,False
+U02,2026-11-01,MTN,MTN AIRTIME 98247,Airtime & Data,42.63,expense,False
+U02,2026-11-01,Rent,landlord 29343,Rent & Housing,2758.71,expense,False
+U02,2026-11-01,Restaurants,Debonairs 39331,Entertainment & Eating Out,36.36,expense,False
+U02,2026-11-02,Fuel,Puma Energy,Transport,34.46,expense,False
+U02,2026-11-02,Leisure,DStv,Entertainment & Eating Out,115.33,expense,False
+U02,2026-11-03,Fuel,Engen,Transport,12.02,expense,False
+U02,2026-11-04,Local Market,misc payment,Groceries,298.53,expense,False
+U02,2026-11-04,Bolt,bolt trip,Transport,24.21,expense,False
+U02,2026-11-04,Minibus,taxi,Transport,5.66,expense,False
+U02,2026-11-04,Pharmacy,CLINIC FEE,Health,137.7,expense,False
+U02,2026-11-04,Restaurants,Hungry Lion,Entertainment & Eating Out,50.86,expense,False
+U02,2026-11-05,Miscellaneous,ATM WITHDRAWAL,Personal & Other,163.0,expense,False
+U02,2026-11-07,Local Market,Kamwala mkt,Groceries,236.12,expense,False
+U02,2026-11-07,Leisure,Showmax 1967,Entertainment & Eating Out,79.89,expense,False
+U02,2026-11-07,Family Support,cash payment,Savings & Family Support,828.49,expense,False
+U02,2026-11-08,Local Market,Soweto Market,Groceries,297.58,expense,False
+U02,2026-11-08,Bolt,ATM WITHDRAWAL,Transport,24.43,expense,False
+U02,2026-11-08,Airtel,AIRTEL AIRTIME 58799,Airtime & Data,109.74,expense,False
+U02,2026-11-09,Pick n Pay,Airtel Money,Groceries,134.49,expense,False
+U02,2026-11-11,Pick n Pay,cash payment,Groceries,286.44,expense,False
+U02,2026-11-11,Fuel,Engen 50098,Transport,95.9,expense,False
+U02,2026-11-11,Pharmacy,misc payment,Health,60.5,expense,False
+U02,2026-11-13,Shoprite,shoprite,Groceries,238.14,expense,False
+U02,2026-11-13,Bolt,BOLT RIDE,Transport,49.96,expense,False
+U02,2026-11-13,Minibus,taxi,Transport,40.37,expense,False
+U02,2026-11-14,Miscellaneous,cash withdrawal,Personal & Other,166.98,expense,False
+U02,2026-11-15,Fuel,Engen 38486,Transport,30.18,expense,False
+U02,2026-11-16,Airtel,Airtel Data Bundle,Airtime & Data,55.74,expense,False
+U02,2026-11-18,Bolt,bolt trip,Transport,25.35,expense,False
+U02,2026-11-18,Bolt,PAYMENT,Transport,25.98,expense,False
+U02,2026-11-18,Bolt,BOLT RIDE,Transport,57.65,expense,False
+U02,2026-11-18,Books & Stationery,printing,Education,96.43,expense,False
+U02,2026-11-20,Bolt,Bolt 98855,Transport,113.79,expense,False
+U02,2026-11-20,School/College Fees,Tuition fees,Education,50.64,expense,False
+U02,2026-11-21,Leisure,DStv 91415,Entertainment & Eating Out,239.59,expense,False
+U02,2026-11-22,Fuel,Puma Energy,Transport,41.17,expense,False
+U02,2026-11-22,Fuel,fuel stop,Transport,22.3,expense,False
+U02,2026-11-22,Restaurants,Nandos 66051,Entertainment & Eating Out,245.48,expense,False
+U02,2026-11-24,MTN,MTN BUNDLE,Airtime & Data,56.07,expense,False
+U02,2026-11-26,Bolt,bolt trip,Transport,16.76,expense,False
+U02,2026-11-26,Bolt,cash payment,Transport,9.8,expense,False
+U02,2026-11-26,Minibus,Bus fare,Transport,80.81,expense,False
+U02,2026-11-26,MTN,MTN airtime,Airtime & Data,21.59,expense,False
+U02,2026-11-26,Pharmacy,Health Centre,Health,50.58,expense,False
+U02,2026-11-26,Leisure,CINEMA,Entertainment & Eating Out,167.79,expense,False
+U02,2026-11-27,Minibus,taxi,Transport,90.22,expense,False
+U02,2026-11-27,Minibus,Payment ref,Transport,5.2,expense,False
+U02,2026-11-27,Minibus,Bus fare 40657,Transport,42.12,expense,False
+U02,2026-11-27,Airtel,AIRTEL AIRTIME,Airtime & Data,28.84,expense,False
+U02,2026-11-27,Leisure,DStv 59178,Entertainment & Eating Out,49.86,expense,False
+U03,2026-07-01,Choppies,choppies lus 29595,Groceries,293.79,expense,False
+U03,2026-07-01,Local Market,Chisokone Market 40032,Groceries,103.84,expense,False
+U03,2026-07-03,Airtel,AIRTEL AIRTIME 40098,Airtime & Data,41.98,expense,False
+U03,2026-07-03,Miscellaneous,misc,Personal & Other,160.04,expense,False
+U03,2026-07-05,Rent,RENT PAYMENT,Rent & Housing,3789.33,expense,False
+U03,2026-07-06,Fuel,MTN MoMo payment,Transport,369.98,expense,False
+U03,2026-07-06,Airtel,Payment ref,Airtime & Data,154.5,expense,False
+U03,2026-07-07,Local Market,market veg,Groceries,310.73,expense,False
+U03,2026-07-07,Bolt,BOLT RIDE,Transport,74.07,expense,False
+U03,2026-07-07,Fuel,Puma Energy,Transport,124.93,expense,False
+U03,2026-07-07,Restaurants,misc payment,Entertainment & Eating Out,28.58,expense,False
+U03,2026-07-08,Minibus,taxi,Transport,131.37,expense,False
+U03,2026-07-08,Fuel,TOTAL KABULONGA 27728,Transport,118.5,expense,False
+U03,2026-07-09,Restaurants,KFC Manda Hill,Entertainment & Eating Out,102.74,expense,False
+U03,2026-07-09,Personal Care,Barber,Personal & Other,157.54,expense,False
+U03,2026-07-10,Local Market,CHISOKONE MARKET,Groceries,60.38,expense,False
+U03,2026-07-10,Leisure,DStv 88670,Entertainment & Eating Out,11.66,expense,False
+U03,2026-07-12,Pick n Pay,PNP CAIRO RD,Groceries,96.67,expense,False
+U03,2026-07-12,Bolt,BOLT,Transport,33.6,expense,False
+U03,2026-07-13,ZESCO,ATM WITHDRAWAL,Utilities,445.78,expense,False
+U03,2026-07-13,Family Support,MTN MoMo payment,Savings & Family Support,1004.99,expense,False
+U03,2026-07-15,Local Market,Kamwala mkt,Groceries,106.86,expense,False
+U03,2026-07-15,Minibus,taxi,Transport,74.7,expense,False
+U03,2026-07-16,Leisure,GOtv 64878,Entertainment & Eating Out,159.64,expense,False
+U03,2026-07-17,Bolt,BOLT RIDE 79123,Transport,162.23,expense,False
+U03,2026-07-17,Leisure,Showmax 11423,Entertainment & Eating Out,26.11,expense,False
+U03,2026-07-17,Miscellaneous,misc,Personal & Other,134.49,expense,False
+U03,2026-07-18,Leisure,Showmax,Entertainment & Eating Out,68.85,expense,False
+U03,2026-07-19,Books & Stationery,MOBILE MONEY PAYMENT,Education,1267.42,expense,False
+U03,2026-07-20,Pick n Pay,Pick n Pay Kitwe,Groceries,216.53,expense,False
+U03,2026-07-21,Choppies,Choppies Supermarket,Groceries,329.59,expense,False
+U03,2026-07-22,Choppies,Choppies Supermarket 28027,Groceries,379.59,expense,False
+U03,2026-07-22,Bolt,bolt trip 84825,Transport,158.71,expense,False
+U03,2026-07-23,Choppies,choppies lus,Groceries,141.04,expense,False
+U03,2026-07-23,ZESCO,ZESCO Ltd,Utilities,289.39,expense,False
+U03,2026-07-23,Restaurants,takeaway,Entertainment & Eating Out,89.06,expense,False
+U03,2026-07-24,Local Market,Kamwala mkt,Groceries,57.12,expense,False
+U03,2026-07-26,Minibus,Bus fare,Transport,138.44,expense,False
+U03,2026-07-27,Zamtel,ZAMTEL,Airtime & Data,23.38,expense,False
+U03,2026-07-28,Local Market,Kamwala mkt,Groceries,334.23,expense,False
+U03,2026-07-29,Restaurants,takeaway,Entertainment & Eating Out,54.6,expense,False
+U03,2026-07-30,Salary,SALARY CREDIT,Income,14600.17,income,False
+U03,2026-07-31,Water,MTN MoMo payment,Utilities,186.76,expense,False
+U03,2026-07-31,MTN,mtn zambia 44401,Airtime & Data,172.91,expense,False
+U03,2026-08-01,Bolt,BOLT TRIP,Transport,42.1,expense,False
+U03,2026-08-01,Airtel,Airtel Data Bundle,Airtime & Data,83.84,expense,False
+U03,2026-08-02,Restaurants,Debonairs,Entertainment & Eating Out,32.45,expense,False
+U03,2026-08-03,Minibus,minibus fare,Transport,28.26,expense,False
+U03,2026-08-05,Choppies,CHOPPIES,Groceries,47.42,expense,False
+U03,2026-08-05,Fuel,fuel stop 81797,Transport,32.19,expense,False
+U03,2026-08-05,Rent,rent - mr banda 70558,Rent & Housing,3103.47,expense,False
+U03,2026-08-06,Choppies,choppies lus,Groceries,258.1,expense,False
+U03,2026-08-06,Water,NWASCO bill 18581,Utilities,130.45,expense,False
+U03,2026-08-06,Restaurants,Debonairs,Entertainment & Eating Out,47.91,expense,False
+U03,2026-08-06,Savings,Savings,Savings & Family Support,199.4,expense,False
+U03,2026-08-07,Bolt,Airtel Money,Transport,27.74,expense,False
+U03,2026-08-07,School/College Fees,DMI Fees 98468,Education,718.43,expense,False
+U03,2026-08-07,Pharmacy,Payment ref,Health,1623.64,expense,True
+U03,2026-08-07,Family Support,Mobile money transfer,Savings & Family Support,524.79,expense,False
+U03,2026-08-08,Fuel,fuel stop 18681,Transport,33.95,expense,False
+U03,2026-08-08,Minibus,Bus fare,Transport,109.13,expense,False
+U03,2026-08-08,Zamtel,Zamtel data 32768,Airtime & Data,123.88,expense,False
+U03,2026-08-08,Airtel,Airtel Data Bundle,Airtime & Data,30.52,expense,False
+U03,2026-08-08,Leisure,Cinema,Entertainment & Eating Out,72.99,expense,False
+U03,2026-08-08,Family Support,Mobile money transfer 94017,Savings & Family Support,293.04,expense,False
+U03,2026-08-09,Minibus,taxi 18313,Transport,77.49,expense,False
+U03,2026-08-09,Fuel,Engen 93758,Transport,62.52,expense,False
+U03,2026-08-09,Bolt,BOLT RIDE,Transport,64.05,expense,False
+U03,2026-08-10,Choppies,cash payment,Groceries,564.46,expense,False
+U03,2026-08-10,Minibus,Bus fare 81510,Transport,104.36,expense,False
+U03,2026-08-10,Savings,chilimba,Savings & Family Support,106.04,expense,False
+U03,2026-08-11,Pick n Pay,PnP Cairo Rd 86989,Groceries,78.15,expense,False
+U03,2026-08-11,Shoprite,shoprite,Groceries,394.76,expense,False
+U03,2026-08-11,Minibus,minibus fare,Transport,92.52,expense,False
+U03,2026-08-11,Restaurants,Debonairs,Entertainment & Eating Out,21.25,expense,False
+U03,2026-08-12,Pharmacy,Medplus 14696,Health,243.39,expense,False
+U03,2026-08-12,Leisure,Cinema,Entertainment & Eating Out,105.75,expense,False
+U03,2026-08-13,Leisure,GOtv 73803,Entertainment & Eating Out,72.42,expense,False
+U03,2026-08-14,Water,NWASCO bill,Utilities,634.94,expense,False
+U03,2026-08-14,Leisure,TRANSFER OUT,Entertainment & Eating Out,212.64,expense,False
+U03,2026-08-14,Personal Care,Airtel Money,Personal & Other,52.42,expense,False
+U03,2026-08-15,Bolt,BOLT RIDE,Transport,10.08,expense,False
+U03,2026-08-16,Pick n Pay,PICK N PAY,Groceries,526.36,expense,False
+U03,2026-08-16,Fuel,Puma Energy 29252,Transport,44.38,expense,False
+U03,2026-08-16,Books & Stationery,stationery,Education,599.63,expense,False
+U03,2026-08-17,Minibus,minibus fare,Transport,99.22,expense,False
+U03,2026-08-17,Bolt,Bolt,Transport,102.78,expense,False
+U03,2026-08-17,Leisure,DStv,Entertainment & Eating Out,23.44,expense,False
+U03,2026-08-18,Zamtel,Zamtel data 51765,Airtime & Data,38.2,expense,False
+U03,2026-08-19,Pick n Pay,Pick n Pay Kitwe,Groceries,135.21,expense,False
+U03,2026-08-20,Zamtel,Zamtel data,Airtime & Data,160.67,expense,False
+U03,2026-08-20,Leisure,cash payment,Entertainment & Eating Out,7.51,expense,False
+U03,2026-08-22,Bolt,MOBILE MONEY PAYMENT,Transport,48.34,expense,False
+U03,2026-08-22,Water,MTN MoMo payment,Utilities,240.18,expense,False
+U03,2026-08-22,Miscellaneous,Other,Personal & Other,63.85,expense,False
+U03,2026-08-23,Pick n Pay,PICK N PAY,Groceries,179.29,expense,False
+U03,2026-08-23,Choppies,CHOPPIES,Groceries,154.45,expense,False
+U03,2026-08-23,Bolt,bolt trip,Transport,24.85,expense,False
+U03,2026-08-24,Fuel,Airtel Money,Transport,153.1,expense,False
+U03,2026-08-24,Miscellaneous,cash withdrawal 16393,Personal & Other,121.29,expense,False
+U03,2026-08-25,Pick n Pay,PICK N PAY,Groceries,271.4,expense,False
+U03,2026-08-25,Minibus,minibus fare 28828,Transport,51.37,expense,False
+U03,2026-08-26,Fuel,fuel stop,Transport,77.33,expense,False
+U03,2026-08-26,Fuel,Puma Energy,Transport,93.85,expense,False
+U03,2026-08-27,Minibus,minibus fare,Transport,37.64,expense,False
+U03,2026-08-28,Minibus,minibus fare,Transport,45.81,expense,False
+U03,2026-08-28,Miscellaneous,ATM,Personal & Other,184.67,expense,False
+U03,2026-08-29,Local Market,market veg,Groceries,75.09,expense,False
+U03,2026-08-29,Bolt,BOLT RIDE 17889,Transport,74.57,expense,False
+U03,2026-08-30,Salary,SALARY CREDIT,Income,15612.89,income,False
+U03,2026-08-30,Pick n Pay,PNP CAIRO RD 48054,Groceries,136.43,expense,False
+U03,2026-08-30,Bolt,Bolt 77495,Transport,32.98,expense,False
+U03,2026-09-01,Fuel,TOTAL KABULONGA,Transport,84.49,expense,False
+U03,2026-09-01,Zamtel,Zamtel data 46345,Airtime & Data,85.73,expense,False
+U03,2026-09-01,Personal Care,hair,Personal & Other,433.95,expense,False
+U03,2026-09-02,Pick n Pay,PnP Cairo Rd 80781,Groceries,81.53,expense,False
+U03,2026-09-02,Fuel,PAYMENT,Transport,50.46,expense,False
+U03,2026-09-02,Fuel,Engen,Transport,131.15,expense,False
+U03,2026-09-02,ZESCO,ZESCO Ltd,Utilities,297.47,expense,False
+U03,2026-09-03,Fuel,PAYMENT,Transport,15.7,expense,False
+U03,2026-09-03,Bolt,misc payment,Transport,93.29,expense,False
+U03,2026-09-03,Rent,rent - mr banda,Rent & Housing,3260.01,expense,False
+U03,2026-09-04,Minibus,ATM WITHDRAWAL,Transport,85.5,expense,False
+U03,2026-09-04,Pharmacy,Health Centre,Health,353.78,expense,False
+U03,2026-09-05,Minibus,taxi,Transport,50.73,expense,False
+U03,2026-09-07,Pick n Pay,ATM WITHDRAWAL,Groceries,562.87,expense,False
+U03,2026-09-07,Airtel,AIRTEL,Airtime & Data,124.4,expense,False
+U03,2026-09-07,Zamtel,ZAMTEL,Airtime & Data,167.81,expense,False
+U03,2026-09-08,Local Market,Kamwala mkt,Groceries,238.32,expense,False
+U03,2026-09-08,Fuel,TOTAL Kabulonga,Transport,158.25,expense,False
+U03,2026-09-09,Minibus,Payment ref,Transport,70.2,expense,False
+U03,2026-09-10,Fuel,fuel stop,Transport,60.57,expense,False
+U03,2026-09-10,Minibus,MTN MoMo payment,Transport,64.64,expense,False
+U03,2026-09-10,Bolt,Bolt,Transport,18.5,expense,False
+U03,2026-09-12,Shoprite,SHOPRITE CHOMA,Groceries,381.41,expense,False
+U03,2026-09-12,Bolt,POS PURCHASE,Transport,43.75,expense,False
+U03,2026-09-13,Personal Care,Barber,Personal & Other,54.06,expense,False
+U03,2026-09-14,Leisure,Cinema,Entertainment & Eating Out,302.64,expense,False
+U03,2026-09-15,Choppies,Choppies Supermarket,Groceries,293.54,expense,False
+U03,2026-09-15,Family Support,Family support,Savings & Family Support,718.75,expense,False
+U03,2026-09-16,Minibus,taxi,Transport,173.79,expense,False
+U03,2026-09-17,Bolt,bolt trip,Transport,11.27,expense,False
+U03,2026-09-17,Minibus,minibus fare,Transport,57.85,expense,False
+U03,2026-09-18,Pharmacy,Medplus,Health,86.1,expense,False
+U03,2026-09-19,Choppies,choppies lus 57670,Groceries,382.63,expense,False
+U03,2026-09-19,Pharmacy,clinic fee,Health,1003.84,expense,True
+U03,2026-09-23,Shoprite,shoprite,Groceries,291.77,expense,False
+U03,2026-09-23,Shoprite,shoprite,Groceries,363.07,expense,False
+U03,2026-09-24,Books & Stationery,Bookshop,Education,3854.59,expense,False
+U03,2026-09-25,Minibus,Bus fare,Transport,62.72,expense,False
+U03,2026-09-25,Restaurants,KFC Manda Hill,Entertainment & Eating Out,62.81,expense,False
+U03,2026-09-26,Fuel,FUEL STOP,Transport,24.59,expense,False
+U03,2026-09-26,Fuel,misc payment,Transport,63.14,expense,False
+U03,2026-09-27,ZESCO,ZESCO Ltd,Utilities,332.92,expense,False
+U03,2026-09-27,Savings,Savings,Savings & Family Support,239.91,expense,False
+U03,2026-09-28,Leisure,Showmax 32471,Entertainment & Eating Out,218.37,expense,False
+U03,2026-09-29,Minibus,taxi 29429,Transport,310.6,expense,False
+U03,2026-09-29,Fuel,TOTAL Kabulonga 7814,Transport,21.5,expense,False
+U03,2026-09-30,Salary,SALARY CREDIT,Income,15138.55,income,False
+U03,2026-09-30,Bolt,Bolt,Transport,39.72,expense,False
+U03,2026-09-30,Leisure,Showmax,Entertainment & Eating Out,51.09,expense,False
+U03,2026-10-01,Airtel,airtel,Airtime & Data,213.61,expense,False
+U03,2026-10-01,Airtel,Airtel Data Bundle,Airtime & Data,22.7,expense,False
+U03,2026-10-01,Leisure,Cinema 24352,Entertainment & Eating Out,47.05,expense,False
+U03,2026-10-03,Minibus,minibus fare,Transport,2.93,expense,False
+U03,2026-10-03,Minibus,POS PURCHASE,Transport,37.08,expense,False
+U03,2026-10-03,Minibus,MOBILE MONEY PAYMENT,Transport,30.68,expense,False
+U03,2026-10-04,Pick n Pay,Pick n Pay Kitwe,Groceries,424.59,expense,False
+U03,2026-10-04,Fuel,Puma Energy 64742,Transport,11.52,expense,False
+U03,2026-10-04,Minibus,taxi,Transport,80.4,expense,False
+U03,2026-10-04,Bolt,BOLT TRIP,Transport,24.43,expense,False
+U03,2026-10-04,Fuel,TOTAL Kabulonga,Transport,144.24,expense,False
+U03,2026-10-04,Rent,House rent,Rent & Housing,3331.21,expense,False
+U03,2026-10-04,Restaurants,takeaway,Entertainment & Eating Out,74.27,expense,False
+U03,2026-10-05,Miscellaneous,Other,Personal & Other,100.61,expense,False
+U03,2026-10-06,Choppies,choppies lus,Groceries,246.86,expense,False
+U03,2026-10-07,Local Market,Chisokone Market,Groceries,913.59,expense,False
+U03,2026-10-07,Restaurants,KFC Manda Hill,Entertainment & Eating Out,6.46,expense,False
+U03,2026-10-08,Water,LWSC Water,Utilities,205.44,expense,False
+U03,2026-10-08,Pharmacy,clinic fee,Health,307.36,expense,False
+U03,2026-10-09,Shoprite,Shoprite Manda Hill,Groceries,393.49,expense,False
+U03,2026-10-09,Minibus,minibus fare,Transport,50.07,expense,False
+U03,2026-10-09,Leisure,Cinema,Entertainment & Eating Out,53.29,expense,False
+U03,2026-10-10,Fuel,TOTAL Kabulonga,Transport,94.88,expense,False
+U03,2026-10-10,MTN,MTN airtime 56232,Airtime & Data,48.52,expense,False
+U03,2026-10-11,Zamtel,Zamtel data,Airtime & Data,131.86,expense,False
+U03,2026-10-11,Leisure,Cinema,Entertainment & Eating Out,38.9,expense,False
+U03,2026-10-12,Bolt,Payment ref,Transport,97.74,expense,False
+U03,2026-10-12,Minibus,taxi,Transport,89.65,expense,False
+U03,2026-10-13,Choppies,Choppies Supermarket,Groceries,120.04,expense,False
+U03,2026-10-13,Bolt,bolt trip,Transport,108.38,expense,False
+U03,2026-10-13,Restaurants,Hungry Lion,Entertainment & Eating Out,97.52,expense,False
+U03,2026-10-14,Choppies,choppies lus,Groceries,279.5,expense,False
+U03,2026-10-16,Fuel,fuel stop,Transport,118.03,expense,False
+U03,2026-10-16,Leisure,DStv 95364,Entertainment & Eating Out,15.56,expense,False
+U03,2026-10-17,Minibus,Bus fare,Transport,60.33,expense,False
+U03,2026-10-18,Local Market,Chisokone Market,Groceries,166.97,expense,False
+U03,2026-10-18,Fuel,fuel stop,Transport,117.53,expense,False
+U03,2026-10-19,Leisure,DStv,Entertainment & Eating Out,32.28,expense,False
+U03,2026-10-21,Fuel,Payment ref,Transport,46.82,expense,False
+U03,2026-10-21,Leisure,DStv,Entertainment & Eating Out,115.49,expense,False
+U03,2026-10-21,Personal Care,Salon,Personal & Other,65.83,expense,False
+U03,2026-10-22,Zamtel,Zamtel data,Airtime & Data,17.65,expense,False
+U03,2026-10-22,Savings,Savings,Savings & Family Support,702.8,expense,False
+U03,2026-10-23,Minibus,taxi,Transport,112.75,expense,False
+U03,2026-10-23,Bolt,MTN MoMo payment,Transport,19.89,expense,False
+U03,2026-10-24,Pick n Pay,PICK N PAY,Groceries,442.69,expense,False
+U03,2026-10-24,Fuel,PAYMENT,Transport,64.17,expense,False
+U03,2026-10-24,Fuel,Puma Energy,Transport,42.01,expense,False
+U03,2026-10-25,Airtel,airtel,Airtime & Data,35.13,expense,False
+U03,2026-10-25,Leisure,GOtv,Entertainment & Eating Out,9.33,expense,False
+U03,2026-10-25,Savings,Susu group,Savings & Family Support,673.98,expense,False
+U03,2026-10-27,Water,LWSC Water,Utilities,588.79,expense,False
+U03,2026-10-29,Pharmacy,Pharmacy,Health,329.2,expense,False
+U03,2026-10-30,Salary,SALARY CREDIT,Income,15399.2,income,False
+U03,2026-10-30,Bolt,BOLT RIDE,Transport,87.37,expense,False
+U03,2026-10-30,School/College Fees,exam fee,Education,1097.8,expense,False
+U03,2026-10-30,Miscellaneous,cash payment,Personal & Other,319.2,expense,False
+U03,2026-11-01,Rent,rent - mr banda,Rent & Housing,3461.98,expense,False
+U03,2026-11-02,Fuel,TOTAL Kabulonga,Transport,135.57,expense,False
+U03,2026-11-02,Minibus,Payment ref,Transport,191.36,expense,False
+U03,2026-11-02,Leisure,GOtv 39979,Entertainment & Eating Out,358.73,expense,False
+U03,2026-11-03,School/College Fees,DMI Fees,Education,6990.87,expense,True
+U03,2026-11-03,Restaurants,Debonairs,Entertainment & Eating Out,36.46,expense,False
+U03,2026-11-04,Minibus,Bus fare,Transport,34.72,expense,False
+U03,2026-11-04,Leisure,Cinema 99180,Entertainment & Eating Out,94.57,expense,False
+U03,2026-11-05,Local Market,Soweto Market,Groceries,517.19,expense,False
+U03,2026-11-05,Choppies,choppies lus,Groceries,286.41,expense,False
+U03,2026-11-05,Fuel,MTN MoMo payment,Transport,308.68,expense,False
+U03,2026-11-06,Fuel,Engen,Transport,75.06,expense,False
+U03,2026-11-06,Restaurants,KFC Manda Hill 51457,Entertainment & Eating Out,81.68,expense,False
+U03,2026-11-09,Bolt,TRANSFER OUT,Transport,63.32,expense,False
+U03,2026-11-11,ZESCO,ZESCO Ltd,Utilities,51.06,expense,False
+U03,2026-11-12,Leisure,CINEMA,Entertainment & Eating Out,122.0,expense,False
+U03,2026-11-14,Local Market,Chisokone Market,Groceries,912.83,expense,False
+U03,2026-11-14,Savings,Savings 85374,Savings & Family Support,277.38,expense,False
+U03,2026-11-15,Bolt,BOLT RIDE,Transport,77.8,expense,False
+U03,2026-11-15,ZESCO,ZESCO Ltd 66710,Utilities,327.15,expense,False
+U03,2026-11-16,Leisure,GOtv,Entertainment & Eating Out,15.54,expense,False
+U03,2026-11-18,MTN,MTN BUNDLE,Airtime & Data,57.08,expense,False
+U03,2026-11-18,Books & Stationery,Bookshop,Education,62.07,expense,False
+U03,2026-11-18,Restaurants,MTN MoMo payment,Entertainment & Eating Out,75.3,expense,False
+U03,2026-11-19,Bolt,BOLT RIDE,Transport,77.57,expense,False
+U03,2026-11-19,Leisure,GOtv,Entertainment & Eating Out,44.76,expense,False
+U03,2026-11-21,Miscellaneous,ATM,Personal & Other,89.64,expense,False
+U03,2026-11-21,Family Support,Family support 82798,Savings & Family Support,74.93,expense,False
+U03,2026-11-22,Shoprite,SHOPRITE 61562,Groceries,405.89,expense,False
+U03,2026-11-22,Miscellaneous,misc,Personal & Other,151.88,expense,False
+U03,2026-11-22,Family Support,ATM WITHDRAWAL,Savings & Family Support,257.34,expense,False
+U03,2026-11-23,Minibus,MTN MoMo payment,Transport,68.06,expense,False
+U03,2026-11-24,Choppies,choppies lus 50500,Groceries,255.34,expense,False
+U03,2026-11-24,Minibus,cash payment,Transport,204.25,expense,False
+U03,2026-11-24,Bolt,Bolt,Transport,73.55,expense,False
+U03,2026-11-24,Airtel,Airtel Data Bundle,Airtime & Data,137.78,expense,False
+U03,2026-11-26,Shoprite,SHOPRITE,Groceries,76.69,expense,False
+U03,2026-11-26,Minibus,taxi,Transport,28.93,expense,False
+U03,2026-11-27,Minibus,taxi,Transport,50.67,expense,False
+U04,2026-07-01,Minibus,minibus fare,Transport,15.09,expense,False
+U04,2026-07-01,Restaurants,takeaway 2417,Entertainment & Eating Out,67.85,expense,False
+U04,2026-07-02,Minibus,minibus fare,Transport,207.62,expense,False
+U04,2026-07-02,Rent,landlord,Rent & Housing,2423.44,expense,True
+U04,2026-07-03,Bolt,BOLT RIDE,Transport,67.41,expense,False
+U04,2026-07-03,Zamtel,ZAMTEL DATA,Airtime & Data,13.53,expense,False
+U04,2026-07-03,School/College Fees,DMI Fees,Education,189.85,expense,False
+U04,2026-07-06,Miscellaneous,Airtel Money,Personal & Other,16.06,expense,False
+U04,2026-07-08,Pick n Pay,Pick n Pay Kitwe,Groceries,166.84,expense,False
+U04,2026-07-08,Pick n Pay,PICK N PAY,Groceries,471.64,expense,False
+U04,2026-07-08,Fuel,Airtel Money,Transport,18.27,expense,False
+U04,2026-07-08,Fuel,ATM WITHDRAWAL,Transport,38.55,expense,False
+U04,2026-07-09,Shoprite,shoprite,Groceries,484.4,expense,False
+U04,2026-07-09,Restaurants,KFC Manda Hill,Entertainment & Eating Out,34.71,expense,False
+U04,2026-07-09,Family Support,sent to mum 40342,Savings & Family Support,674.94,expense,False
+U04,2026-07-10,Airtel,Airtel Data Bundle,Airtime & Data,142.43,expense,False
+U04,2026-07-11,Business Sales,MOBILE MONEY DEPOSIT,Income,2755.21,income,False
+U04,2026-07-11,Business Sales,MOBILE MONEY DEPOSIT,Income,4501.97,income,False
+U04,2026-07-11,Fuel,misc payment,Transport,20.26,expense,False
+U04,2026-07-12,Fuel,Puma Energy 39786,Transport,120.65,expense,False
+U04,2026-07-12,Miscellaneous,misc 78944,Personal & Other,122.42,expense,False
+U04,2026-07-13,Fuel,TOTAL Kabulonga,Transport,100.52,expense,False
+U04,2026-07-13,Airtel,AIRTEL AIRTIME,Airtime & Data,32.04,expense,False
+U04,2026-07-14,Water,LWSC Water 48125,Utilities,41.64,expense,False
+U04,2026-07-14,MTN,PAYMENT,Airtime & Data,110.76,expense,False
+U04,2026-07-15,Bolt,Bolt,Transport,21.26,expense,False
+U04,2026-07-15,Airtel,AIRTEL AIRTIME,Airtime & Data,74.36,expense,False
+U04,2026-07-15,MTN,MTN airtime,Airtime & Data,16.15,expense,False
+U04,2026-07-15,Leisure,Payment ref,Entertainment & Eating Out,322.65,expense,False
+U04,2026-07-17,Minibus,Bus fare 73300,Transport,75.37,expense,False
+U04,2026-07-17,ZESCO,ZESCO PREPAID 30872,Utilities,133.59,expense,False
+U04,2026-07-17,Pharmacy,Medplus,Health,252.42,expense,False
+U04,2026-07-17,Personal Care,Barber,Personal & Other,50.22,expense,False
+U04,2026-07-20,Restaurants,Debonairs,Entertainment & Eating Out,913.35,expense,True
+U04,2026-07-21,Minibus,minibus fare,Transport,84.78,expense,False
+U04,2026-07-22,Local Market,Kamwala mkt,Groceries,398.26,expense,False
+U04,2026-07-23,Minibus,Bus fare,Transport,149.62,expense,False
+U04,2026-07-24,Local Market,Chisokone Market 62654,Groceries,76.77,expense,False
+U04,2026-07-24,Bolt,Bolt 23576,Transport,20.71,expense,False
+U04,2026-07-24,Water,NWASCO bill,Utilities,334.77,expense,False
+U04,2026-07-26,Bolt,BOLT RIDE,Transport,67.76,expense,False
+U04,2026-07-27,Books & Stationery,Bookshop,Education,76.53,expense,False
+U04,2026-07-28,Fuel,fuel stop,Transport,180.1,expense,False
+U04,2026-07-28,Bolt,BOLT RIDE,Transport,29.56,expense,False
+U04,2026-07-28,Bolt,Bolt,Transport,126.24,expense,False
+U04,2026-07-29,Pick n Pay,PICK N PAY,Groceries,187.61,expense,False
+U04,2026-07-29,Minibus,TRANSFER OUT,Transport,79.53,expense,False
+U04,2026-07-29,Fuel,TOTAL KABULONGA,Transport,47.95,expense,False
+U04,2026-07-29,Personal Care,hair,Personal & Other,76.57,expense,False
+U04,2026-08-01,Airtel,AIRTEL AIRTIME 73866,Airtime & Data,220.19,expense,False
+U04,2026-08-01,Rent,House rent 88407,Rent & Housing,2268.35,expense,False
+U04,2026-08-01,Savings,chilimba,Savings & Family Support,122.55,expense,False
+U04,2026-08-02,Minibus,minibus fare,Transport,8.81,expense,False
+U04,2026-08-02,Minibus,minibus fare,Transport,55.21,expense,False
+U04,2026-08-02,Leisure,SHOWMAX,Entertainment & Eating Out,103.05,expense,False
+U04,2026-08-02,Miscellaneous,cash withdrawal,Personal & Other,60.66,expense,False
+U04,2026-08-03,Choppies,Choppies Supermarket,Groceries,108.36,expense,False
+U04,2026-08-03,Fuel,Puma Energy,Transport,24.11,expense,False
+U04,2026-08-04,Bolt,bolt trip 93975,Transport,46.96,expense,False
+U04,2026-08-04,ZESCO,TRANSFER OUT,Utilities,653.13,expense,False
+U04,2026-08-05,Minibus,minibus fare,Transport,22.09,expense,False
+U04,2026-08-05,Bolt,bolt trip,Transport,42.11,expense,False
+U04,2026-08-05,Minibus,taxi 58202,Transport,104.95,expense,False
+U04,2026-08-05,Bolt,bolt trip,Transport,36.13,expense,False
+U04,2026-08-05,Restaurants,KFC Manda Hill,Entertainment & Eating Out,138.88,expense,False
+U04,2026-08-08,Local Market,Soweto Market,Groceries,111.38,expense,False
+U04,2026-08-08,Bolt,bolt trip,Transport,17.15,expense,False
+U04,2026-08-08,Personal Care,Salon,Personal & Other,108.75,expense,False
+U04,2026-08-09,Miscellaneous,Other 22189,Personal & Other,68.15,expense,False
+U04,2026-08-10,Business Sales,MOBILE MONEY DEPOSIT,Income,6262.83,income,False
+U04,2026-08-10,Minibus,cash payment,Transport,14.09,expense,False
+U04,2026-08-13,Bolt,bolt trip 51510,Transport,61.5,expense,False
+U04,2026-08-14,Bolt,bolt trip,Transport,35.44,expense,False
+U04,2026-08-15,Pick n Pay,PICK N PAY,Groceries,536.77,expense,False
+U04,2026-08-15,Bolt,MOBILE MONEY PAYMENT,Transport,49.46,expense,False
+U04,2026-08-15,Leisure,DStv,Entertainment & Eating Out,105.48,expense,False
+U04,2026-08-16,Fuel,Puma Energy 93540,Transport,22.51,expense,False
+U04,2026-08-17,Airtel,AIRTEL AIRTIME,Airtime & Data,175.11,expense,False
+U04,2026-08-18,Local Market,KAMWALA MKT 41909,Groceries,333.86,expense,False
+U04,2026-08-18,Pick n Pay,PnP Cairo Rd 33916,Groceries,270.06,expense,False
+U04,2026-08-18,Family Support,sent to mum,Savings & Family Support,484.12,expense,False
+U04,2026-08-19,Fuel,Puma Energy 42776,Transport,39.04,expense,False
+U04,2026-08-20,Minibus,Bus fare,Transport,104.87,expense,False
+U04,2026-08-21,Choppies,CHOPPIES,Groceries,583.96,expense,False
+U04,2026-08-23,Business Sales,MOBILE MONEY DEPOSIT,Income,3471.44,income,False
+U04,2026-08-23,Fuel,TOTAL Kabulonga 89255,Transport,94.82,expense,False
+U04,2026-08-23,Restaurants,Hungry Lion,Entertainment & Eating Out,143.04,expense,False
+U04,2026-08-24,Fuel,Puma Energy,Transport,19.66,expense,False
+U04,2026-08-24,Minibus,minibus fare,Transport,92.58,expense,False
+U04,2026-08-24,Minibus,taxi 94919,Transport,20.79,expense,False
+U04,2026-08-24,Books & Stationery,Bookshop,Education,269.66,expense,False
+U04,2026-08-25,Family Support,Mobile money transfer,Savings & Family Support,64.05,expense,False
+U04,2026-08-26,Minibus,minibus fare,Transport,25.43,expense,False
+U04,2026-08-26,Zamtel,Zamtel data,Airtime & Data,24.66,expense,False
+U04,2026-08-26,Leisure,DStv,Entertainment & Eating Out,88.04,expense,False
+U04,2026-08-27,Fuel,ENGEN,Transport,110.06,expense,False
+U04,2026-08-27,Fuel,TOTAL Kabulonga,Transport,170.37,expense,False
+U04,2026-08-28,Miscellaneous,ATM 78231,Personal & Other,65.23,expense,False
+U04,2026-08-30,Bolt,BOLT RIDE 3449,Transport,79.95,expense,False
+U04,2026-09-01,Pharmacy,clinic fee,Health,105.81,expense,False
+U04,2026-09-02,Choppies,Airtel Money,Groceries,274.94,expense,False
+U04,2026-09-02,Pick n Pay,Pick n Pay Kitwe,Groceries,20.02,expense,False
+U04,2026-09-02,Restaurants,Debonairs 4319,Entertainment & Eating Out,184.16,expense,False
+U04,2026-09-03,Bolt,Bolt,Transport,91.49,expense,False
+U04,2026-09-03,Bolt,misc payment,Transport,17.35,expense,False
+U04,2026-09-03,Restaurants,HUNGRY LION 35146,Entertainment & Eating Out,115.44,expense,False
+U04,2026-09-04,Bolt,BOLT RIDE,Transport,81.76,expense,False
+U04,2026-09-04,Minibus,BUS FARE,Transport,17.8,expense,False
+U04,2026-09-04,Bolt,BOLT RIDE,Transport,10.44,expense,False
+U04,2026-09-04,Bolt,bolt trip 88036,Transport,23.75,expense,False
+U04,2026-09-05,Rent,House rent 78208,Rent & Housing,1916.37,expense,False
+U04,2026-09-06,Fuel,Engen 31017,Transport,81.44,expense,False
+U04,2026-09-07,Bolt,Bolt,Transport,17.44,expense,False
+U04,2026-09-07,Personal Care,Salon,Personal & Other,103.21,expense,False
+U04,2026-09-08,Fuel,Engen 65805,Transport,56.94,expense,False
+U04,2026-09-08,Airtel,AIRTEL AIRTIME,Airtime & Data,397.48,expense,False
+U04,2026-09-09,Bolt,BOLT RIDE 93669,Transport,114.91,expense,False
+U04,2026-09-10,ZESCO,ZESCO PREPAID 3607,Utilities,471.42,expense,False
+U04,2026-09-11,Minibus,Bus fare 73019,Transport,25.53,expense,False
+U04,2026-09-12,Minibus,TAXI,Transport,17.51,expense,False
+U04,2026-09-13,Business Sales,MOBILE MONEY DEPOSIT,Income,5971.52,income,False
+U04,2026-09-13,Choppies,cash payment,Groceries,428.75,expense,False
+U04,2026-09-13,Local Market,MOBILE MONEY PAYMENT,Groceries,28.84,expense,False
+U04,2026-09-13,Fuel,PUMA ENERGY,Transport,170.82,expense,False
+U04,2026-09-13,Bolt,bolt trip,Transport,55.34,expense,False
+U04,2026-09-14,Fuel,Airtel Money,Transport,30.52,expense,False
+U04,2026-09-14,MTN,MTN BUNDLE 30961,Airtime & Data,149.16,expense,False
+U04,2026-09-15,Local Market,Soweto Market 3134,Groceries,57.64,expense,False
+U04,2026-09-15,Minibus,taxi,Transport,9.76,expense,False
+U04,2026-09-15,Miscellaneous,misc,Personal & Other,149.07,expense,False
+U04,2026-09-16,Shoprite,SHOPRITE,Groceries,47.59,expense,False
+U04,2026-09-16,Choppies,CHOPPIES SUPERMARKET,Groceries,107.07,expense,False
+U04,2026-09-17,MTN,MTN BUNDLE 86483,Airtime & Data,79.16,expense,False
+U04,2026-09-19,Minibus,minibus fare,Transport,71.33,expense,False
+U04,2026-09-19,Zamtel,Zamtel data,Airtime & Data,81.19,expense,False
+U04,2026-09-19,Miscellaneous,misc 2660,Personal & Other,42.08,expense,False
+U04,2026-09-20,Fuel,Engen,Transport,24.6,expense,False
+U04,2026-09-21,Minibus,MTN MoMo payment,Transport,11.38,expense,False
+U04,2026-09-21,Minibus,TAXI,Transport,47.84,expense,False
+U04,2026-09-21,Books & Stationery,Bookshop,Education,897.87,expense,True
+U04,2026-09-23,Shoprite,Shoprite Manda Hill,Groceries,171.23,expense,False
+U04,2026-09-23,Choppies,cash payment,Groceries,112.08,expense,False
+U04,2026-09-24,Minibus,minibus fare,Transport,143.54,expense,False
+U04,2026-09-24,Restaurants,takeaway,Entertainment & Eating Out,82.51,expense,False
+U04,2026-09-25,Choppies,Choppies Supermarket,Groceries,210.53,expense,False
+U04,2026-09-25,Pharmacy,ATM WITHDRAWAL,Health,56.3,expense,False
+U04,2026-09-26,Business Sales,MOBILE MONEY DEPOSIT,Income,3924.79,income,False
+U04,2026-09-27,Pharmacy,Health Centre 42895,Health,83.93,expense,False
+U04,2026-09-27,Restaurants,Nandos,Entertainment & Eating Out,23.8,expense,False
+U04,2026-09-28,Leisure,DStv 53926,Entertainment & Eating Out,75.07,expense,False
+U04,2026-09-28,Savings,Savings 25305,Savings & Family Support,640.44,expense,False
+U04,2026-09-29,Pick n Pay,Pick n Pay Kitwe 45947,Groceries,416.88,expense,False
+U04,2026-09-29,Fuel,fuel stop 48918,Transport,51.89,expense,False
+U04,2026-09-30,Fuel,Puma Energy,Transport,49.54,expense,False
+U04,2026-09-30,Fuel,Puma Energy,Transport,1.2,expense,False
+U04,2026-10-01,Shoprite,SHOPRITE 93056,Groceries,98.75,expense,False
+U04,2026-10-01,School/College Fees,EXAM FEE,Education,250.54,expense,False
+U04,2026-10-03,Fuel,TRANSFER OUT,Transport,260.07,expense,False
+U04,2026-10-04,Rent,HOUSE RENT 57632,Rent & Housing,2304.8,expense,False
+U04,2026-10-05,Restaurants,cash payment,Entertainment & Eating Out,93.17,expense,False
+U04,2026-10-05,Family Support,Family support,Savings & Family Support,291.36,expense,False
+U04,2026-10-06,Airtel,Airtel Money,Airtime & Data,22.57,expense,False
+U04,2026-10-07,Pick n Pay,PnP Cairo Rd 63687,Groceries,118.13,expense,False
+U04,2026-10-07,Choppies,CHOPPIES,Groceries,292.76,expense,False
+U04,2026-10-07,ZESCO,Zesco units,Utilities,646.14,expense,False
+U04,2026-10-08,Pick n Pay,ATM WITHDRAWAL,Groceries,576.17,expense,False
+U04,2026-10-08,MTN,MTN BUNDLE,Airtime & Data,10.68,expense,False
+U04,2026-10-09,Leisure,GOtv,Entertainment & Eating Out,144.89,expense,False
+U04,2026-10-10,Choppies,choppies lus,Groceries,105.24,expense,False
+U04,2026-10-10,Local Market,MARKET VEG,Groceries,40.99,expense,False
+U04,2026-10-10,Books & Stationery,Bookshop 71347,Education,87.16,expense,False
+U04,2026-10-11,Business Sales,MOBILE MONEY DEPOSIT,Income,29.56,income,False
+U04,2026-10-12,Minibus,taxi,Transport,10.23,expense,False
+U04,2026-10-12,Family Support,Mobile money transfer,Savings & Family Support,17.6,expense,False
+U04,2026-10-13,Bolt,bolt trip,Transport,100.96,expense,False
+U04,2026-10-13,Zamtel,ZAMTEL DATA,Airtime & Data,50.11,expense,False
+U04,2026-10-13,Personal Care,BARBER,Personal & Other,253.41,expense,False
+U04,2026-10-14,Savings,chilimba,Savings & Family Support,236.45,expense,False
+U04,2026-10-15,Business Sales,MOBILE MONEY DEPOSIT,Income,3592.71,income,False
+U04,2026-10-15,Local Market,Chisokone Market,Groceries,54.38,expense,False
+U04,2026-10-15,Savings,ATM WITHDRAWAL,Savings & Family Support,233.61,expense,False
+U04,2026-10-16,Fuel,fuel stop,Transport,131.18,expense,False
+U04,2026-10-16,Bolt,BOLT RIDE,Transport,293.06,expense,False
+U04,2026-10-16,Pharmacy,Medplus,Health,187.07,expense,False
+U04,2026-10-17,Fuel,Puma Energy,Transport,208.18,expense,False
+U04,2026-10-19,Business Sales,MOBILE MONEY DEPOSIT,Income,573.87,income,False
+U04,2026-10-19,Business Sales,MOBILE MONEY DEPOSIT,Income,658.3,income,False
+U04,2026-10-19,Shoprite,SHOPRITE CHOMA,Groceries,13.75,expense,False
+U04,2026-10-20,Restaurants,Debonairs,Entertainment & Eating Out,29.85,expense,False
+U04,2026-10-20,Leisure,Cinema,Entertainment & Eating Out,110.85,expense,False
+U04,2026-10-21,Personal Care,BARBER,Personal & Other,26.57,expense,False
+U04,2026-10-23,Bolt,BOLT TRIP,Transport,130.55,expense,False
+U04,2026-10-24,Bolt,Bolt,Transport,99.07,expense,False
+U04,2026-10-24,Pharmacy,Medplus,Health,76.49,expense,False
+U04,2026-10-25,Minibus,Bus fare,Transport,67.86,expense,False
+U04,2026-10-26,Fuel,TOTAL Kabulonga,Transport,85.95,expense,False
+U04,2026-10-26,Leisure,DStv,Entertainment & Eating Out,187.15,expense,False
+U04,2026-10-27,Choppies,choppies lus 79251,Groceries,164.59,expense,False
+U04,2026-10-27,Choppies,Airtel Money,Groceries,57.47,expense,False
+U04,2026-10-27,Zamtel,ZAMTEL 85863,Airtime & Data,96.8,expense,False
+U04,2026-10-29,Shoprite,Shoprite Manda Hill,Groceries,88.45,expense,False
+U04,2026-10-29,Zamtel,ZAMTEL 98267,Airtime & Data,62.91,expense,False
+U04,2026-10-29,MTN,MTN BUNDLE,Airtime & Data,100.58,expense,False
+U04,2026-10-31,Minibus,minibus fare 28333,Transport,182.2,expense,False
+U04,2026-10-31,MTN,MTN ZAMBIA,Airtime & Data,99.67,expense,False
+U04,2026-10-31,Miscellaneous,ATM,Personal & Other,68.54,expense,False
+U04,2026-11-01,Bolt,misc payment,Transport,23.46,expense,False
+U04,2026-11-03,Pharmacy,MEDPLUS 29665,Health,118.88,expense,False
+U04,2026-11-03,Savings,chilimba 91258,Savings & Family Support,169.93,expense,False
+U04,2026-11-04,Fuel,PAYMENT,Transport,53.45,expense,False
+U04,2026-11-04,Rent,landlord,Rent & Housing,2421.62,expense,True
+U04,2026-11-04,Savings,chilimba 86820,Savings & Family Support,182.14,expense,False
+U04,2026-11-05,Pick n Pay,Pick n Pay Kitwe 71542,Groceries,163.96,expense,False
+U04,2026-11-05,Family Support,sent to mum,Savings & Family Support,192.53,expense,False
+U04,2026-11-06,Miscellaneous,Payment ref,Personal & Other,54.3,expense,False
+U04,2026-11-07,Personal Care,HAIR,Personal & Other,74.01,expense,False
+U04,2026-11-08,Shoprite,Shoprite Manda Hill 25134,Groceries,240.38,expense,False
+U04,2026-11-08,Bolt,Bolt 31258,Transport,21.0,expense,False
+U04,2026-11-08,Books & Stationery,stationery,Education,79.0,expense,False
+U04,2026-11-08,Leisure,DStv,Entertainment & Eating Out,31.64,expense,False
+U04,2026-11-08,Personal Care,Salon 27242,Personal & Other,71.51,expense,False
+U04,2026-11-09,Choppies,choppies lus 44328,Groceries,208.33,expense,False
+U04,2026-11-09,Water,MOBILE MONEY PAYMENT,Utilities,145.91,expense,False
+U04,2026-11-09,Airtel,Airtel Data Bundle 52156,Airtime & Data,166.63,expense,False
+U04,2026-11-10,Airtel,Airtel Data Bundle,Airtime & Data,203.93,expense,False
+U04,2026-11-11,School/College Fees,School fees 67993,Education,162.41,expense,False
+U04,2026-11-12,Business Sales,MOBILE MONEY DEPOSIT,Income,2164.0,income,False
+U04,2026-11-12,Pick n Pay,cash payment,Groceries,106.06,expense,False
+U04,2026-11-12,ZESCO,Zesco units,Utilities,160.91,expense,False
+U04,2026-11-12,MTN,MTN BUNDLE,Airtime & Data,78.93,expense,False
+U04,2026-11-12,Miscellaneous,Other,Personal & Other,59.41,expense,False
+U04,2026-11-13,Business Sales,MOBILE MONEY DEPOSIT,Income,125.39,income,False
+U04,2026-11-14,Bolt,ATM WITHDRAWAL,Transport,113.4,expense,False
+U04,2026-11-14,Fuel,Puma Energy,Transport,87.59,expense,False
+U04,2026-11-14,Miscellaneous,MOBILE MONEY PAYMENT,Personal & Other,61.87,expense,False
+U04,2026-11-15,Pick n Pay,PNP CAIRO RD,Groceries,61.68,expense,False
+U04,2026-11-15,Bolt,BOLT TRIP,Transport,97.36,expense,False
+U04,2026-11-15,Bolt,bolt trip,Transport,23.05,expense,False
+U04,2026-11-15,Water,LWSC Water,Utilities,253.95,expense,False
+U04,2026-11-15,School/College Fees,School fees 80848,Education,158.64,expense,False
+U04,2026-11-15,Miscellaneous,cash withdrawal,Personal & Other,22.71,expense,False
+U04,2026-11-17,Bolt,Bolt,Transport,169.46,expense,False
+U04,2026-11-17,Restaurants,misc payment,Entertainment & Eating Out,19.0,expense,False
+U04,2026-11-18,Bolt,Bolt,Transport,80.8,expense,False
+U04,2026-11-19,Shoprite,SHOPRITE CHOMA,Groceries,36.09,expense,False
+U04,2026-11-20,Fuel,Engen 49468,Transport,75.57,expense,False
+U04,2026-11-21,Minibus,taxi,Transport,85.07,expense,False
+U04,2026-11-22,Business Sales,MOBILE MONEY DEPOSIT,Income,4402.07,income,False
+U04,2026-11-22,Shoprite,SHOPRITE CHOMA 22377,Groceries,100.19,expense,False
+U04,2026-11-22,Local Market,misc payment,Groceries,12.71,expense,False
+U04,2026-11-22,Leisure,GOtv,Entertainment & Eating Out,42.65,expense,False
+U04,2026-11-23,Minibus,ATM WITHDRAWAL,Transport,17.57,expense,False
+U04,2026-11-23,Pharmacy,Pharmacy,Health,26.29,expense,False
+U04,2026-11-24,Minibus,Bus fare,Transport,45.91,expense,False
+U04,2026-11-24,Fuel,TOTAL Kabulonga,Transport,26.37,expense,False
+U04,2026-11-25,Bolt,BOLT RIDE 13030,Transport,119.36,expense,False
+U04,2026-11-25,Savings,SAVINGS,Savings & Family Support,226.05,expense,False
+U04,2026-11-26,Business Sales,MOBILE MONEY DEPOSIT,Income,1431.23,income,False
+U04,2026-11-26,Fuel,ENGEN,Transport,112.13,expense,False
+U04,2026-11-26,Bolt,bolt trip,Transport,180.06,expense,False
+U04,2026-11-27,Restaurants,Debonairs 15667,Entertainment & Eating Out,148.41,expense,False
+U05,2026-07-01,Fuel,Airtel Money,Transport,95.71,expense,False
+U05,2026-07-01,Fuel,TOTAL Kabulonga,Transport,49.11,expense,False
+U05,2026-07-01,Family Support,sent to mum 61991,Savings & Family Support,56.77,expense,False
+U05,2026-07-02,Local Market,KAMWALA MKT 27913,Groceries,191.59,expense,False
+U05,2026-07-02,Bolt,BOLT RIDE,Transport,19.19,expense,False
+U05,2026-07-02,Water,NWASCO bill,Utilities,380.58,expense,False
+U05,2026-07-02,Rent,House rent,Rent & Housing,3648.23,expense,False
+U05,2026-07-03,Bolt,Bolt,Transport,31.87,expense,False
+U05,2026-07-03,Bolt,bolt trip,Transport,22.71,expense,False
+U05,2026-07-04,Choppies,CHOPPIES,Groceries,131.66,expense,False
+U05,2026-07-04,Local Market,Kamwala mkt,Groceries,99.83,expense,False
+U05,2026-07-04,Bolt,bolt trip,Transport,104.11,expense,False
+U05,2026-07-04,Zamtel,ZAMTEL,Airtime & Data,100.27,expense,False
+U05,2026-07-04,Restaurants,Debonairs 64146,Entertainment & Eating Out,278.67,expense,False
+U05,2026-07-08,Personal Care,BARBER,Personal & Other,450.07,expense,False
+U05,2026-07-08,Family Support,Mobile money transfer,Savings & Family Support,45.76,expense,False
+U05,2026-07-09,Fuel,Engen 81921,Transport,11.91,expense,False
+U05,2026-07-10,Restaurants,KFC MANDA HILL 96502,Entertainment & Eating Out,57.76,expense,False
+U05,2026-07-11,Airtel,AIRTEL AIRTIME,Airtime & Data,30.57,expense,False
+U05,2026-07-12,Bolt,bolt trip,Transport,46.3,expense,False
+U05,2026-07-13,Local Market,Soweto Market 56783,Groceries,56.6,expense,False
+U05,2026-07-13,Bolt,bolt trip 33057,Transport,276.48,expense,False
+U05,2026-07-14,Zamtel,ZAMTEL 42474,Airtime & Data,2.99,expense,False
+U05,2026-07-15,Savings,SUSU GROUP,Savings & Family Support,162.58,expense,False
+U05,2026-07-15,Savings,MTN MoMo payment,Savings & Family Support,148.77,expense,False
+U05,2026-07-16,Bolt,BOLT RIDE,Transport,158.39,expense,False
+U05,2026-07-16,Books & Stationery,stationery,Education,151.56,expense,False
+U05,2026-07-19,Minibus,taxi,Transport,72.76,expense,False
+U05,2026-07-19,Leisure,DStv,Entertainment & Eating Out,85.79,expense,False
+U05,2026-07-19,Leisure,Cinema,Entertainment & Eating Out,363.57,expense,False
+U05,2026-07-20,Choppies,CHOPPIES,Groceries,162.61,expense,False
+U05,2026-07-20,Zamtel,Zamtel data,Airtime & Data,139.26,expense,False
+U05,2026-07-21,Pick n Pay,Pick n Pay Kitwe,Groceries,214.56,expense,False
+U05,2026-07-21,Shoprite,SHOPRITE,Groceries,153.88,expense,False
+U05,2026-07-22,Choppies,Choppies Supermarket,Groceries,147.85,expense,False
+U05,2026-07-25,Shoprite,SHOPRITE,Groceries,38.54,expense,False
+U05,2026-07-25,Bolt,bolt trip,Transport,103.61,expense,False
+U05,2026-07-26,Zamtel,Zamtel data,Airtime & Data,40.63,expense,False
+U05,2026-07-26,Leisure,DStv,Entertainment & Eating Out,405.99,expense,False
+U05,2026-07-26,Restaurants,Hungry Lion,Entertainment & Eating Out,7.16,expense,False
+U05,2026-07-26,Personal Care,HAIR,Personal & Other,225.08,expense,False
+U05,2026-07-27,Salary,SALARY CREDIT,Income,11770.15,income,False
+U05,2026-07-27,Pick n Pay,PICK N PAY,Groceries,46.4,expense,False
+U05,2026-07-27,Fuel,TOTAL Kabulonga 67795,Transport,45.04,expense,False
+U05,2026-07-27,Airtel,airtel 96355,Airtime & Data,26.57,expense,False
+U05,2026-07-27,Miscellaneous,cash withdrawal,Personal & Other,159.81,expense,False
+U05,2026-07-28,Airtel,TRANSFER OUT,Airtime & Data,45.62,expense,False
+U05,2026-07-28,Restaurants,MTN MoMo payment,Entertainment & Eating Out,565.87,expense,False
+U05,2026-07-29,Bolt,BOLT RIDE,Transport,141.26,expense,False
+U05,2026-07-31,Local Market,Soweto Market 99476,Groceries,140.94,expense,False
+U05,2026-07-31,Bolt,ATM WITHDRAWAL,Transport,9.93,expense,False
+U05,2026-08-02,Minibus,minibus fare 60399,Transport,162.21,expense,False
+U05,2026-08-02,Fuel,TOTAL Kabulonga,Transport,83.01,expense,False
+U05,2026-08-02,MTN,MTN airtime,Airtime & Data,283.86,expense,False
+U05,2026-08-03,Choppies,choppies lus 86739,Groceries,64.02,expense,False
+U05,2026-08-04,Pick n Pay,Pick n Pay Kitwe,Groceries,100.31,expense,False
+U05,2026-08-04,Personal Care,Barber 35239,Personal & Other,890.89,expense,False
+U05,2026-08-05,Fuel,TOTAL Kabulonga,Transport,16.28,expense,False
+U05,2026-08-05,Bolt,BOLT RIDE,Transport,52.85,expense,False
+U05,2026-08-05,Rent,HOUSE RENT,Rent & Housing,3872.66,expense,False
+U05,2026-08-07,Minibus,taxi,Transport,52.79,expense,False
+U05,2026-08-07,Family Support,SENT TO MUM,Savings & Family Support,51.59,expense,False
+U05,2026-08-09,Restaurants,POS PURCHASE,Entertainment & Eating Out,1049.37,expense,False
+U05,2026-08-09,Personal Care,BARBER,Personal & Other,71.94,expense,False
+U05,2026-08-10,Minibus,Bus fare,Transport,36.91,expense,False
+U05,2026-08-10,Savings,SUSU GROUP,Savings & Family Support,331.78,expense,False
+U05,2026-08-11,Minibus,taxi,Transport,87.81,expense,False
+U05,2026-08-13,Restaurants,TRANSFER OUT,Entertainment & Eating Out,229.57,expense,False
+U05,2026-08-14,School/College Fees,Tuition fees 2223,Education,100.29,expense,False
+U05,2026-08-16,Choppies,choppies lus 55839,Groceries,78.14,expense,False
+U05,2026-08-16,Fuel,TOTAL Kabulonga,Transport,242.75,expense,False
+U05,2026-08-16,MTN,MTN airtime,Airtime & Data,105.46,expense,False
+U05,2026-08-16,Personal Care,hair,Personal & Other,88.04,expense,False
+U05,2026-08-17,Bolt,MOBILE MONEY PAYMENT,Transport,298.01,expense,False
+U05,2026-08-17,Leisure,DStv,Entertainment & Eating Out,234.69,expense,False
+U05,2026-08-19,Local Market,Soweto Market,Groceries,405.53,expense,False
+U05,2026-08-19,Minibus,MINIBUS FARE,Transport,181.62,expense,False
+U05,2026-08-19,Books & Stationery,Bookshop,Education,28.93,expense,False
+U05,2026-08-21,Bolt,BOLT RIDE,Transport,145.79,expense,False
+U05,2026-08-22,Restaurants,Payment ref,Entertainment & Eating Out,521.58,expense,False
+U05,2026-08-22,Savings,SAVINGS 36868,Savings & Family Support,141.58,expense,False
+U05,2026-08-24,Choppies,choppies lus 11766,Groceries,420.06,expense,False
+U05,2026-08-24,Bolt,Bolt,Transport,95.42,expense,False
+U05,2026-08-24,Airtel,Airtel Money,Airtime & Data,45.03,expense,False
+U05,2026-08-24,Leisure,Cinema,Entertainment & Eating Out,94.72,expense,False
+U05,2026-08-25,Choppies,Choppies Supermarket,Groceries,360.38,expense,False
+U05,2026-08-25,Pick n Pay,PnP Cairo Rd,Groceries,58.54,expense,False
+U05,2026-08-27,Salary,SALARY CREDIT,Income,12409.7,income,False
+U05,2026-08-27,Water,LUSAKA WATER,Utilities,530.61,expense,False
+U05,2026-08-28,Local Market,Chisokone Market,Groceries,99.49,expense,False
+U05,2026-08-28,Fuel,TOTAL KABULONGA,Transport,78.05,expense,False
+U05,2026-08-29,Savings,Susu group 2058,Savings & Family Support,33.34,expense,False
+U05,2026-09-01,Choppies,CHOPPIES,Groceries,164.89,expense,False
+U05,2026-09-01,Pick n Pay,Pick n Pay Kitwe,Groceries,137.39,expense,False
+U05,2026-09-02,Airtel,Airtel Data Bundle,Airtime & Data,88.13,expense,False
+U05,2026-09-03,ZESCO,PAYMENT,Utilities,165.87,expense,False
+U05,2026-09-04,Fuel,Puma Energy,Transport,169.77,expense,False
+U05,2026-09-04,MTN,POS PURCHASE,Airtime & Data,129.01,expense,False
+U05,2026-09-04,Leisure,GOtv,Entertainment & Eating Out,181.58,expense,False
+U05,2026-09-05,Bolt,bolt trip,Transport,38.39,expense,False
+U05,2026-09-05,Zamtel,Zamtel data,Airtime & Data,80.82,expense,False
+U05,2026-09-05,Rent,House rent,Rent & Housing,3970.0,expense,False
+U05,2026-09-07,Pharmacy,Pharmacy,Health,27.0,expense,False
+U05,2026-09-08,Minibus,POS PURCHASE,Transport,45.22,expense,False
+U05,2026-09-08,Fuel,Engen 1921,Transport,21.05,expense,False
+U05,2026-09-10,Bolt,BOLT RIDE 20177,Transport,40.3,expense,False
+U05,2026-09-10,Restaurants,KFC MANDA HILL,Entertainment & Eating Out,167.94,expense,False
+U05,2026-09-11,Fuel,FUEL STOP,Transport,208.92,expense,False
+U05,2026-09-12,Pick n Pay,PNP CAIRO RD,Groceries,348.7,expense,False
+U05,2026-09-12,Bolt,bolt trip,Transport,83.29,expense,False
+U05,2026-09-12,Fuel,TOTAL Kabulonga 71395,Transport,59.17,expense,False
+U05,2026-09-12,Bolt,Bolt 93112,Transport,53.69,expense,False
+U05,2026-09-13,Minibus,taxi,Transport,34.16,expense,False
+U05,2026-09-13,Leisure,Cinema 74184,Entertainment & Eating Out,291.23,expense,False
+U05,2026-09-13,Leisure,PAYMENT,Entertainment & Eating Out,50.33,expense,False
+U05,2026-09-14,Family Support,misc payment,Savings & Family Support,494.39,expense,False
+U05,2026-09-15,Pick n Pay,Pick n Pay Kitwe 96587,Groceries,25.4,expense,False
+U05,2026-09-15,Personal Care,Salon,Personal & Other,201.06,expense,False
+U05,2026-09-16,Minibus,Bus fare,Transport,76.42,expense,False
+U05,2026-09-16,Fuel,TOTAL Kabulonga,Transport,47.72,expense,False
+U05,2026-09-17,Restaurants,MTN MoMo payment,Entertainment & Eating Out,173.56,expense,False
+U05,2026-09-17,Miscellaneous,ATM,Personal & Other,296.79,expense,False
+U05,2026-09-18,Local Market,Chisokone Market,Groceries,117.36,expense,False
+U05,2026-09-19,Pick n Pay,PICK N PAY KITWE,Groceries,67.66,expense,False
+U05,2026-09-20,Restaurants,KFC Manda Hill,Entertainment & Eating Out,136.79,expense,False
+U05,2026-09-21,Bolt,BOLT RIDE 71405,Transport,119.22,expense,False
+U05,2026-09-21,Water,Lusaka Water,Utilities,245.76,expense,False
+U05,2026-09-21,Personal Care,Barber 29345,Personal & Other,110.03,expense,False
+U05,2026-09-23,School/College Fees,Tuition fees,Education,389.41,expense,False
+U05,2026-09-23,Pharmacy,clinic fee 36435,Health,27.05,expense,False
+U05,2026-09-24,Pick n Pay,MOBILE MONEY PAYMENT,Groceries,132.52,expense,False
+U05,2026-09-24,Fuel,TOTAL Kabulonga,Transport,151.29,expense,False
+U05,2026-09-24,Bolt,BOLT RIDE,Transport,72.91,expense,False
+U05,2026-09-24,Restaurants,KFC Manda Hill,Entertainment & Eating Out,733.81,expense,False
+U05,2026-09-25,Choppies,Choppies Supermarket 86308,Groceries,187.93,expense,False
+U05,2026-09-25,Fuel,fuel stop,Transport,33.61,expense,False
+U05,2026-09-25,Pharmacy,Pharmacy,Health,123.99,expense,False
+U05,2026-09-25,Restaurants,KFC MANDA HILL 48896,Entertainment & Eating Out,210.74,expense,False
+U05,2026-09-26,Pick n Pay,Pick n Pay Kitwe,Groceries,21.26,expense,False
+U05,2026-09-26,Zamtel,ZAMTEL,Airtime & Data,54.75,expense,False
+U05,2026-09-26,Miscellaneous,cash withdrawal,Personal & Other,440.4,expense,False
+U05,2026-09-27,Salary,SALARY CREDIT,Income,11888.52,income,False
+U05,2026-09-28,Choppies,Choppies Supermarket 46923,Groceries,83.53,expense,False
+U05,2026-09-28,Bolt,Bolt,Transport,72.88,expense,False
+U05,2026-09-28,Minibus,taxi 26216,Transport,117.03,expense,False
+U05,2026-09-28,Airtel,Airtel Data Bundle,Airtime & Data,64.41,expense,False
+U05,2026-09-28,Leisure,Cinema,Entertainment & Eating Out,78.22,expense,False
+U05,2026-09-30,Local Market,market veg,Groceries,138.27,expense,False
+U05,2026-09-30,Zamtel,ZAMTEL,Airtime & Data,30.08,expense,False
+U05,2026-10-01,Fuel,Engen,Transport,98.51,expense,False
+U05,2026-10-01,Minibus,minibus fare,Transport,69.2,expense,False
+U05,2026-10-01,Minibus,Payment ref,Transport,152.73,expense,False
+U05,2026-10-01,School/College Fees,DMI Fees,Education,80.13,expense,False
+U05,2026-10-01,Miscellaneous,misc,Personal & Other,170.27,expense,False
+U05,2026-10-02,Bolt,Bolt,Transport,135.54,expense,False
+U05,2026-10-02,Restaurants,Nandos,Entertainment & Eating Out,94.96,expense,False
+U05,2026-10-02,Miscellaneous,ATM,Personal & Other,132.43,expense,False
+U05,2026-10-03,Local Market,Soweto Market,Groceries,148.35,expense,False
+U05,2026-10-03,Personal Care,Salon,Personal & Other,397.75,expense,False
+U05,2026-10-04,Bolt,bolt trip,Transport,35.24,expense,False
+U05,2026-10-04,Bolt,MTN MoMo payment,Transport,168.81,expense,False
+U05,2026-10-05,Shoprite,Shoprite Manda Hill 12569,Groceries,215.81,expense,False
+U05,2026-10-05,Zamtel,ZAMTEL,Airtime & Data,60.01,expense,False
+U05,2026-10-05,Rent,LANDLORD,Rent & Housing,4929.7,expense,True
+U05,2026-10-05,Leisure,DStv,Entertainment & Eating Out,184.76,expense,False
+U05,2026-10-08,Minibus,taxi,Transport,10.66,expense,False
+U05,2026-10-08,Leisure,Showmax,Entertainment & Eating Out,240.5,expense,False
+U05,2026-10-08,Leisure,GOtv,Entertainment & Eating Out,318.52,expense,False
+U05,2026-10-08,Miscellaneous,cash withdrawal 79060,Personal & Other,30.35,expense,False
+U05,2026-10-09,Restaurants,takeaway,Entertainment & Eating Out,248.27,expense,False
+U05,2026-10-09,Family Support,Mobile money transfer 69086,Savings & Family Support,99.63,expense,False
+U05,2026-10-10,Fuel,TOTAL Kabulonga,Transport,78.89,expense,False
+U05,2026-10-10,Bolt,Bolt,Transport,39.99,expense,False
+U05,2026-10-11,ZESCO,Zesco units,Utilities,122.96,expense,False
+U05,2026-10-13,Restaurants,KFC Manda Hill,Entertainment & Eating Out,184.3,expense,False
+U05,2026-10-14,Pick n Pay,PNP CAIRO RD,Groceries,77.77,expense,False
+U05,2026-10-14,Choppies,CHOPPIES,Groceries,208.45,expense,False
+U05,2026-10-14,ZESCO,ZESCO LTD,Utilities,188.41,expense,False
+U05,2026-10-15,Pick n Pay,PnP Cairo Rd,Groceries,154.42,expense,False
+U05,2026-10-15,Pick n Pay,PnP Cairo Rd,Groceries,87.5,expense,False
+U05,2026-10-15,Minibus,minibus fare,Transport,75.91,expense,False
+U05,2026-10-15,Minibus,minibus fare 93046,Transport,58.18,expense,False
+U05,2026-10-16,Pick n Pay,Pick n Pay Kitwe 74066,Groceries,43.84,expense,False
+U05,2026-10-16,MTN,PAYMENT,Airtime & Data,9.53,expense,False
+U05,2026-10-17,Savings,MTN MoMo payment,Savings & Family Support,192.01,expense,False
+U05,2026-10-20,Shoprite,SHOPRITE CHOMA,Groceries,73.81,expense,False
+U05,2026-10-20,Fuel,Engen,Transport,5.55,expense,False
+U05,2026-10-21,Pick n Pay,MTN MoMo payment,Groceries,103.79,expense,False
+U05,2026-10-22,Minibus,taxi 17657,Transport,75.25,expense,False
+U05,2026-10-22,Minibus,minibus fare,Transport,53.65,expense,False
+U05,2026-10-22,Savings,misc payment,Savings & Family Support,192.05,expense,False
+U05,2026-10-23,Local Market,market veg,Groceries,46.33,expense,False
+U05,2026-10-24,Pick n Pay,PnP Cairo Rd,Groceries,289.86,expense,False
+U05,2026-10-24,MTN,MTN BUNDLE 84158,Airtime & Data,38.32,expense,False
+U05,2026-10-25,MTN,MTN airtime,Airtime & Data,85.76,expense,False
+U05,2026-10-26,Choppies,CHOPPIES,Groceries,57.01,expense,False
+U05,2026-10-26,Fuel,fuel stop,Transport,142.97,expense,False
+U05,2026-10-26,MTN,MTN airtime,Airtime & Data,37.45,expense,False
+U05,2026-10-27,Salary,SALARY CREDIT,Income,12312.76,income,False
+U05,2026-10-27,Airtel,airtel,Airtime & Data,117.11,expense,False
+U05,2026-10-27,Pharmacy,Health Centre,Health,29.16,expense,False
+U05,2026-10-28,ZESCO,ZESCO Ltd 81686,Utilities,159.95,expense,False
+U05,2026-10-28,Airtel,Airtel Data Bundle 82067,Airtime & Data,4.84,expense,False
+U05,2026-10-28,Books & Stationery,printing,Education,49.9,expense,False
+U05,2026-10-28,Pharmacy,Pharmacy 84525,Health,147.71,expense,False
+U05,2026-10-28,Leisure,DSTV,Entertainment & Eating Out,68.31,expense,False
+U05,2026-10-29,Restaurants,Hungry Lion,Entertainment & Eating Out,135.56,expense,False
+U05,2026-10-29,Miscellaneous,Other,Personal & Other,54.98,expense,False
+U05,2026-10-30,Fuel,fuel stop,Transport,16.99,expense,False
+U05,2026-10-30,Bolt,bolt trip 9007,Transport,101.6,expense,False
+U05,2026-10-30,Airtel,Airtel Data Bundle,Airtime & Data,144.06,expense,False
+U05,2026-10-30,Books & Stationery,stationery,Education,45.62,expense,False
+U05,2026-10-30,Leisure,GOtv 78465,Entertainment & Eating Out,127.98,expense,False
+U05,2026-10-30,Leisure,DStv,Entertainment & Eating Out,517.27,expense,False
+U05,2026-10-30,Savings,Susu group 73508,Savings & Family Support,73.34,expense,False
+U05,2026-10-31,Bolt,BOLT RIDE 9027,Transport,48.61,expense,False
+U05,2026-10-31,Personal Care,Salon 40805,Personal & Other,73.49,expense,False
+U05,2026-11-02,Bolt,Airtel Money,Transport,97.26,expense,False
+U05,2026-11-02,Savings,chilimba,Savings & Family Support,68.38,expense,False
+U05,2026-11-03,Minibus,taxi 33170,Transport,94.24,expense,False
+U05,2026-11-03,Minibus,MOBILE MONEY PAYMENT,Transport,30.13,expense,False
+U05,2026-11-04,Bolt,bolt trip,Transport,17.67,expense,False
+U05,2026-11-05,Bolt,BOLT RIDE 32510,Transport,12.78,expense,False
+U05,2026-11-05,Rent,cash payment,Rent & Housing,3395.33,expense,False
+U05,2026-11-05,Savings,Susu group,Savings & Family Support,98.61,expense,False
+U05,2026-11-06,Pick n Pay,PICK N PAY 4762,Groceries,183.51,expense,False
+U05,2026-11-06,School/College Fees,DMI Fees 63299,Education,108.16,expense,False
+U05,2026-11-07,Fuel,Engen,Transport,52.8,expense,False
+U05,2026-11-07,Minibus,Bus fare,Transport,15.42,expense,False
+U05,2026-11-08,Minibus,BUS FARE,Transport,121.55,expense,False
+U05,2026-11-09,Shoprite,shoprite,Groceries,619.1,expense,False
+U05,2026-11-09,Bolt,bolt trip 61593,Transport,85.59,expense,False
+U05,2026-11-09,Water,NWASCO bill,Utilities,342.1,expense,False
+U05,2026-11-09,Leisure,GOtv 23756,Entertainment & Eating Out,887.39,expense,False
+U05,2026-11-10,Zamtel,Zamtel data,Airtime & Data,53.61,expense,False
+U05,2026-11-11,Bolt,Bolt 98719,Transport,10.41,expense,False
+U05,2026-11-12,Zamtel,ZAMTEL,Airtime & Data,78.46,expense,False
+U05,2026-11-12,Airtel,AIRTEL AIRTIME,Airtime & Data,287.03,expense,False
+U05,2026-11-12,Restaurants,Debonairs,Entertainment & Eating Out,219.7,expense,False
+U05,2026-11-13,Fuel,PUMA ENERGY 10885,Transport,36.55,expense,False
+U05,2026-11-13,ZESCO,ZESCO Ltd,Utilities,133.36,expense,False
+U05,2026-11-14,Local Market,market veg 62892,Groceries,281.33,expense,False
+U05,2026-11-14,Miscellaneous,misc payment,Personal & Other,391.94,expense,False
+U05,2026-11-15,Bolt,bolt trip,Transport,34.31,expense,False
+U05,2026-11-16,Zamtel,ZAMTEL,Airtime & Data,35.11,expense,False
+U05,2026-11-17,Fuel,Engen 36033,Transport,56.84,expense,False
+U05,2026-11-17,Fuel,TOTAL Kabulonga,Transport,20.16,expense,False
+U05,2026-11-18,Pick n Pay,PICK N PAY,Groceries,55.2,expense,False
+U05,2026-11-18,Bolt,BOLT RIDE,Transport,79.19,expense,False
+U05,2026-11-19,Bolt,BOLT RIDE,Transport,44.67,expense,False
+U05,2026-11-19,Restaurants,Debonairs,Entertainment & Eating Out,425.94,expense,False
+U05,2026-11-19,Savings,Susu group,Savings & Family Support,206.22,expense,False
+U05,2026-11-20,Bolt,bolt trip,Transport,33.5,expense,False
+U05,2026-11-20,Books & Stationery,stationery,Education,52.92,expense,False
+U05,2026-11-21,Fuel,PUMA ENERGY,Transport,189.45,expense,False
+U05,2026-11-23,Shoprite,SHOPRITE CHOMA 71835,Groceries,180.62,expense,False
+U05,2026-11-23,Bolt,bolt trip 80793,Transport,41.03,expense,False
+U05,2026-11-23,Fuel,TOTAL Kabulonga,Transport,61.74,expense,False
+U05,2026-11-23,Minibus,taxi 99315,Transport,91.31,expense,False
+U05,2026-11-23,Minibus,taxi,Transport,99.31,expense,False
+U05,2026-11-27,Salary,SALARY CREDIT,Income,12111.51,income,False
+U05,2026-11-27,Minibus,minibus fare,Transport,30.18,expense,False
+U05,2026-11-27,Restaurants,PAYMENT,Entertainment & Eating Out,562.61,expense,False
+U05,2026-11-27,Miscellaneous,OTHER,Personal & Other,583.2,expense,False
+U06,2026-07-01,Rent,landlord 58688,Rent & Housing,1401.14,expense,False
+U06,2026-07-02,Pick n Pay,PICK N PAY,Groceries,67.78,expense,False
+U06,2026-07-02,Fuel,TOTAL Kabulonga,Transport,24.61,expense,False
+U06,2026-07-03,Choppies,choppies lus,Groceries,52.31,expense,False
+U06,2026-07-03,Fuel,Engen,Transport,5.86,expense,False
+U06,2026-07-04,Fuel,Engen,Transport,8.23,expense,False
+U06,2026-07-06,Savings,Savings 3472,Savings & Family Support,563.32,expense,False
+U06,2026-07-07,Fuel,Engen,Transport,42.51,expense,False
+U06,2026-07-08,Pharmacy,Medplus,Health,130.81,expense,False
+U06,2026-07-08,Personal Care,Salon 27887,Personal & Other,4.36,expense,False
+U06,2026-07-08,Personal Care,hair,Personal & Other,18.72,expense,False
+U06,2026-07-08,Miscellaneous,misc,Personal & Other,34.94,expense,False
+U06,2026-07-09,Local Market,PAYMENT,Groceries,43.51,expense,False
+U06,2026-07-09,Miscellaneous,ATM,Personal & Other,26.06,expense,False
+U06,2026-07-10,Savings,chilimba,Savings & Family Support,335.03,expense,False
+U06,2026-07-13,Savings,chilimba,Savings & Family Support,236.52,expense,False
+U06,2026-07-14,Minibus,taxi,Transport,26.69,expense,False
+U06,2026-07-16,ZESCO,ZESCO PREPAID,Utilities,103.27,expense,False
+U06,2026-07-16,Airtel,MOBILE MONEY PAYMENT,Airtime & Data,70.77,expense,False
+U06,2026-07-17,Miscellaneous,cash withdrawal,Personal & Other,20.24,expense,False
+U06,2026-07-18,Bolt,BOLT RIDE,Transport,51.81,expense,False
+U06,2026-07-19,Local Market,cash payment,Groceries,150.59,expense,False
+U06,2026-07-19,Zamtel,ZAMTEL,Airtime & Data,39.6,expense,False
+U06,2026-07-21,Pick n Pay,Pick n Pay Kitwe,Groceries,79.73,expense,False
+U06,2026-07-21,Water,LWSC Water 23685,Utilities,122.92,expense,False
+U06,2026-07-22,Minibus,taxi,Transport,10.08,expense,False
+U06,2026-07-22,Minibus,Bus fare,Transport,30.48,expense,False
+U06,2026-07-23,Fuel,ENGEN 52698,Transport,38.27,expense,False
+U06,2026-07-24,Bolt,BOLT RIDE,Transport,47.92,expense,False
+U06,2026-07-24,Leisure,GOtv,Entertainment & Eating Out,13.9,expense,False
+U06,2026-07-25,Airtel,Airtel Data Bundle 21282,Airtime & Data,45.02,expense,False
+U06,2026-07-26,Salary,SALARY CREDIT,Income,7703.76,income,False
+U06,2026-07-26,Restaurants,PAYMENT,Entertainment & Eating Out,62.73,expense,False
+U06,2026-07-27,Minibus,Airtel Money,Transport,29.7,expense,False
+U06,2026-07-27,ZESCO,ZESCO Ltd 16471,Utilities,120.44,expense,False
+U06,2026-07-27,MTN,MTN BUNDLE,Airtime & Data,35.84,expense,False
+U06,2026-07-27,School/College Fees,exam fee,Education,211.29,expense,False
+U06,2026-07-27,Leisure,Cinema,Entertainment & Eating Out,76.98,expense,False
+U06,2026-07-28,Local Market,Soweto Market 5757,Groceries,109.4,expense,False
+U06,2026-07-28,Miscellaneous,Other,Personal & Other,4.23,expense,False
+U06,2026-07-30,Minibus,taxi 23728,Transport,67.07,expense,False
+U06,2026-07-30,Leisure,Showmax,Entertainment & Eating Out,30.61,expense,False
+U06,2026-07-30,Savings,Savings,Savings & Family Support,99.2,expense,False
+U06,2026-07-31,Pick n Pay,PICK N PAY 33478,Groceries,105.53,expense,False
+U06,2026-07-31,Choppies,MOBILE MONEY PAYMENT,Groceries,413.53,expense,False
+U06,2026-08-01,Shoprite,SHOPRITE CHOMA,Groceries,45.72,expense,False
+U06,2026-08-02,Bolt,bolt trip 20698,Transport,12.0,expense,False
+U06,2026-08-02,Rent,House rent 7866,Rent & Housing,1820.33,expense,False
+U06,2026-08-02,Leisure,CINEMA,Entertainment & Eating Out,83.34,expense,False
+U06,2026-08-03,Bolt,bolt trip,Transport,59.08,expense,False
+U06,2026-08-07,Shoprite,shoprite 71624,Groceries,50.99,expense,False
+U06,2026-08-07,Zamtel,ZAMTEL DATA,Airtime & Data,8.92,expense,False
+U06,2026-08-07,Savings,Savings,Savings & Family Support,113.51,expense,False
+U06,2026-08-08,MTN,MTN BUNDLE 49561,Airtime & Data,13.8,expense,False
+U06,2026-08-09,Miscellaneous,Airtel Money,Personal & Other,9.2,expense,False
+U06,2026-08-09,Miscellaneous,Other,Personal & Other,27.24,expense,False
+U06,2026-08-10,Fuel,MTN MoMo payment,Transport,32.68,expense,False
+U06,2026-08-11,Local Market,market veg,Groceries,244.99,expense,False
+U06,2026-08-12,Savings,SUSU GROUP 84255,Savings & Family Support,719.29,expense,False
+U06,2026-08-13,MTN,mtn zambia 45393,Airtime & Data,41.75,expense,False
+U06,2026-08-14,Books & Stationery,stationery,Education,84.35,expense,False
+U06,2026-08-15,MTN,MTN airtime 4321,Airtime & Data,30.41,expense,False
+U06,2026-08-16,Pick n Pay,PICK N PAY,Groceries,50.16,expense,False
+U06,2026-08-16,Miscellaneous,misc 3233,Personal & Other,6.84,expense,False
+U06,2026-08-16,Personal Care,Salon,Personal & Other,15.86,expense,False
+U06,2026-08-16,Savings,Susu group,Savings & Family Support,189.42,expense,False
+U06,2026-08-18,ZESCO,ZESCO PREPAID 50382,Utilities,31.23,expense,False
+U06,2026-08-19,Choppies,Choppies Supermarket,Groceries,49.25,expense,False
+U06,2026-08-19,Books & Stationery,stationery,Education,13.45,expense,False
+U06,2026-08-19,Family Support,Mobile money transfer,Savings & Family Support,223.24,expense,False
+U06,2026-08-20,Shoprite,SHOPRITE CHOMA,Groceries,87.09,expense,False
+U06,2026-08-20,Airtel,Airtel Data Bundle,Airtime & Data,32.3,expense,False
+U06,2026-08-20,Pharmacy,Health Centre,Health,2.7,expense,False
+U06,2026-08-21,Shoprite,shoprite,Groceries,139.79,expense,False
+U06,2026-08-21,Pick n Pay,PnP Cairo Rd,Groceries,29.14,expense,False
+U06,2026-08-22,Pick n Pay,PICK N PAY,Groceries,60.99,expense,False
+U06,2026-08-22,Fuel,Airtel Money,Transport,28.83,expense,False
+U06,2026-08-22,Bolt,BOLT RIDE,Transport,44.73,expense,False
+U06,2026-08-22,Airtel,Airtel Data Bundle 57808,Airtime & Data,58.22,expense,False
+U06,2026-08-22,MTN,MTN BUNDLE,Airtime & Data,16.21,expense,False
+U06,2026-08-23,Leisure,CINEMA,Entertainment & Eating Out,13.63,expense,False
+U06,2026-08-24,Pick n Pay,ATM WITHDRAWAL,Groceries,402.08,expense,False
+U06,2026-08-24,Fuel,Engen,Transport,29.97,expense,False
+U06,2026-08-24,Pharmacy,clinic fee,Health,87.91,expense,False
+U06,2026-08-24,Restaurants,Debonairs 96039,Entertainment & Eating Out,64.41,expense,False
+U06,2026-08-26,Salary,SALARY CREDIT,Income,7686.91,income,False
+U06,2026-08-26,Pick n Pay,PnP Cairo Rd,Groceries,49.89,expense,False
+U06,2026-08-26,Water,ATM WITHDRAWAL,Utilities,248.92,expense,False
+U06,2026-08-26,Pharmacy,Health Centre 97624,Health,43.92,expense,False
+U06,2026-08-27,Minibus,Bus fare,Transport,23.19,expense,False
+U06,2026-08-27,Miscellaneous,cash withdrawal,Personal & Other,1.68,expense,False
+U06,2026-08-28,Minibus,Bus fare,Transport,47.33,expense,False
+U06,2026-08-28,Fuel,TOTAL Kabulonga 23646,Transport,20.82,expense,False
+U06,2026-08-28,School/College Fees,exam fee,Education,63.72,expense,False
+U06,2026-08-29,Minibus,ATM WITHDRAWAL,Transport,37.6,expense,False
+U06,2026-08-29,ZESCO,Zesco units,Utilities,61.97,expense,False
+U06,2026-08-29,MTN,mtn zambia 33281,Airtime & Data,9.05,expense,False
+U06,2026-08-29,Personal Care,Airtel Money,Personal & Other,52.7,expense,False
+U06,2026-08-30,Minibus,Bus fare 47636,Transport,34.31,expense,False
+U06,2026-08-30,Restaurants,takeaway,Entertainment & Eating Out,31.92,expense,False
+U06,2026-08-31,Pick n Pay,PICK N PAY 37288,Groceries,38.22,expense,False
+U06,2026-09-01,Rent,HOUSE RENT 95693,Rent & Housing,1834.22,expense,False
+U06,2026-09-02,Local Market,KAMWALA MKT 38035,Groceries,123.37,expense,False
+U06,2026-09-02,Airtel,AIRTEL AIRTIME 20020,Airtime & Data,51.96,expense,False
+U06,2026-09-02,Restaurants,Hungry Lion 43484,Entertainment & Eating Out,28.94,expense,False
+U06,2026-09-02,Personal Care,Salon 21486,Personal & Other,21.7,expense,False
+U06,2026-09-04,Fuel,Puma Energy 50615,Transport,36.61,expense,False
+U06,2026-09-04,MTN,MTN BUNDLE,Airtime & Data,20.84,expense,False
+U06,2026-09-06,Miscellaneous,misc,Personal & Other,47.58,expense,False
+U06,2026-09-07,Leisure,POS PURCHASE,Entertainment & Eating Out,45.34,expense,False
+U06,2026-09-09,Choppies,Choppies Supermarket,Groceries,76.67,expense,False
+U06,2026-09-09,Restaurants,Nandos 64281,Entertainment & Eating Out,21.63,expense,False
+U06,2026-09-10,Minibus,Bus fare,Transport,10.88,expense,False
+U06,2026-09-10,MTN,MTN BUNDLE,Airtime & Data,68.22,expense,False
+U06,2026-09-11,Shoprite,SHOPRITE CHOMA 69906,Groceries,119.13,expense,False
+U06,2026-09-13,Bolt,bolt trip,Transport,45.79,expense,False
+U06,2026-09-14,Leisure,Cinema,Entertainment & Eating Out,21.61,expense,False
+U06,2026-09-16,Airtel,airtel,Airtime & Data,15.49,expense,False
+U06,2026-09-17,Shoprite,PAYMENT,Groceries,246.86,expense,False
+U06,2026-09-17,Minibus,minibus fare,Transport,3.65,expense,False
+U06,2026-09-17,Airtel,Airtel Data Bundle,Airtime & Data,21.35,expense,False
+U06,2026-09-18,Pick n Pay,PnP Cairo Rd,Groceries,251.21,expense,False
+U06,2026-09-19,Bolt,bolt trip,Transport,37.58,expense,False
+U06,2026-09-20,Fuel,FUEL STOP,Transport,23.84,expense,False
+U06,2026-09-22,Bolt,BOLT RIDE,Transport,5.46,expense,False
+U06,2026-09-22,Personal Care,Barber,Personal & Other,48.89,expense,False
+U06,2026-09-24,Water,LWSC Water,Utilities,267.85,expense,False
+U06,2026-09-25,Minibus,minibus fare,Transport,14.37,expense,False
+U06,2026-09-25,MTN,ATM WITHDRAWAL,Airtime & Data,24.79,expense,False
+U06,2026-09-25,Savings,chilimba 95184,Savings & Family Support,1114.29,expense,False
+U06,2026-09-26,Salary,SALARY CREDIT,Income,7840.55,income,False
+U06,2026-09-26,Fuel,TOTAL Kabulonga,Transport,41.28,expense,False
+U06,2026-09-26,Books & Stationery,Bookshop 62858,Education,19.09,expense,False
+U06,2026-09-27,Minibus,Bus fare,Transport,4.16,expense,False
+U06,2026-09-27,Minibus,Bus fare,Transport,26.91,expense,False
+U06,2026-09-27,School/College Fees,School fees,Education,210.47,expense,False
+U06,2026-09-28,Minibus,minibus fare,Transport,22.33,expense,False
+U06,2026-09-28,Leisure,Cinema,Entertainment & Eating Out,54.33,expense,False
+U06,2026-09-29,Local Market,Chisokone Market,Groceries,25.89,expense,False
+U06,2026-09-29,Minibus,Bus fare 84091,Transport,18.35,expense,False
+U06,2026-09-29,Fuel,TOTAL Kabulonga,Transport,27.76,expense,False
+U06,2026-09-30,Minibus,misc payment,Transport,7.63,expense,False
+U06,2026-09-30,Books & Stationery,stationery,Education,192.17,expense,False
+U06,2026-10-01,Bolt,Bolt,Transport,42.02,expense,False
+U06,2026-10-01,Books & Stationery,printing 99226,Education,183.84,expense,False
+U06,2026-10-01,Miscellaneous,misc,Personal & Other,18.36,expense,False
+U06,2026-10-02,Local Market,Chisokone Market,Groceries,160.28,expense,False
+U06,2026-10-05,Bolt,ATM WITHDRAWAL,Transport,9.06,expense,False
+U06,2026-10-05,Rent,rent - mr banda,Rent & Housing,1806.92,expense,False
+U06,2026-10-06,Minibus,Bus fare 23317,Transport,70.26,expense,False
+U06,2026-10-07,ZESCO,ZESCO PREPAID,Utilities,34.55,expense,False
+U06,2026-10-08,Local Market,Chisokone Market,Groceries,321.76,expense,False
+U06,2026-10-08,Miscellaneous,cash withdrawal,Personal & Other,8.83,expense,False
+U06,2026-10-12,ZESCO,ZESCO PREPAID 23403,Utilities,205.7,expense,False
+U06,2026-10-12,Miscellaneous,cash withdrawal 5951,Personal & Other,28.7,expense,False
+U06,2026-10-14,Shoprite,SHOPRITE CHOMA 73073,Groceries,42.11,expense,False
+U06,2026-10-14,Fuel,Puma Energy 35837,Transport,16.95,expense,False
+U06,2026-10-15,Zamtel,ZAMTEL,Airtime & Data,35.4,expense,False
+U06,2026-10-17,Restaurants,MOBILE MONEY PAYMENT,Entertainment & Eating Out,56.74,expense,False
+U06,2026-10-19,Bolt,Airtel Money,Transport,33.97,expense,False
+U06,2026-10-21,Savings,chilimba,Savings & Family Support,340.44,expense,False
+U06,2026-10-22,Pick n Pay,PnP Cairo Rd 27665,Groceries,117.99,expense,False
+U06,2026-10-22,Miscellaneous,misc,Personal & Other,28.16,expense,False
+U06,2026-10-23,Pick n Pay,PnP Cairo Rd,Groceries,172.75,expense,False
+U06,2026-10-23,Bolt,bolt trip,Transport,68.78,expense,False
+U06,2026-10-23,Personal Care,hair,Personal & Other,28.59,expense,False
+U06,2026-10-24,Fuel,POS PURCHASE,Transport,36.2,expense,False
+U06,2026-10-25,Bolt,bolt trip,Transport,44.61,expense,False
+U06,2026-10-25,Restaurants,Debonairs,Entertainment & Eating Out,6.93,expense,False
+U06,2026-10-26,Salary,SALARY CREDIT,Income,7543.55,income,False
+U06,2026-10-26,Minibus,minibus fare,Transport,175.45,expense,True
+U06,2026-10-26,Water,misc payment,Utilities,69.94,expense,False
+U06,2026-10-26,Leisure,SHOWMAX 58778,Entertainment & Eating Out,80.4,expense,False
+U06,2026-10-27,Airtel,MOBILE MONEY PAYMENT,Airtime & Data,9.51,expense,False
+U06,2026-10-27,Family Support,Mobile money transfer,Savings & Family Support,814.43,expense,False
+U06,2026-10-28,Fuel,Puma Energy,Transport,26.52,expense,False
+U06,2026-10-28,Minibus,taxi,Transport,19.56,expense,False
+U06,2026-10-29,Choppies,CHOPPIES,Groceries,205.16,expense,False
+U06,2026-10-30,Leisure,Cinema 9415,Entertainment & Eating Out,21.84,expense,False
+U06,2026-10-31,Airtel,PAYMENT,Airtime & Data,35.37,expense,False
+U06,2026-10-31,MTN,MTN airtime 35120,Airtime & Data,101.32,expense,False
+U06,2026-11-01,Airtel,Airtel Data Bundle 98715,Airtime & Data,32.46,expense,False
+U06,2026-11-02,Choppies,choppies lus 95979,Groceries,84.99,expense,False
+U06,2026-11-02,Bolt,bolt trip 70498,Transport,13.58,expense,False
+U06,2026-11-02,Rent,rent - mr banda,Rent & Housing,1657.39,expense,False
+U06,2026-11-02,Leisure,Showmax 71681,Entertainment & Eating Out,9.36,expense,False
+U06,2026-11-03,Choppies,choppies lus,Groceries,92.29,expense,False
+U06,2026-11-03,Leisure,MOBILE MONEY PAYMENT,Entertainment & Eating Out,17.65,expense,False
+U06,2026-11-04,Zamtel,ZAMTEL 92443,Airtime & Data,22.76,expense,False
+U06,2026-11-05,Minibus,taxi,Transport,21.29,expense,False
+U06,2026-11-08,Shoprite,SHOPRITE CHOMA,Groceries,116.73,expense,False
+U06,2026-11-08,Choppies,Choppies Supermarket,Groceries,100.22,expense,False
+U06,2026-11-08,Pharmacy,MEDPLUS,Health,52.0,expense,False
+U06,2026-11-10,Choppies,Choppies Supermarket,Groceries,24.05,expense,False
+U06,2026-11-10,Choppies,choppies lus,Groceries,278.66,expense,False
+U06,2026-11-10,Bolt,Bolt,Transport,13.68,expense,False
+U06,2026-11-11,Choppies,choppies lus 30948,Groceries,127.51,expense,False
+U06,2026-11-11,Minibus,minibus fare,Transport,35.74,expense,False
+U06,2026-11-11,ZESCO,MTN MoMo payment,Utilities,49.46,expense,False
+U06,2026-11-11,Leisure,DStv,Entertainment & Eating Out,47.77,expense,False
+U06,2026-11-12,Fuel,TOTAL Kabulonga 30014,Transport,31.77,expense,False
+U06,2026-11-12,Books & Stationery,stationery,Education,89.07,expense,False
+U06,2026-11-13,Bolt,Bolt 51449,Transport,2.5,expense,False
+U06,2026-11-14,Bolt,bolt trip,Transport,22.61,expense,False
+U06,2026-11-14,ZESCO,Zesco units,Utilities,40.45,expense,False
+U06,2026-11-15,Pick n Pay,PICK N PAY,Groceries,153.28,expense,False
+U06,2026-11-15,Fuel,fuel stop,Transport,19.84,expense,False
+U06,2026-11-15,Books & Stationery,stationery,Education,80.83,expense,False
+U06,2026-11-16,Miscellaneous,ATM,Personal & Other,89.12,expense,False
+U06,2026-11-18,Fuel,Puma Energy,Transport,23.28,expense,False
+U06,2026-11-20,Zamtel,Zamtel data,Airtime & Data,17.12,expense,False
+U06,2026-11-20,Pharmacy,Medplus,Health,33.16,expense,False
+U06,2026-11-20,Savings,chilimba,Savings & Family Support,726.41,expense,False
+U06,2026-11-21,Minibus,taxi 43455,Transport,8.27,expense,False
+U06,2026-11-21,Minibus,minibus fare 61065,Transport,50.18,expense,False
+U06,2026-11-21,Family Support,Mobile money transfer,Savings & Family Support,242.86,expense,False
+U06,2026-11-22,Fuel,POS PURCHASE,Transport,2.55,expense,False
+U06,2026-11-22,Water,Lusaka Water,Utilities,217.76,expense,False
+U06,2026-11-22,Pharmacy,Pharmacy,Health,39.28,expense,False
+U06,2026-11-22,Leisure,Cinema,Entertainment & Eating Out,30.43,expense,False
+U06,2026-11-23,Minibus,Bus fare,Transport,18.28,expense,False
+U06,2026-11-23,Restaurants,Hungry Lion,Entertainment & Eating Out,12.7,expense,False
+U06,2026-11-23,Personal Care,Barber,Personal & Other,15.85,expense,False
+U06,2026-11-24,Local Market,market veg,Groceries,43.11,expense,False
+U06,2026-11-24,Bolt,BOLT RIDE 73662,Transport,5.77,expense,False
+U06,2026-11-25,Fuel,FUEL STOP,Transport,17.2,expense,False
+U06,2026-11-25,Minibus,minibus fare,Transport,12.77,expense,False
+U06,2026-11-25,Restaurants,MTN MoMo payment,Entertainment & Eating Out,1.74,expense,False
+U06,2026-11-26,Salary,SALARY CREDIT,Income,7472.31,income,False
+U06,2026-11-27,Leisure,Showmax,Entertainment & Eating Out,4.84,expense,False

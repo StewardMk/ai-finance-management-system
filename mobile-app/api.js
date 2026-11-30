@@ -1,7 +1,4 @@
-// Talks to the FastAPI backend. Zero extra packages: just fetch + React hooks.
-//
-// To point the app at another server (for example your laptop while
-// developing), change BASE_URL below. That is the only place it appears.
+// Talks to the FastAPI backend with fetch + React hooks. The server address is BASE_URL below.
 import { useState, useEffect, useCallback, useRef } from 'react';
 
 export const BASE_URL = 'https://ai-finance-management-system-0jyp.onrender.com';
@@ -120,6 +117,15 @@ export const api = {
   patchTransaction: (id, body) => request(`/api/transactions/${id}`, { method: 'PATCH', body }),
   deleteTransaction: (id) => request(`/api/transactions/${id}`, { method: 'DELETE' }),
 
+  // payment messages: returns drafts only, nothing is saved
+  parseMessages: (messages) => request('/api/messages/parse', { method: 'POST', body: { messages } }),
+
+  // accounts and transfers
+  accounts: () => request('/api/accounts'),
+  createAccount: (body) => request('/api/accounts', { method: 'POST', body }),
+  deleteAccount: (id) => request(`/api/accounts/${id}`, { method: 'DELETE' }),
+  createTransfer: (body) => request('/api/transfers', { method: 'POST', body }),
+
   // insights
   forecast: () => request('/api/forecast'),
   recommendations: () => request('/api/recommendations'),
@@ -143,6 +149,13 @@ export function monthLabel(ym) {
   if (!ym) return '';
   const [y, m] = ym.split('-');
   return `${MONTHS[parseInt(m, 10) - 1]} ${y}`;
+}
+
+// 12345.5 -> "12,345.50"
+export function money(n) {
+  const v = Number(n || 0);
+  const [whole, dec] = Math.abs(v).toFixed(2).split('.');
+  return `${v < 0 ? '-' : ''}${whole.replace(/\B(?=(\d{3})+(?!\d))/g, ',')}.${dec}`;
 }
 
 export function todayISO() {

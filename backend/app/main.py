@@ -8,7 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from . import config
 from .database import Base, engine
 from .ml import categoriser
-from .routers import accounts, auth, budgets, insights, transactions
+from .routers import accounts, auth, budgets, insights, messages, transactions
 
 
 @asynccontextmanager
@@ -55,7 +55,7 @@ async def safety_net(request: Request, call_next):
     return response
 
 
-for r in (auth.router, transactions.router, insights.router, budgets.router, accounts.router):
+for r in (auth.router, transactions.router, insights.router, budgets.router, accounts.router, messages.router):
     app.include_router(r)
 
 

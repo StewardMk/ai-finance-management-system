@@ -14,8 +14,8 @@ export const Colors = {
 };
 
 // Category -> emoji + accent color, shared across screens so a category
-// always looks the same wherever it appears. (Using emoji instead of an
-// icon-font package keeps this project dependency-free for Snack.)
+// always looks the same wherever it appears. (Emoji are used instead of an
+// icon-font package.)
 export const categoryStyles = {
   'Groceries': { emoji: '🛒', color: Colors.blue },
   'Transport': { emoji: '🚌', color: Colors.teal },
@@ -31,4 +31,16 @@ export const categoryStyles = {
 
 export function styleFor(category) {
   return categoryStyles[category] || { emoji: '📄', color: Colors.muted };
+}
+
+// Kinds of account (wallet/bank) the user can keep money in.
+export const accountKinds = [
+  { key: 'mobile_money', label: 'Mobile money', emoji: '📱' },
+  { key: 'bank', label: 'Bank', emoji: '🏦' },
+  { key: 'cash', label: 'Cash', emoji: '💵' },
+  { key: 'other', label: 'Other', emoji: '👛' },
+];
+
+export function kindInfo(kind) {
+  return accountKinds.find((k) => k.key === kind) || accountKinds[3];
 }

@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "AI Finance",
+    "slug": "ai-finance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B2340"
+    },
+    "android": {
+      "package": "com.stewardmk.aifinance",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1B2340"
+      }
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.stewardmk.aifinance"
+    }
+  }
+}

@@ -216,3 +216,57 @@ class TransferOut(BaseModel):
     amount: float
     fee: float
     note: str
+
+
+# ---- payment messages (SMS / notifications) ----
+MAX_MESSAGES = 20
+MAX_MESSAGE_CHARS = 2000
+
+
+class ParseMessagesIn(BaseModel):
+    messages: list[str] = Field(min_length=1, max_length=MAX_MESSAGES)
+
+    @field_validator("messages", mode="before")
+    @classmethod
+    def clean_messages(cls, v):
+        if not isinstance(v, list):
+            return v
+        out = []
+        for m in v:
+            m = _strip_nul(m)
+            if isinstance(m, str) and len(m) > MAX_MESSAGE_CHARS:
+                raise ValueError(f"Each message must be {MAX_MESSAGE_CHARS} characters or fewer")
+            out.append(m)
+        return out
+
+
+class ParsedItemOut(BaseModel):
+    index: int                                   # which pasted message it came from
+    status: Literal["parsed", "ignored", "unrecognised"]
+    reason: str = ""
+    provider: str = ""
+    event: str = ""
+    label: str = ""
+    suggestedType: str = ""                      # expense | income | transfer_out | transfer_in
+    amount: float | None = None
+    currency: str = "ZMW"
+    needsFx: bool = False                        # amount is in a foreign currency
+    merchant: str = ""
+    description: str = ""
+    counterparty: str = ""
+    date: dt.date | None = None
+    dateAssumed: bool = False                    # message had no date: today was used
+    reference: str = ""
+    accountHint: str = ""
+    suggestedAccountId: int | None = None
+    suggestedFromAccountId: int | None = None
+    suggestedToAccountId: int | None = None
+    categoryHint: str | None = None
+    possibleOwnTransfer: bool = False
+    confidence: float = 0.0
+    notes: list[str] = []
+    duplicate: Literal["exact", "possible"] | None = None
+
+
+class ParseMessagesOut(BaseModel):
+    items: list[ParsedItemOut]

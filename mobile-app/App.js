@@ -16,10 +16,11 @@ import HistoryScreen from './screens/HistoryScreen';
 import ForecastScreen from './screens/ForecastScreen';
 import BudgetAdviceScreen from './screens/BudgetAdviceScreen';
 import AddExpenseScreen from './screens/AddExpenseScreen';
+import AccountsScreen from './screens/AccountsScreen';
+import PasteMessageScreen from './screens/PasteMessageScreen';
 
-// Manual state-based tab shell. No @react-navigation package: a plain
-// useState tab index plus a Modal for Add Expense keeps this project
-// dependency-free for Expo Snack.
+// Manual state-based tab shell: a plain useState tab index plus Modals for the
+// add, paste and accounts sheets, instead of a navigation package.
 const TABS = [
   { key: 'home', label: 'Home', icon: '🏠' },
   { key: 'history', label: 'History', icon: '🧾' },
@@ -31,6 +32,8 @@ export default function App() {
   const [user, setUser] = useState(null); // null = signed out
   const [tab, setTab] = useState('home');
   const [addOpen, setAddOpen] = useState(false);
+  const [accountsOpen, setAccountsOpen] = useState(false);
+  const [pasteOpen, setPasteOpen] = useState(false);
   // Bumped whenever data changes (new expense, budget edit, delete) so every
   // screen reloads from the server.
   const [refreshKey, setRefreshKey] = useState(0);
@@ -41,6 +44,8 @@ export default function App() {
     setUser(null);
     setTab('home');
     setAddOpen(false);
+    setAccountsOpen(false);
+    setPasteOpen(false);
   }, []);
 
   // If the server says the login has expired, drop back to the sign-in screen.
@@ -61,7 +66,12 @@ export default function App() {
           switching tabs is instant and doesn't refetch from the server. */}
       <View style={styles.body}>
         <View style={tab === 'home' ? styles.shown : styles.hidden}>
-          <HomeScreen user={user} refreshKey={refreshKey} onSignOut={signOut} />
+          <HomeScreen
+            user={user}
+            refreshKey={refreshKey}
+            onSignOut={signOut}
+            onOpenAccounts={() => setAccountsOpen(true)}
+          />
         </View>
         <View style={tab === 'history' ? styles.shown : styles.hidden}>
           <HistoryScreen refreshKey={refreshKey} onChanged={bump} />
@@ -97,7 +107,40 @@ export default function App() {
       >
         <View style={styles.modalOverlay}>
           <View style={styles.modalSheet}>
-            <AddExpenseScreen onDone={() => setAddOpen(false)} onSaved={bump} />
+            <AddExpenseScreen
+              onDone={() => setAddOpen(false)}
+              onSaved={bump}
+              onPaste={() => {
+                setAddOpen(false);
+                setPasteOpen(true);
+              }}
+            />
+          </View>
+        </View>
+      </Modal>
+
+      <Modal
+        visible={pasteOpen}
+        animationType="slide"
+        transparent
+        onRequestClose={() => setPasteOpen(false)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={styles.modalSheet}>
+            <PasteMessageScreen onDone={() => setPasteOpen(false)} onSaved={bump} />
+          </View>
+        </View>
+      </Modal>
+
+      <Modal
+        visible={accountsOpen}
+        animationType="slide"
+        transparent
+        onRequestClose={() => setAccountsOpen(false)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={styles.modalSheet}>
+            <AccountsScreen onDone={() => setAccountsOpen(false)} onChanged={bump} />
           </View>
         </View>
       </Modal>
