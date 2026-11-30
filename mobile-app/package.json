@@ -9,6 +9,9 @@
   },
   "dependencies": {
     "expo": "~54.0.38",
+    "expo-image-manipulator": "~14.0.8",
+    "expo-image-picker": "~17.0.11",
+    "expo-text-extractor": "^2.0.0",
     "react": "19.1.0",
     "react-native": "0.81.5"
   }

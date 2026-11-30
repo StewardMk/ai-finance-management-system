@@ -13,7 +13,7 @@
     },
     "android": {
       "package": "com.stewardmk.aifinance",
-      "versionCode": 2,
+      "versionCode": 3,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#1B2340"
@@ -27,6 +27,16 @@
       "eas": {
         "projectId": "b2c0f206-639e-4f23-b471-ecf31feb7632"
       }
-    }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "KwachaWise uses the camera so you can photograph a receipt. The photo is read on your phone and is not uploaded.",
+          "photosPermission": "KwachaWise reads a receipt photo you choose. The photo is read on your phone and is not uploaded.",
+          "microphonePermission": false
+        }
+      ]
+    ]
   }
 }

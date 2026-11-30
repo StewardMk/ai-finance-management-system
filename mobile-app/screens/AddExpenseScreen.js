@@ -17,7 +17,7 @@ import { api, useApi, todayISO } from '../api';
 const CURRENCY = 'ZMW';
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 
-export default function AddExpenseScreen({ onDone, onSaved, onPaste }) {
+export default function AddExpenseScreen({ onDone, onSaved, onPaste, onScan }) {
   const [kind, setKind] = useState('expense');
   const [amount, setAmount] = useState('');
   const [category, setCategory] = useState(null); // null = Auto (AI)
@@ -120,6 +120,11 @@ export default function AddExpenseScreen({ onDone, onSaved, onPaste }) {
       {onPaste ? (
         <TouchableOpacity style={styles.pasteLink} onPress={onPaste}>
           <Text style={styles.pasteLinkText}>📩 Paste a payment message (MTN, Airtel, bank) instead</Text>
+        </TouchableOpacity>
+      ) : null}
+      {onScan ? (
+        <TouchableOpacity style={styles.pasteLink} onPress={onScan}>
+          <Text style={styles.pasteLinkText}>📷 Scan a receipt instead</Text>
         </TouchableOpacity>
       ) : null}
 
@@ -294,7 +299,7 @@ const styles = StyleSheet.create({
   saveButtonText: { color: Colors.navy, fontWeight: '700', fontSize: 15 },
   cancel: { alignItems: 'center', paddingVertical: 14 },
   cancelText: { color: Colors.muted, fontWeight: '600' },
-  pasteLink: { backgroundColor: Colors.panelBg, borderRadius: 12, paddingVertical: 11, paddingHorizontal: 14, marginBottom: 16 },
+  pasteLink: { backgroundColor: Colors.panelBg, borderRadius: 12, paddingVertical: 11, paddingHorizontal: 14, marginBottom: 10 },
   pasteLinkText: { color: Colors.blue, fontWeight: '700', fontSize: 13 },
   resultLine: { fontSize: 15, color: Colors.ink, marginBottom: 14 },
   panel: { backgroundColor: Colors.panelBg, borderRadius: 14, padding: 14, marginBottom: 12 },

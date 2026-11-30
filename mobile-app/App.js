@@ -18,6 +18,7 @@ import BudgetAdviceScreen from './screens/BudgetAdviceScreen';
 import AddExpenseScreen from './screens/AddExpenseScreen';
 import AccountsScreen from './screens/AccountsScreen';
 import PasteMessageScreen from './screens/PasteMessageScreen';
+import ScanReceiptScreen from './screens/ScanReceiptScreen';
 
 // Manual state-based tab shell: a plain useState tab index plus Modals for the
 // add, paste and accounts sheets, instead of a navigation package.
@@ -34,6 +35,7 @@ export default function App() {
   const [addOpen, setAddOpen] = useState(false);
   const [accountsOpen, setAccountsOpen] = useState(false);
   const [pasteOpen, setPasteOpen] = useState(false);
+  const [scanOpen, setScanOpen] = useState(false);
   // Bumped whenever data changes (new expense, budget edit, delete) so every
   // screen reloads from the server.
   const [refreshKey, setRefreshKey] = useState(0);
@@ -46,6 +48,7 @@ export default function App() {
     setAddOpen(false);
     setAccountsOpen(false);
     setPasteOpen(false);
+    setScanOpen(false);
   }, []);
 
   // If the server says the login has expired, drop back to the sign-in screen.
@@ -114,6 +117,10 @@ export default function App() {
                 setAddOpen(false);
                 setPasteOpen(true);
               }}
+              onScan={() => {
+                setAddOpen(false);
+                setScanOpen(true);
+              }}
             />
           </View>
         </View>
@@ -128,6 +135,19 @@ export default function App() {
         <View style={styles.modalOverlay}>
           <View style={styles.modalSheet}>
             <PasteMessageScreen onDone={() => setPasteOpen(false)} onSaved={bump} />
+          </View>
+        </View>
+      </Modal>
+
+      <Modal
+        visible={scanOpen}
+        animationType="slide"
+        transparent
+        onRequestClose={() => setScanOpen(false)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={styles.modalSheet}>
+            <ScanReceiptScreen onDone={() => setScanOpen(false)} onSaved={bump} />
           </View>
         </View>
       </Modal>
