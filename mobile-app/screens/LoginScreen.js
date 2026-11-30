@@ -65,7 +65,7 @@ export default function LoginScreen({ onSignedIn }) {
     >
       <ScrollView contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
         <Text style={styles.logo}>💰</Text>
-        <Text style={styles.title}>AI Finance</Text>
+        <Text style={styles.title}>KwachaWise</Text>
         <Text style={styles.subtitle}>Predict your spending. Stay on budget.</Text>
 
         <View style={styles.card}>
