@@ -171,6 +171,10 @@ function ReceiptDraft({ scan, accounts, onSaved }) {
       setError('Enter the date as YYYY-MM-DD.');
       return;
     }
+    if (accounts.length > 0 && !accountId) {
+      setError('Choose which account this was paid from.');
+      return;
+    }
     setError('');
     setState('saving');
     try {
@@ -238,7 +242,6 @@ function ReceiptDraft({ scan, accounts, onSaved }) {
         <>
           <Text style={styles.fieldLabel}>Paid from{p.paymentType ? ` (receipt says ${p.paymentType.replace('_', ' ')})` : ''}</Text>
           <View style={styles.chipWrap}>
-            <Chip label="Not set" on={!accountId} onPress={() => setAccountId(null)} color={Colors.navy} />
             {accounts.map((a) => (
               <Chip key={a.id} label={a.name} on={accountId === a.id} onPress={() => setAccountId(a.id)} color={Colors.blue} />
             ))}

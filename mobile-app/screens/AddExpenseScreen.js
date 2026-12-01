@@ -21,7 +21,7 @@ export default function AddExpenseScreen({ onDone, onSaved, onPaste, onScan }) {
   const [kind, setKind] = useState('expense');
   const [amount, setAmount] = useState('');
   const [category, setCategory] = useState(null); // null = Auto (AI)
-  const [accountId, setAccountId] = useState(null); // null = not assigned
+  const [accountId, setAccountId] = useState(null); // must be chosen when accounts exist
   const accts = useApi(() => api.accounts(), []);
   const accountList = (accts.data && accts.data.accounts) || [];
   const [description, setDescription] = useState('');
@@ -43,6 +43,10 @@ export default function AddExpenseScreen({ onDone, onSaved, onPaste, onScan }) {
     }
     if (kind === 'expense' && !category && !description.trim()) {
       setError('Add a short description so the AI can pick a category, or choose one yourself.');
+      return;
+    }
+    if (accountList.length > 0 && !accountId) {
+      setError(kind === 'expense' ? 'Choose which account this was paid from.' : 'Choose which account received it.');
       return;
     }
     setError('');
@@ -187,14 +191,6 @@ export default function AddExpenseScreen({ onDone, onSaved, onPaste, onScan }) {
         <>
           <FieldLabel text={kind === 'expense' ? 'Paid from' : 'Received into'} />
           <View style={styles.chipWrap}>
-            <TouchableOpacity
-              style={[styles.chip, !accountId && { backgroundColor: Colors.navy }]}
-              onPress={() => setAccountId(null)}
-            >
-              <Text style={[styles.chipLabel, !accountId && { color: '#FFFFFF', fontWeight: '700' }]}>
-                Not set
-              </Text>
-            </TouchableOpacity>
             {accountList.map((a) => {
               const selected = accountId === a.id;
               return (

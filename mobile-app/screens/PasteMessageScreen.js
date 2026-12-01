@@ -163,6 +163,10 @@ function DraftCard({ item, accounts, onSaved }) {
       );
       return;
     }
+    if (!isTransfer && accounts.length > 0 && !accountId) {
+      setError(isIncome ? 'Choose which account received it.' : 'Choose which account this was paid from.');
+      return;
+    }
     setError('');
     setState('saving');
     try {
@@ -267,7 +271,6 @@ function DraftCard({ item, accounts, onSaved }) {
               accounts={accounts}
               value={accountId}
               onChange={setAccountId}
-              allowNone
             />
           )}
 
